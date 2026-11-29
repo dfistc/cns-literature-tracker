@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T05:08:07+00:00",
+  "updatedAt": "2026-11-29T04:06:39+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -130,6 +130,303 @@
       "abstractEn": "The GID/CTLH ubiquitin ligase is a multisubunit E3 conserved across eukaryotes. GID/CTLH has been implicated in a variety of processes, including metabolic regulation, cell proliferation, embryonic development and cell differentiation. However, our understanding of substrate recognition by GID/CTLH remains incomplete. Here, we characterize the regulation, specificity and functions of the putative substrate receptor Gid11 in budding yeast. We find that upon its expression during the switch of carbon source from glucose to ethanol, Gid11 associates with the core GID complex, likely assembling into a ring-like complex. Through systematic mutagenesis, we identify a negatively charged pocket on Gid11 that binds substrates carrying N-terminal degrons starting with threonine and define the Thr/N-degron motif. Such Thr/N-degrons are exposed upon co-translational removal of the initiator methionine, while escaping N-terminal acetylation. Finally, we show that during the glucose-to-ethanol transition, GID Gid11 targets for degradation factors linked to ribosomal biogenesis, amino acid, nucleotide and central carbon metabolism, opposing the established role of GID during the reverse transition from ethanol to glucose. Taken together, our results establish Gid11 as a bona fide GID substrate receptor and highlight GID as a regulator of metabolic transitions.",
       "summaryZh": "GID/CTLH 泛素连接酶是真核生物中保守的多亚基 E3。 GID/CTLH 涉及多种过程，包括代谢调节、细胞增殖、胚胎发育和细胞分化。然而，我们对 GID/CTLH 底物识别的理解仍然不完整。在这里，我们描述了芽殖酵母中假定底物受体 Gid11 的调节、特异性和功能。我们发现，在碳源从葡萄糖转换为乙醇的过程​​中，Gid11 表达后，会与核心 GID 复合物结合，可能组装成环状复合物。通过系统诱变，我们在 Gid11 上识别出一个带负电荷的口袋，该口袋结合携带以苏氨酸开始的 N 末端降解决定子的底物，并定义了 Thr/N-降解决定子基序。这种Thr/N-降解决定子在共翻译去除引发剂甲硫氨酸时暴露，同时逃脱N-末端乙酰化。最后，我们发现，在葡萄糖到乙醇的转变过程中，GID Gid11 以与核糖体生物发生、氨基酸、核苷酸和中心碳代谢相关的降解因子为目标，与 GID 在从乙醇到葡萄糖的反向转变过程中既定的作用相反。总而言之，我们的结果证实 Gid11 是真正的 GID 底物受体，并强调 GID 作为代谢转变的调节剂。",
       "translationSource": "3d20e75f300c8fec"
+    },
+    {
+      "pmid": "43043758",
+      "title": "Dual augmentation of STMN2 and GRN delays disease progression through coordinated axonal and neuroimmune support in ALS models.",
+      "titleZh": "STMN2 和 GRN 的双重增强通过 ALS 模型中协调的轴突和神经免疫支持来延迟疾病进展。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118305",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118305",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43043758/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder primarily driven by TAR DNA-binding protein 43 (TDP-43) proteinopathy, which triggers early axonal disintegration and disrupts central nervous system homeostasis. Current therapeutic options remain limited. To address these core pathologies, we developed a dual-gene therapeutic strategy that simultaneously restores two pivotal factors: progranulin (GRN), a multifunctional effector critical for lysosomal function and neuroinflammation regulation, and stathmin-2 (STMN2), an essential regulator of axonal integrity and regeneration whose loss is directly linked to TDP-43 pathology. In TDP-43 A315T transgenic mice, this combined therapy significantly extended survival, preserved motor performance, and maintained neuromuscular integrity. In human iPSC-derived motor neurons, the dual therapy promoted axonal regeneration following injury. Mechanistically, treatment coordinately restored axonal and synaptic gene programs in motor neurons while upregulating lysosomal pathways in microglia and neuronal support genes in astrocytes, collectively rebalancing neuronal and glial function. These findings establish that dual augmentation of GRN and STMN2 represents a potential therapeutic strategy for ALS.",
+      "summaryZh": "肌萎缩侧索硬化症 (ALS) 是一种致命的神经退行性疾病，主要由 TAR DNA 结合蛋白 43 (TDP-43) 蛋白病驱动，该蛋白病会引发早期轴突崩解并破坏中枢神经系统稳态。目前的治疗选择仍然有限。为了解决这些核心病理，我们开发了一种双基因治疗策略，可同时恢复两个关键因子：颗粒体蛋白前体（GRN），一种对溶酶体功能和神经炎症调节至关重要的多功能效应物，以及stathmin-2（STMN2），一种轴突完整性和再生的重要调节因子，其缺失与TDP-43病理直接相关。在 TDP-43 A315T 转基因小鼠中，这种联合疗法显着延长了生存期，保留了运动性能，并维持了神经肌肉完整性。在人类 iPSC 衍生的运动神经元中，双重疗法促进了损伤后的轴突再生。从机制上讲，治疗协调恢复运动神经元中的轴突和突触基因程序，同时上调小胶质细胞中的溶酶体途径和星形胶质细胞中的神经元支持基因，共同重新平衡神经元和神经胶质功能。这些发现证实 GRN 和 STMN2 的双重增强代表了 ALS 的潜在治疗策略。",
+      "translationSource": "321e7abb51b86c65"
+    },
+    {
+      "pmid": "43043755",
+      "title": "Loss of schizophrenia and bipolar disorder risk gene Akap11 disrupts astrocyte lipid metabolism and increases neuronal activity.",
+      "titleZh": "精神分裂症和双相情感障碍风险基因 Akap11 的缺失会扰乱星形胶质细胞脂质代谢并增加神经元活动。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118311",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118311",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43043755/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "A-Kinase Anchoring Protein 11 (AKAP11) is a shared genetic risk factor for schizophrenia and bipolar disorder with poorly understood brain function. Through multi-omic analysis of Akap11 mutant mouse brains and astrocytes, we identify significant transcriptomic, proteomic, and metabolomic alterations. We observe upregulated cholesterol and fatty acid metabolism, elevated cAMP/PKA signaling, and accumulation of cholesteryl esters, triacylglycerols, ceramides, and glycerophospholipids, manifesting as increased lipid droplets in mutant astrocytes. Mechanistically, AKAP11 functions as an autophagy receptor mediating PKA degradation, requiring interaction with ER-resident VAP proteins to regulate lipid homeostasis. In neuron-astrocyte co-culture, astrocytic Akap11 loss increases excitatory neurotransmission and activity in human iPSC-derived neurons. In vivo, pharmacologic targeting of lipid metabolism partially reduces lipid accumulation in Akap11 mutant brains, whereas lithium carbonate further exacerbates this accumulation. Collectively, these findings link AKAP11-mediated lipid and synaptic dysregulation to psychiatric disease risk, highlighting the potential role of astrocytes in these disorders.",
+      "summaryZh": "A 激酶锚定蛋白 11 (AKAP11) 是精神分裂症和双相情感障碍的共同遗传风险因素，人们对大脑功能知之甚少。通过对 Akap11 突变小鼠大脑和星形胶质细胞进行多组学分析，我们发现了显着的转录组、蛋白质组和代谢组改变。我们观察到胆固醇和脂肪酸代谢上调，cAMP/PKA 信号传导升高，以及胆固醇酯、三酰甘油、神经酰胺和甘油磷脂的积累，表现为突变星形胶质细胞中脂滴的增加。从机制上讲，AKAP11 作为介导 PKA 降解的自噬受体发挥作用，需要与内质网驻留的 VAP 蛋白相互作用来调节脂质稳态。在神经元-星形胶质细胞共培养中，星形胶质细胞 Akap11 缺失会增加人 iPSC 衍生神经元的兴奋性神经传递和活性。在体内，脂质代谢的药物靶向部分减少了 Akap11 突变体大脑中的脂质积累，而碳酸锂进一步加剧了这种积累。总的来说，这些发现将 AKAP11 介导的脂质和突触失调与精神疾病风险联系起来，强调了星形胶质细胞在这些疾病中的潜在作用。",
+      "translationSource": "c4dd6d694181f15f"
+    },
+    {
+      "pmid": "43013396",
+      "title": "TNIP1 acts as an aggrephagy receptor that assembles clearance machinery for protein aggregate removal.",
+      "titleZh": "TNIP1 充当聚集吞噬受体，组装清除机制以去除蛋白质聚集体。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118283",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118283",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43013396/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Selective autophagy receptors recognize and recruit harmful intracellular components to autophagosomes for degradation, and their dysfunction is linked to neurodegeneration, metabolic disorders, and cancer. Here, we identified TNFAIP3 interacting protein 1 (TNIP1) as an aggrephagy receptor implicated in neurodegenerative diseases. TNIP1 accumulated at polyubiquitinated protein aggregates upon proteotoxic stress. Genetic depletion of TNIP1 reduced protein aggregate clearance and increased axonal degeneration under proteotoxic stress. Mechanistically, TNIP1 enhanced protein aggregate clearance by assembling aggrephagy receptors, such as SQSTM1/p62 and TAX1BP1, onto protein aggregates. Gene expression analysis revealed that TNIP1 expression levels are reduced in patients with amyotrophic lateral sclerosis (ALS) with TAR DNA-binding protein 43 (TDP-43) inclusion pathology. Additionally, an ALS-associated TNIP1 mutant exhibited impaired association with TDP-43 aggregates and failed to rescue their autophagy-mediated degradation. These findings establish TNIP1 as an aggrephagy receptor and reveal its potential role as a therapeutic target for ALS and other proteinopathies.",
+      "summaryZh": "选择性自噬受体识别有害的细胞内成分并将其招募至自噬体进行降解，其功能障碍与神经退行性变、代谢紊乱和癌症有关。在这里，我们确定 TNFAIP3 相互作用蛋白 1 (TNIP1) 是一种与神经退行性疾病有关的聚集吞噬受体。 TNIP1 在蛋白毒性应激下在多泛素化蛋白聚集体中积累。 TNIP1 的基因缺失降低了蛋白质聚集物的清除率，并增加了蛋白质毒性应激下的轴突变性。从机制上讲，TNIP1 通过将吞噬受体（例如 SQSTM1/p62 和 TAX1BP1）组装到蛋白质聚集体上来增强蛋白质聚集体清除。基因表达分析显示，具有 TAR DNA 结合蛋白 43 (TDP-43) 包涵体病理学的肌萎缩侧索硬化症 (ALS) 患者中 TNIP1 表达水平降低。此外，ALS 相关的 TNIP1 突变体表现出与 TDP-43 聚集体的关联受损，并且未能挽救其自噬介导的降解。这些发现将 TNIP1 确立为一种聚集吞噬受体，并揭示了其作为 ALS 和其他蛋白质病治疗靶点的潜在作用。",
+      "translationSource": "14e31d52f7f43664"
+    },
+    {
+      "pmid": "42998255",
+      "title": "Proteolytic dissection of eIF4G reveals that closed-loop mRNP formation is dispensable for bulk translation in mammalian cells.",
+      "titleZh": "eIF4G 的蛋白水解解剖表明，闭环 mRNA 的形成对于哺乳动物细胞中的批量翻译来说是可有可无的。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118259",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118259",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42998255/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "degron"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：degron。",
+      "abstractEn": "The \"closed-loop\" mRNP, in which the 5' cap and 3' poly(A) tail are bridged by eIF4E-eIF4G-PABP interactions, has been proposed to drive efficient translation. Direct rigorous tests of this model in mammalian cells have remained elusive. Using auxin-inducible degrons to acutely deplete eIF4G1, we find that global translation is only partially reduced and recovers without restoration of eIF4G1 levels. We identify eIF4G3 as an underappreciated contributor to basal translation that buffers translational output upon eIF4G1 loss. eIF4G1 mutants reveal that PABP binding by eIF4G1 is dispensable for bulk protein synthesis. Further, PABP depletion has no immediate effect on protein synthesis but instead destabilizes poly(A) mRNA. In contrast, the N-terminal enteroviral cleavage product (2A-cp N ) is a potent, dominant translational repressor that requires both PABP- and eIF4E-binding domains for inhibition. These findings suggest that the eIF4G-PABP closed-loop architecture is not required for productive initiation but may be actively co-opted for translational silencing.",
+      "summaryZh": "“闭环”mRNP（其中 5' 帽和 3' Poly(A) 尾通过 eIF4E-eIF4G-PABP 相互作用桥接）已被提议用于驱动高效翻译。在哺乳动物细胞中对该模型进行直接严格的测试仍然难以实现。使用生长素诱导的降解决定子来急剧消耗 eIF4G1，我们发现全局翻译仅部分减少并恢复，而没有恢复 eIF4G1 水平。我们认为 eIF4G3 是基础翻译的一个未被充分认识的贡献者，它可以在 eIF4G1 丢失时缓冲翻译输出。 eIF4G1 突变体表明，eIF4G1 结合 PABP 对于大量蛋白质合成来说是可有可无的。此外，PABP 耗尽对蛋白质合成没有直接影响，但会破坏 Poly(A) mRNA 的稳定性。相比之下，N 端肠道病毒裂解产物 (2A-cp N ) 是一种有效的显性翻译抑制因子，需要 PABP 和 eIF4E 结合域进行抑制。这些发现表明，eIF4G-PABP 闭环架构不是生产启动所必需的，但可能会被积极地用于翻译沉默。",
+      "translationSource": "a24ddcb63f19e491"
+    },
+    {
+      "pmid": "42976006",
+      "title": "HRS dephosphorylation at membrane contact sites promotes sorting within multivesicular endosomes.",
+      "titleZh": "膜接触位点的 HRS 去磷酸化促进多囊泡内体内的分选。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118222",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118222",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42976006/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal",
+        "endosome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal, endosome。",
+      "abstractEn": "HRS is a receptor tyrosine kinase substrate and ESCRT machinery component. It enables sorting of ubiquitylated cargo into multivesicular endosomes (MVEs) for lysosomal degradation but also functions in receptor recycling. We show that co-depletion of its ESCRT-0 binding partners, STAM1 and STAM2, recapitulates defects in EGF receptor (EGFR) sorting onto intraluminal vesicles (ILVs) but does not mirror the increased MVE size evident after HRS depletion. Using mutagenesis of the endogenous gene or introduction of APEX2-tagged HRS variants, we find that HRS Y329/334 phosphorylation is dispensable for EGFR sorting and MVE size control. AnnexinA1 mediates ER:endosomal membrane contacts and promotes EGF-stimulated ILV formation. We show that reduced ILV formation on AnnexinA1 depletion is accompanied by increased HRS phosphorylation, likely through reduced HRS dephosphorylation by ER-localised PTP1B. Conversely, Y329/334 mutation renders ILV formation insensitive to AnnexinA1 depletion. Our data suggest that rapid HRS dephosphorylation at ER:MVE contacts promotes efficient ILV formation.",
+      "summaryZh": "HRS 是受体酪氨酸激酶底物和 ESRT 机械组件。它能够将泛素化的货物分类到多囊泡内体 (MVE) 中进行溶酶体降解，同时也在受体回收中发挥作用。我们发现，其 ESCRT-0 结合伴侣 STAM1 和 STAM2 的共同耗尽，重现了 EGF 受体 (EGFR) 分类到管腔内囊泡 (ILV) 上的缺陷，但并不反映 HRS 耗尽后明显增加的 MVE 大小。通过内源基因的诱变或引入 APEX2 标记的 HRS 变体，我们发现 HRS Y329/334 磷酸化对于 EGFR 分选和 MVE 大小控制是可有可无的。膜联蛋白 A1 介导 ER：内体膜接触并促进 EGF 刺激的 ILV 形成。我们发现，AnnexinA1 耗尽时 ILV 形成的减少伴随着 HRS 磷酸化的增加，这可能是通过 ER 定位的 PTP1B 减少 HRS 去磷酸化来实现的。相反，Y329/334 突变使 ILV 形成对annexinA1 耗尽不敏感。我们的数据表明，ER:MVE 接触处的快速 HRS 去磷酸化可促进有效的 ILV 形成。",
+      "translationSource": "0cf1b242796d03ba"
+    },
+    {
+      "pmid": "42965864",
+      "title": "Clusterin, through exercise-mediated liver-heart crosstalk, promotes heart regeneration after myocardial infarction.",
+      "titleZh": "凝聚素通过运动介导的肝-心串扰，促进心肌梗塞后的心脏再生。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118234",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118234",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42965864/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteasome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
+      "abstractEn": "Loss of cardiomyocytes drives cardiac remodeling and ultimately leads to heart failure, highlighting the need to promote cardiac regeneration. Exercise has been known to enhance cardiac repair and stimulate cardiomyocyte proliferation; however, the underlying mechanisms remain unclear. In this study, we demonstrated that exercise-induced exerkine clusterin mediates the pro-regenerative effects of running plasma on cardiac repair and cardiomyocyte proliferation following myocardial infarction (MI). Cardiac-specific Clu knockout attenuated, whereas clusterin overexpression enhanced, post-MI cardiac regeneration. Recombinant clusterin administration promoted heart regeneration in adult mice after MI. Mechanistically, clusterin activated NF-κB via proteasome-dependent IκBα degradation through direct binding with IκBα. Furthermore, the liver was identified as the major source of exercise-induced circulating clusterin; hepatocyte-specific Clu knockdown abolished the stimulatory effect of exercise plasma on cardiac regeneration. This study reveals a liver-heart crosstalk mechanism by which exercise-induced clusterin promotes cardiomyocyte proliferation, positioning clusterin as a potential therapeutic target for post-MI heart failure.",
+      "summaryZh": "心肌细胞的损失会导致心脏重塑并最终导致心力衰竭，这凸显了促进心脏再生的必要性。众所周知，运动可以增强心脏修复并刺激心肌细胞增殖。然而，其根本机制仍不清楚。在这项研究中，我们证明运动诱导的运动素簇蛋白介导跑步血浆对心肌梗死（MI）后心脏修复和心肌细胞增殖的促再生作用。心脏特异性 Clu 敲除减弱，而 clusterin 过度表达增强 MI 后心脏再生。重组凝聚素的施用促进了成年小鼠心肌梗死后的心脏再生。从机制上讲，凝聚素通过与 IκBα 直接结合，通过蛋白酶体依赖性 IκBα 降解来激活 NF-κB。此外，肝脏被认为是运动引起的循环凝聚蛋白的主要来源。肝细胞特异性 Clu 敲低消除了运动血浆对心脏再生的刺激作用。这项研究揭示了运动诱导的聚集蛋白促进心肌细胞增殖的肝-心串扰机制，将聚集蛋白定位为心肌梗死后心力衰竭的潜在治疗靶点。",
+      "translationSource": "b84e67183aba90c1"
+    },
+    {
+      "pmid": "42965863",
+      "title": "Arbitrium crosstalk enables shared signaling among phages.",
+      "titleZh": "任意串扰可以实现噬菌体之间的共享信号。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118254",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118254",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42965863/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "The arbitrium system has transformed our understanding of phage biology by demonstrating that temperate phages communicate through extracellular peptides to coordinate lysis-lysogeny decisions. Initially considered a highly specific signaling pathway restricted to individual phage lineages, arbitrium communication has now been shown to extend beyond lineage boundaries in some phage systems. Recent studies have shown that non-cognate arbitrium peptides can interact with heterologous receptors, providing evidence of inter-phage crosstalk. Here, we synthesize current knowledge of the molecular basis of arbitrium signaling, the structural determinants of peptide-receptor specificity, and the potential ecological and evolutionary consequences of inter-phage communication. We suggest that arbitrium crosstalk may shape phage ecology by mediating competitive and potentially cooperative interactions within shared signaling environments. We also discuss its potential uses in engineered phage systems, synthetic biology, and microbiome engineering. Collectively, the available evidence broadens the concept of viral communication beyond lineage-specific signaling, while the ecological significance and practical applications of arbitrium crosstalk remain to be established.",
+      "summaryZh": "仲裁系统通过证明温带噬菌体通过细胞外肽进行通信来协调裂解-溶源决策，改变了我们对噬菌体生物学的理解。最初被认为是仅限于单个噬菌体谱系的高度特异性信号传导途径，现在已证明任意通讯在某些噬菌体系统中延伸到谱系边界之外。最近的研究表明，非同源任意肽可以与异源受体相互作用，提供噬菌体间串扰的证据。在这里，我们综合了目前关于任意信号传导的分子基础、肽受体特异性的结构决定因素以及噬菌体间通讯的潜在生态和进化后果的知识。我们认为，任意串扰可能通过调节共享信号环境中的竞争性和潜在的合作性相互作用来塑造噬菌体生态。我们还讨论了它在工程噬菌体系统、合成生物学和微生物组工程中的潜在用途。总的来说，现有证据拓宽了病毒传播的概念，超越了谱系特异性信号传导，而任意串扰的生态意义和实际应用仍有待确定。",
+      "translationSource": "6978557eaf3d1f03"
+    },
+    {
+      "pmid": "42955949",
+      "title": "Sense-and-respond: Engineered bacteria drive epithelial repair during gut inflammation.",
+      "titleZh": "感知和响应：工程细菌在肠道炎症期间驱动上皮修复。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118198",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118198",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42955949/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "engineered bacteria"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：engineered bacteria。",
+      "abstractEn": "Zhao et al. 1 engineer a reactive oxygen species-responsive probiotic strain of Escherichia coli that senses intestinal inflammation and responds by locally delivering IL-22-Fc to promote epithelial repair, establishing an integrated sense-and-respond platform for inflammatory bowel disease diagnosis and mucosal healing.",
+      "summaryZh": "赵等人。 1 设计了一种活性氧响应型大肠杆菌益生菌菌株，它能够感知肠道炎症，并通过局部递送 IL-22-Fc 来促进上皮修复，从而建立一个用于炎症性肠病诊断和粘膜愈合的综合感知和响应平台。",
+      "translationSource": "9708c01169874c94"
+    },
+    {
+      "pmid": "42955945",
+      "title": "ALS-linked FUS mutation impairs GEMIN5-dependent mRNA recruitment to neuronal late endosomes.",
+      "titleZh": "ALS 相关的 FUS 突变会损害 GEMIN5 依赖性 mRNA 向神经元晚期内体的募集。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118206",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118206",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42955945/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "endosome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：endosome。",
+      "abstractEn": "Neurons depend on tightly regulated positioning of cellular components to maintain long-distance signaling, but the mechanisms guiding specific mRNAs to distant regions remain unclear. Here, we show that late endosomes function as selective RNA carriers in human motor neurons and uncover the molecular logic guiding their loading. Using APEX2-mediated proximity labeling, we identify the external transcriptome of RAB7A-positive endosomes and find a specific population of mRNAs enriched for endosomal, axonal, and synaptic functions. We find that mRNAs enriched in RAB7A endosomes contain evolutionarily conserved 5'UTRs that act as localization signals, and that the RNA-binding protein GEMIN5 interacts with these regions to promote endosomal RNA recruitment. Finally, we show that there is a conspicuous loss of endosome-associated transcripts in amyotrophic lateral sclerosis-associated conditions, accompanied by the mislocalization of GEMIN5 from endosomes. These findings uncover fundamental principles of RNA compartmentalization and highlight endosomal mRNA loading as a vulnerable axis in neuronal homeostasis.",
+      "summaryZh": "神经元依靠严格调节的细胞成分定位来维持长距离信号传导，但引导特定 mRNA 到达远处区域的机制仍不清楚。在这里，我们展示了晚期内体在人类运动神经元中作为选择性 RNA 载体发挥作用，并揭示了指导其装载的分子逻辑。使用 APEX2 介导的邻近标记，我们鉴定了 RAB7A 阳性内体的外部转录组，并找到了富含内体、轴突和突触功能的特定 mRNA 群体。我们发现，RAB7A 内体中富集的 mRNA 含有进化上保守的 5'UTR，可作为定位信号，并且 RNA 结合蛋白 GEMIN5 与这些区域相互作用，促进内体 RNA 募集。最后，我们发现，在肌萎缩侧索硬化症相关病症中，内体相关转录物明显丢失，并伴有 GEMIN5 从内体的错误定位。这些发现揭示了 RNA 区室化的基本原理，并强调内体 mRNA 负载是神经元稳态中的一个脆弱轴。",
+      "translationSource": "e06578859058c4ae"
+    },
+    {
+      "pmid": "42949915",
+      "title": "Stress hyperglycemia impairs FOXK2-dependent macrophage cardiac repair after myocardial infarction.",
+      "titleZh": "应激性高血糖会损害心肌梗死后 FOXK2 依赖性巨噬细胞心脏修复。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118203",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118203",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42949915/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteasome",
+        "ubiquitin-proteasome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome, ubiquitin-proteasome。",
+      "abstractEn": "Stress hyperglycemia (SHG) predicts poor outcomes after myocardial infarction (MI), but the underlying mechanisms remain unclear. Here, we identify FOXK2 as a key regulator of macrophage-mediated cardiac repair. FOXK2 expression was reduced in cardiac macrophages from hyperglycemic mice after MI and in peripheral blood mononuclear cells from patients with MI with SHG, whereas macrophage-specific FOXK2 deficiency aggravated cardiac injury. Under high-glucose conditions, FOXK2 was glycosylated at T552 by O-GlcNAc transferase, promoting its ubiquitin-proteasome-dependent degradation. Mass spectrometry and functional assays showed that the FOXK2 T552A variant resisted hyperglycemia-induced degradation. Integrated CUT&Tag and RNA-seq analyses revealed that FOXK2 restrained pro-inflammatory cytokine expression by suppressing H3K27 acetylation. Thus, our findings identify FOXK2 as a critical regulator that supports cardiac repair during hyperglycemia, and targeting excessive FOXK2 O-GlcNAcylation may offer a therapeutic strategy for patients with MI and SHG.",
+      "summaryZh": "应激性高血糖（SHG）可预测心肌梗死（MI）后的不良预后，但其潜在机制仍不清楚。在这里，我们将 FOXK2 确定为巨噬细胞介导的心脏修复的关键调节因子。 MI后高血糖小鼠的心脏巨噬细胞以及患有SHG的MI患者的外周血单核细胞中FOXK2表达降低，而巨噬细胞特异性FOXK2缺乏会加重心脏损伤。在高葡萄糖条件下，FOXK2 在 T552 处被 O-GlcNAc 转移酶糖基化，促进其泛素蛋白酶体依赖性降解。质谱分析和功能分析表明 FOXK2 T552A 变体可抵抗高血糖诱导的降解。综合 CUT&Tag 和 RNA-seq 分析表明，FOXK2 通过抑制 H3K27 乙酰化来抑制促炎细胞因子的表达。因此，我们的研究结果确定 FOXK2 是支持高血糖期间心脏修复的关键调节因子，并且针对过度的 FOXK2 O-GlcNAcNA 酰化可能为 MI 和 SHG 患者提供治疗策略。",
+      "translationSource": "91560f125852d140"
+    },
+    {
+      "pmid": "42945215",
+      "title": "Early mitophagy defects and impaired mitochondrial energy metabolism drive target organ damage progression: Lessons from the Fabry heart.",
+      "titleZh": "早期线粒体自噬缺陷和线粒体能量代谢受损导致靶器官损伤进展：法布里心脏的教训。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118183",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118183",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42945215/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome",
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal。",
+      "abstractEn": "Increasing evidence supports a pathogenic role for impaired energy metabolism in organ damage. Genetic diseases provide opportunities to investigate these mechanisms, as exemplified by Fabry disease (FD), caused by an α-galactosidase A (GLA) deficiency and globotriaosylceramide (Gb3) accumulation, with cardiomyopathy as the leading cause of death. Beyond Gb3 storage, impaired energy metabolism may contribute to cardiomyopathy. Here, we demonstrate mitochondrial dysfunction in FD heart and its therapeutic targeting. Using a humanized FD mouse model (R301Q-Tg/GLA knockout), embryonic fibroblasts, and neonatal and adult cardiomyocytes, we found impaired mitophagy and mitochondrial respiration, increased reactive oxygen species, and a vicious cycle aggravating lysosomal dysfunction. These defects progressed with age, causing accumulation of dysfunctional mitochondria, energetic failure, apoptosis, cardiac hypertrophy, and diastolic dysfunction. L-arginine, promoting NO/PGC-1α-dependent mitochondrial rescue, prevented cardiac abnormalities. Our findings identify mitochondrial dysfunction as a key driver of FD cardiomyopathy and reveal the lysosome-mitochondria axis as a targetable pathway in FD and beyond.",
+      "summaryZh": "越来越多的证据支持能量代谢受损在器官损伤中的致病作用。遗传疾病为研究这些机制提供了机会，例如法布里病 (FD)，它是由 α-半乳糖苷酶 A (GLA) 缺乏和三酰神经酰胺 (Gb3) 积累引起的，心肌病是导致死亡的主要原因。除了 Gb3 存储之外，能量代谢受损也可能导致心肌病。在这里，我们展示了 FD 心脏中的线粒体功能障碍及其治疗靶点。使用人源化 FD 小鼠模型（R301Q-Tg/GLA 敲除）、胚胎成纤维细胞以及新生儿和成人心肌细胞，我们发现线粒体自噬和线粒体呼吸受损、活性氧增加以及加剧溶酶体功能障碍的恶性循环。这些缺陷随着年龄的增长而进展，导致功能失调的线粒体积累、能量衰竭、细胞凋亡、心脏肥大和舒张功能障碍。 L-精氨酸可促进 NO/PGC-1α 依赖性线粒体救援，预防心脏异常。我们的研究结果确定线粒体功能障碍是 FD 心肌病的关键驱动因素，并揭示溶酶体-线粒体轴是 FD 及其他疾病的可靶向途径。",
+      "translationSource": "d1724b634bab968c"
+    },
+    {
+      "pmid": "42945212",
+      "title": "Mesothelin-induced lysosomal biogenesis sustains neutrophil longevity to drive brain metastasis.",
+      "titleZh": "间皮素诱导的溶酶体生物发生维持中性粒细胞的寿命以驱动脑转移。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118181",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118181",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42945212/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "Tumor-associated neutrophil (TAN) enrichment is a defining feature and driving force of brain metastases (BrMs), a leading cause of death in solid tumors. Yet, the mechanisms governing TAN enrichment in BrM remains undefined. Herein, we demonstrate that BrM cell-derived shed soluble mesothelin (sMSLN) critically prolongs neutrophil survival to facilitate tumor cell colonization and outgrowth in the brain. Specifically, sMSLN binds to toll-like receptor 4 (TLR4) on neutrophil to activate the JAK2-STAT3 pathway. This activation promotes lysosomal biogenesis and function, reducing cellular reactive oxygen species (ROS) and inhibiting neutrophil apoptosis. Neutrophil depletion or TLR4-STAT3 blockade abrogates sMSLN-induced BrM progression. Targeting MSLN with Anetumab effectively reduces TAN enrichment, and combining this with TLR4 inhibition synergistically suppresses lung cancer BrM. Our findings establish a critical role for tumor cell-derived sMSLN in sustaining neutrophil longevity and driving BrM, highlighting the sMSLN-TLR4 axis as a promising therapeutic target for brain metastatic tumors.",
+      "summaryZh": "肿瘤相关中性粒细胞 (TAN) 富集是脑转移 (BrM) 的一个决定性特征和驱动力，而脑转移是实体瘤死亡的主要原因。然而，控制 BrM 中 TAN 富集的机制仍不明确。在此，我们证明 BrM 细胞衍生的可溶性间皮素 (sMSLN) 可以显着延长中性粒细胞的存活时间，从而促进肿瘤细胞在大脑中定植和生长。具体来说，sMSLN 与中性粒细胞上的 Toll 样受体 4 (TLR4) 结合，激活 JAK2-STAT3 通路。这种激活促进溶酶体的生物发生和功能，减少细胞活性氧（ROS）并抑制中性粒细胞凋亡。中性粒细胞耗竭或 TLR4-STAT3 阻断可消除 sMSLN 诱导的 BrM 进展。使用 Anetumab 靶向 MSLN 可有效降低 TAN 富集，并将其与 TLR4 抑制相结合可协同抑制肺癌 BrM。我们的研究结果确立了肿瘤细胞衍生的 sMSLN 在维持中性粒细胞寿命和驱动 BrM 方面的关键作用，强调 sMSLN-TLR4 轴作为脑转移肿瘤的有前途的治疗靶点。",
+      "translationSource": "50ffef0207d57bf7"
+    },
+    {
+      "pmid": "42905518",
+      "title": "SMURFs regulate mesendoderm differentiation through SMAD2-dependent ubiquitination of CDK9.",
+      "titleZh": "SMURF 通过 SMAD2 依赖性 CDK9 泛素化来调节中内胚层分化。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118172",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118172",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42905518/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteasome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
+      "abstractEn": "Precise control of transcriptional timing is essential during embryonic development, where dynamic gene expression programs govern lineage specification. Promoter-proximal pausing of RNA polymerase II (Pol II) and its regulated release into productive elongation constitute a critical checkpoint in transcriptional regulation. Nodal, a transforming growth factor β (TGF-β) family morphogen, promotes mesendoderm differentiation through SMAD2-dependent transcription, in part by promoting cyclin-dependent kinase 9 (CDK9)-mediated release of paused Pol II. While mechanisms of transcriptional activation downstream of Nodal are well characterized, how this transcriptional program is attenuated during gastrulation remains unclear. Here, we show that E3 ubiquitin ligases SMAD Ubiquitination Regulatory Factor (SMURF) 1 and SMURF2 are critical regulators of SMAD2-driven transcription. SMURF1/2 ubiquitinate CDK9 and promote its proteasome-mediated degradation, thereby restraining CDK9-dependent promoter-proximal pause release and productive transcription of SMAD2-dependent genes. Loss of SMURF function stabilizes CDK9, increases its occupancy at SMAD2 target genes, and enhances Pol II pause release, thereby sustaining mesendodermal gene expression. These findings reveal a ubiquitin-dependent mechanism that restricts morphogen-induced gene expression and ensures timely developmental progression. Published by Elsevier Inc.",
+      "summaryZh": "转录时间的精确控制在胚胎发育过程中至关重要，其中动态基因表达程序控制着谱系规范。 RNA 聚合酶 II (Pol II) 的启动子近端暂停及其调节释放到生产性延伸构成了转录调控的关键检查点。 Nodal 是一种转化生长因子 β (TGF-β) 家族形态发生素，通过 SMAD2 依赖性转录促进中内胚层分化，部分是通过促进细胞周期蛋白依赖性激酶 9 (CDK9) 介导的暂停 Pol II 的释放。虽然 Nodal 下游转录激活机制已得到很好的表征，但这种转录程序在原肠胚形成过程中如何减弱仍不清楚。在这里，我们证明 E3 泛素连接酶 SMAD 泛素化调节因子 (SMURF) 1 和 SMURF2 是 SMAD2 驱动转录的关键调节因子。 SMURF1/2 泛素化 CDK9 并促进其蛋白酶体介导的降解，从而抑制 CDK9 依赖性启动子近端暂停释放和 SMAD2 依赖性基因的高效转录。 SMURF 功能的丧失可稳定 CDK9，增加其对 SMAD2 靶基因的占据，并增强 Pol II 暂停释放，从而维持中内胚层基因表达。这些发现揭示了一种泛素依赖性机制，该机制限制形态发生素诱导的基因表达并确保及时的发育进展。由爱思唯尔公司出版",
+      "translationSource": "39a6158f369fb120"
+    },
+    {
+      "pmid": "42895853",
+      "title": "The conserved NUS-1/DHDDS-1 complex links N-glycosylation to lipid and lysosomal homeostasis in C. elegans.",
+      "titleZh": "保守的 NUS-1/DHDDS-1 复合物将 N-糖基化与线虫中的脂质和溶酶体稳态联系起来。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-24",
+      "doi": "10.1016/j.celrep.2026.118178",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118178",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42895853/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "N-glycosylation is essential for proteome integrity, yet the systemic roles of the cis-prenyltransferase (cis-PT) complex remain poorly defined. Using Caenorhabditis elegans, we demonstrate that this complex is a dual regulator of global lipid and lysosomal homeostasis. Mechanistically, NUS-1 physically associates with the core oligosaccharyltransferase (OST) complex to coordinate N-glycan transfer. Loss of NUS-1/DHDDS-1 triggers endoplasmic reticulum stress, lysosomal collapse, and systemic lipopenia. This lipid defect arises from impaired N-glycosylation of the SREBP cleavage-activating protein (SCAP). cis-PT deficiency causes unglycosylated SCAP to undergo massive degradation and absolute physical entrapment within the ER, preventing SREBP nuclear translocation and downstream lipid synthesis. Furthermore, pathogenic mutations cause dysfunction through distinct molecular mechanisms: pocket integrity disruption or catalytic impairment. These findings uncover an essential crosstalk between protein glycosylation and global lipid metabolism, providing a mechanistic framework for understanding the systemic pathophysiology of congenital disorders of glycosylation (CDG).",
+      "summaryZh": "N-糖基化对于蛋白质组完整性至关重要，但顺式异戊二烯基转移酶 (cis-PT) 复合物的系统作用仍不清楚。使用秀丽隐杆线虫，我们证明该复合物是整体脂质和溶酶体稳态的双重调节剂。从机制上讲，NUS-1 与核心寡糖转移酶 (OST) 复合物物理结合以协调 N-聚糖转移。 NUS-1/DHDDS-1 的缺失会引发内质网应激、溶酶体塌陷和全身性脂肪减少。这种脂质缺陷是由 SREBP 裂解激活蛋白 (SCAP) 的 N-糖基化受损引起的。 cis-PT 缺乏会导致未糖基化的 SCAP 发生大量降解并绝对物理截留在 ER 内，从而阻止 SREBP 核转位和下游脂质合成。此外，致病突变通过不同的分子机制导致功能障碍：口袋完整性破坏或催化损伤。这些发现揭示了蛋白质糖基化与整体脂质代谢之间的重要串扰，为理解先天性糖基化障碍（CDG）的系统病理生理学提供了机制框架。",
+      "translationSource": "818720254c8b97f0"
     },
     {
       "pmid": "43063282",
@@ -330,27 +627,6 @@
       "translationSource": "4434e4f437b40da3"
     },
     {
-      "pmid": "43043758",
-      "title": "Dual augmentation of STMN2 and GRN delays disease progression through coordinated axonal and neuroimmune support in ALS models.",
-      "titleZh": "STMN2 和 GRN 的双重增强通过 ALS 模型中协调的轴突和神经免疫支持来延迟疾病进展。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-11-17",
-      "doi": "10.1016/j.celrep.2026.118305",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118305",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43043758/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
-      "abstractEn": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder primarily driven by TAR DNA-binding protein 43 (TDP-43) proteinopathy, which triggers early axonal disintegration and disrupts central nervous system homeostasis. Current therapeutic options remain limited. To address these core pathologies, we developed a dual-gene therapeutic strategy that simultaneously restores two pivotal factors: progranulin (GRN), a multifunctional effector critical for lysosomal function and neuroinflammation regulation, and stathmin-2 (STMN2), an essential regulator of axonal integrity and regeneration whose loss is directly linked to TDP-43 pathology. In TDP-43 A315T transgenic mice, this combined therapy significantly extended survival, preserved motor performance, and maintained neuromuscular integrity. In human iPSC-derived motor neurons, the dual therapy promoted axonal regeneration following injury. Mechanistically, treatment coordinately restored axonal and synaptic gene programs in motor neurons while upregulating lysosomal pathways in microglia and neuronal support genes in astrocytes, collectively rebalancing neuronal and glial function. These findings establish that dual augmentation of GRN and STMN2 represents a potential therapeutic strategy for ALS.",
-      "summaryZh": "肌萎缩侧索硬化症 (ALS) 是一种致命的神经退行性疾病，主要由 TAR DNA 结合蛋白 43 (TDP-43) 蛋白病驱动，该蛋白病会引发早期轴突崩解并破坏中枢神经系统稳态。目前的治疗选择仍然有限。为了解决这些核心病理，我们开发了一种双基因治疗策略，可同时恢复两个关键因子：颗粒体蛋白前体（GRN），一种对溶酶体功能和神经炎症调节至关重要的多功能效应物，以及stathmin-2（STMN2），一种轴突完整性和再生的重要调节因子，其缺失与TDP-43病理直接相关。在 TDP-43 A315T 转基因小鼠中，这种联合疗法显着延长了生存期，保留了运动性能，并维持了神经肌肉完整性。在人类 iPSC 衍生的运动神经元中，双重疗法促进了损伤后的轴突再生。从机制上讲，治疗协调恢复运动神经元中的轴突和突触基因程序，同时上调小胶质细胞中的溶酶体途径和星形胶质细胞中的神经元支持基因，共同重新平衡神经元和神经胶质功能。这些发现证实 GRN 和 STMN2 的双重增强代表了 ALS 的潜在治疗策略。",
-      "translationSource": "321e7abb51b86c65"
-    },
-    {
       "pmid": "43039361",
       "title": "An open agentic AI co-scientist for clinical and biomedical discovery.",
       "titleZh": "一位致力于临床和生物医学发现的开放代理人工智能联合科学家。",
@@ -370,27 +646,6 @@
       "abstractEn": "Biomedical research is constrained by the time and domain expertise required to analyze increasingly large and complex datasets. Here we present OpenScientist, an open-source agentic AI co-scientist designed to address this gap by investigating scientist-defined queries and generating verifiable, data-grounded analyses. OpenScientist was evaluated by domain experts across five biomedical case studies, completing analyses in minutes that otherwise would take months of human time and expertise. It accurately quantified Alzheimer's blood biomarker performance, generated a plasma proteomic survival model that predicted survival in a hidden-evaluation cohort, proposed a reproducible mechanism linking tau pathology to altered lysosomal acidification, generated multiple myeloma hypotheses validated in an external cohort with attenuated signal in randomized controls, and demonstrated concordance with an independent human analysis in a blinded, prespecified proteomic comparison. These results support the use of OpenScientist to assist biomedical data analysis in concert with human experts. To support research involving sensitive clinical datasets, OpenScientist can operate in a fully air-gapped environment using open-source models for inference. OpenScientist demonstrates that open, auditable, agentic AI can support real-world clinical research by researching the literature, generating hypotheses, executing analyses, and generating insights from complex datasets.",
       "summaryZh": "生物医学研究受到分析日益庞大和复杂的数据集所需的时间和领域专业知识的限制。在这里，我们介绍 OpenScientist，这是一位开源代理 AI 联合科学家，旨在通过调查科学家定义的查询并生成可验证的、基于数据的分析来解决这一差距。 OpenScientist 由领域专家针对五个生物医学案例研究进行了评估，在几分钟内完成分析，否则需要花费数月的时间和专业知识。它准确量化了阿尔茨海默病的血液生物标志物表现，生成了一个血浆蛋白质组生存模型，预测隐藏评估队列中的生存，提出了一种将 tau 病理学与溶酶体酸化改变联系起来的可重复机制，生成了在随机对照中信号减弱的外部队列中验证的多发性骨髓瘤假设，并在盲法、预先指定的蛋白质组比较中证明了与独立人体分析的一致性。这些结果支持使用 OpenScientist 与人类专家一起协助生物医学数据分析。为了支持涉及敏感临床数据集的研究，OpenScientist 可以使用开源模型进行推理，在完全隔离的环境中运行。 OpenScientist 证明，开放、可审核、代理的人工智能可以通过研究文献、生成假设、执行分析以及从复杂数据集中生成见解来支持现实世界的临床研究。",
       "translationSource": "4d60fd0d0623e3f6"
-    },
-    {
-      "pmid": "43043755",
-      "title": "Loss of schizophrenia and bipolar disorder risk gene Akap11 disrupts astrocyte lipid metabolism and increases neuronal activity.",
-      "titleZh": "精神分裂症和双相情感障碍风险基因 Akap11 的缺失会扰乱星形胶质细胞脂质代谢并增加神经元活动。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-11-16",
-      "doi": "10.1016/j.celrep.2026.118311",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118311",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43043755/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "A-Kinase Anchoring Protein 11 (AKAP11) is a shared genetic risk factor for schizophrenia and bipolar disorder with poorly understood brain function. Through multi-omic analysis of Akap11 mutant mouse brains and astrocytes, we identify significant transcriptomic, proteomic, and metabolomic alterations. We observe upregulated cholesterol and fatty acid metabolism, elevated cAMP/PKA signaling, and accumulation of cholesteryl esters, triacylglycerols, ceramides, and glycerophospholipids, manifesting as increased lipid droplets in mutant astrocytes. Mechanistically, AKAP11 functions as an autophagy receptor mediating PKA degradation, requiring interaction with ER-resident VAP proteins to regulate lipid homeostasis. In neuron-astrocyte co-culture, astrocytic Akap11 loss increases excitatory neurotransmission and activity in human iPSC-derived neurons. In vivo, pharmacologic targeting of lipid metabolism partially reduces lipid accumulation in Akap11 mutant brains, whereas lithium carbonate further exacerbates this accumulation. Collectively, these findings link AKAP11-mediated lipid and synaptic dysregulation to psychiatric disease risk, highlighting the potential role of astrocytes in these disorders.",
-      "summaryZh": "A 激酶锚定蛋白 11 (AKAP11) 是精神分裂症和双相情感障碍的共同遗传风险因素，人们对大脑功能知之甚少。通过对 Akap11 突变小鼠大脑和星形胶质细胞进行多组学分析，我们发现了显着的转录组、蛋白质组和代谢组改变。我们观察到胆固醇和脂肪酸代谢上调，cAMP/PKA 信号传导升高，以及胆固醇酯、三酰甘油、神经酰胺和甘油磷脂的积累，表现为突变星形胶质细胞中脂滴的增加。从机制上讲，AKAP11 作为介导 PKA 降解的自噬受体发挥作用，需要与内质网驻留的 VAP 蛋白相互作用来调节脂质稳态。在神经元-星形胶质细胞共培养中，星形胶质细胞 Akap11 缺失会增加人 iPSC 衍生神经元的兴奋性神经传递和活性。在体内，脂质代谢的药物靶向部分减少了 Akap11 突变体大脑中的脂质积累，而碳酸锂进一步加剧了这种积累。总的来说，这些发现将 AKAP11 介导的脂质和突触失调与精神疾病风险联系起来，强调了星形胶质细胞在这些疾病中的潜在作用。",
-      "translationSource": "c4dd6d694181f15f"
     },
     {
       "pmid": "43024714",
@@ -820,27 +1075,6 @@
       "translationSource": "665f091b642ab2b1"
     },
     {
-      "pmid": "43013396",
-      "title": "TNIP1 acts as an aggrephagy receptor that assembles clearance machinery for protein aggregate removal.",
-      "titleZh": "TNIP1 充当聚集吞噬受体，组装清除机制以去除蛋白质聚集体。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-11-10",
-      "doi": "10.1016/j.celrep.2026.118283",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118283",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43013396/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Selective autophagy receptors recognize and recruit harmful intracellular components to autophagosomes for degradation, and their dysfunction is linked to neurodegeneration, metabolic disorders, and cancer. Here, we identified TNFAIP3 interacting protein 1 (TNIP1) as an aggrephagy receptor implicated in neurodegenerative diseases. TNIP1 accumulated at polyubiquitinated protein aggregates upon proteotoxic stress. Genetic depletion of TNIP1 reduced protein aggregate clearance and increased axonal degeneration under proteotoxic stress. Mechanistically, TNIP1 enhanced protein aggregate clearance by assembling aggrephagy receptors, such as SQSTM1/p62 and TAX1BP1, onto protein aggregates. Gene expression analysis revealed that TNIP1 expression levels are reduced in patients with amyotrophic lateral sclerosis (ALS) with TAR DNA-binding protein 43 (TDP-43) inclusion pathology. Additionally, an ALS-associated TNIP1 mutant exhibited impaired association with TDP-43 aggregates and failed to rescue their autophagy-mediated degradation. These findings establish TNIP1 as an aggrephagy receptor and reveal its potential role as a therapeutic target for ALS and other proteinopathies.",
-      "summaryZh": "选择性自噬受体识别有害的细胞内成分并将其招募至自噬体进行降解，其功能障碍与神经退行性变、代谢紊乱和癌症有关。在这里，我们确定 TNFAIP3 相互作用蛋白 1 (TNIP1) 是一种与神经退行性疾病有关的聚集吞噬受体。 TNIP1 在蛋白毒性应激下在多泛素化蛋白聚集体中积累。 TNIP1 的基因缺失降低了蛋白质聚集物的清除率，并增加了蛋白质毒性应激下的轴突变性。从机制上讲，TNIP1 通过将吞噬受体（例如 SQSTM1/p62 和 TAX1BP1）组装到蛋白质聚集体上来增强蛋白质聚集体清除。基因表达分析显示，具有 TAR DNA 结合蛋白 43 (TDP-43) 包涵体病理学的肌萎缩侧索硬化症 (ALS) 患者中 TNIP1 表达水平降低。此外，ALS 相关的 TNIP1 突变体表现出与 TDP-43 聚集体的关联受损，并且未能挽救其自噬介导的降解。这些发现将 TNIP1 确立为一种聚集吞噬受体，并揭示了其作为 ALS 和其他蛋白质病治疗靶点的潜在作用。",
-      "translationSource": "14e31d52f7f43664"
-    },
-    {
       "pmid": "43003864",
       "title": "Absolute quantification and profiling of cellular tRNAs by nanopore sequencing and a deep learning classifier.",
       "titleZh": "通过纳米孔测序和深度学习分类器对细胞 tRNA 进行绝对定量和分析。",
@@ -903,27 +1137,6 @@
       "abstractEn": "Microsatellite-stable (MSS) colorectal cancer (CRC) is a molecularly complex and clinically challenging disease subtype, lacking effective targeted therapies. Leveraging multiomic data from ∼2,000 tumor samples (including 316MSS CRCs not previously profiled) representing ∼4,500 molecular profiles and 195,246 single cells/nuclei, we uncover complex biology and therapeutic vulnerabilities. Application of a multiomic-phenomic integrative framework, including iPhenMap (a machine-learning tool), reveals complex molecular programs, including replication stress, right-sided biology, glutaminolysis-driven metabolic reprogramming, and MYC-E2F transcriptional networks governing epigenetic remodeling and perineural invasion. Focusing on RAS-mutant MSS CRC, functional validation in state-of-the-art patient-derived tumoroid and matched xenograft models confirms focal adhesion kinase (FAK), phosphoinositide-dependent kinase (PDK)1/2, and proteasome inhibition as potential therapeutic strategies when combined with mitogen-activated protein kinase (MEK) blockade. This work underscores the power of integrated multiomic profiling and functional modeling to refine potential treatment approaches in MSS CRC patient populations.",
       "summaryZh": "微卫星稳定（MSS）结直肠癌（CRC）是一种分子复杂且具有临床挑战性的疾病亚型，缺乏有效的靶向治疗。利用代表约 4,500 个分子谱和 195,246 个单细胞/细胞核的约 2,000 个肿瘤样本（包括先前未分析的 316MSS CRC）的多组学数据，我们揭示了复杂的生物学和治疗漏洞。应用多组学-表型组整合框架，包括 iPhenMap（一种机器学习工具），揭示了复杂的分子程序，包括复制应激、右侧生物学、谷氨酰胺分解驱动的代谢重编程以及控制表观遗传重塑和神经周围侵袭的 MYC-E2F 转录网络。专注于 RAS 突变 MSS CRC，在最先进的患者源性肿瘤和匹配的异种移植模型中进行的功能验证证实，粘着斑激酶 (FAK)、磷酸肌醇依赖性激酶 (PDK)1/2 和蛋白酶体抑制与丝裂原激活蛋白激酶 (MEK) 阻断相结合时是潜在的治疗策略。这项工作强调了综合多组学分析和功能建模的力量，以完善 MSS CRC 患者群体的潜在治疗方法。",
       "translationSource": "5b7d049eff591005"
-    },
-    {
-      "pmid": "42998255",
-      "title": "Proteolytic dissection of eIF4G reveals that closed-loop mRNP formation is dispensable for bulk translation in mammalian cells.",
-      "titleZh": "eIF4G 的蛋白水解解剖表明，闭环 mRNA 的形成对于哺乳动物细胞中的批量翻译来说是可有可无的。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-11-07",
-      "doi": "10.1016/j.celrep.2026.118259",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118259",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42998255/",
-      "categories": [
-        "靶向蛋白降解"
-      ],
-      "matchedTerms": [
-        "degron"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：degron。",
-      "abstractEn": "The \"closed-loop\" mRNP, in which the 5' cap and 3' poly(A) tail are bridged by eIF4E-eIF4G-PABP interactions, has been proposed to drive efficient translation. Direct rigorous tests of this model in mammalian cells have remained elusive. Using auxin-inducible degrons to acutely deplete eIF4G1, we find that global translation is only partially reduced and recovers without restoration of eIF4G1 levels. We identify eIF4G3 as an underappreciated contributor to basal translation that buffers translational output upon eIF4G1 loss. eIF4G1 mutants reveal that PABP binding by eIF4G1 is dispensable for bulk protein synthesis. Further, PABP depletion has no immediate effect on protein synthesis but instead destabilizes poly(A) mRNA. In contrast, the N-terminal enteroviral cleavage product (2A-cp N ) is a potent, dominant translational repressor that requires both PABP- and eIF4E-binding domains for inhibition. These findings suggest that the eIF4G-PABP closed-loop architecture is not required for productive initiation but may be actively co-opted for translational silencing.",
-      "summaryZh": "“闭环”mRNP（其中 5' 帽和 3' Poly(A) 尾通过 eIF4E-eIF4G-PABP 相互作用桥接）已被提议用于驱动高效翻译。在哺乳动物细胞中对该模型进行直接严格的测试仍然难以实现。使用生长素诱导的降解决定子来急剧消耗 eIF4G1，我们发现全局翻译仅部分减少并恢复，而没有恢复 eIF4G1 水平。我们认为 eIF4G3 是基础翻译的一个未被充分认识的贡献者，它可以在 eIF4G1 丢失时缓冲翻译输出。 eIF4G1 突变体表明，eIF4G1 结合 PABP 对于大量蛋白质合成来说是可有可无的。此外，PABP 耗尽对蛋白质合成没有直接影响，但会破坏 Poly(A) mRNA 的稳定性。相比之下，N 端肠道病毒裂解产物 (2A-cp N ) 是一种有效的显性翻译抑制因子，需要 PABP 和 eIF4E 结合域进行抑制。这些发现表明，eIF4G-PABP 闭环架构不是生产启动所必需的，但可能会被积极地用于翻译沉默。",
-      "translationSource": "a24ddcb63f19e491"
     },
     {
       "pmid": "42993847",
@@ -1185,28 +1398,6 @@
       "translationSource": "8e1bb1bf25efeccf"
     },
     {
-      "pmid": "42976006",
-      "title": "HRS dephosphorylation at membrane contact sites promotes sorting within multivesicular endosomes.",
-      "titleZh": "膜接触位点的 HRS 去磷酸化促进多囊泡内体内的分选。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-11-03",
-      "doi": "10.1016/j.celrep.2026.118222",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118222",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42976006/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosomal",
-        "endosome"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal, endosome。",
-      "abstractEn": "HRS is a receptor tyrosine kinase substrate and ESCRT machinery component. It enables sorting of ubiquitylated cargo into multivesicular endosomes (MVEs) for lysosomal degradation but also functions in receptor recycling. We show that co-depletion of its ESCRT-0 binding partners, STAM1 and STAM2, recapitulates defects in EGF receptor (EGFR) sorting onto intraluminal vesicles (ILVs) but does not mirror the increased MVE size evident after HRS depletion. Using mutagenesis of the endogenous gene or introduction of APEX2-tagged HRS variants, we find that HRS Y329/334 phosphorylation is dispensable for EGFR sorting and MVE size control. AnnexinA1 mediates ER:endosomal membrane contacts and promotes EGF-stimulated ILV formation. We show that reduced ILV formation on AnnexinA1 depletion is accompanied by increased HRS phosphorylation, likely through reduced HRS dephosphorylation by ER-localised PTP1B. Conversely, Y329/334 mutation renders ILV formation insensitive to AnnexinA1 depletion. Our data suggest that rapid HRS dephosphorylation at ER:MVE contacts promotes efficient ILV formation.",
-      "summaryZh": "HRS 是受体酪氨酸激酶底物和 ESRT 机械组件。它能够将泛素化的货物分类到多囊泡内体 (MVE) 中进行溶酶体降解，同时也在受体回收中发挥作用。我们发现，其 ESCRT-0 结合伴侣 STAM1 和 STAM2 的共同耗尽，重现了 EGF 受体 (EGFR) 分类到管腔内囊泡 (ILV) 上的缺陷，但并不反映 HRS 耗尽后明显增加的 MVE 大小。通过内源基因的诱变或引入 APEX2 标记的 HRS 变体，我们发现 HRS Y329/334 磷酸化对于 EGFR 分选和 MVE 大小控制是可有可无的。膜联蛋白 A1 介导 ER：内体膜接触并促进 EGF 刺激的 ILV 形成。我们发现，AnnexinA1 耗尽时 ILV 形成的减少伴随着 HRS 磷酸化的增加，这可能是通过 ER 定位的 PTP1B 减少 HRS 去磷酸化来实现的。相反，Y329/334 突变使 ILV 形成对annexinA1 耗尽不敏感。我们的数据表明，ER:MVE 接触处的快速 HRS 去磷酸化可促进有效的 ILV 形成。",
-      "translationSource": "0cf1b242796d03ba"
-    },
-    {
       "pmid": "42897348",
       "title": "Molecular predictors of minimal residual disease in newly diagnosed multiple myeloma treated with quadruplet therapy.",
       "titleZh": "用四联疗法治疗新诊断的多发性骨髓瘤的微小残留病的分子预测因子。",
@@ -1443,27 +1634,6 @@
       "translationSource": "3daa0938a97c6713"
     },
     {
-      "pmid": "42965863",
-      "title": "Arbitrium crosstalk enables shared signaling among phages.",
-      "titleZh": "任意串扰可以实现噬菌体之间的共享信号。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-31",
-      "doi": "10.1016/j.celrep.2026.118254",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118254",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42965863/",
-      "categories": [
-        "合成生物学"
-      ],
-      "matchedTerms": [
-        "synthetic biology"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
-      "abstractEn": "The arbitrium system has transformed our understanding of phage biology by demonstrating that temperate phages communicate through extracellular peptides to coordinate lysis-lysogeny decisions. Initially considered a highly specific signaling pathway restricted to individual phage lineages, arbitrium communication has now been shown to extend beyond lineage boundaries in some phage systems. Recent studies have shown that non-cognate arbitrium peptides can interact with heterologous receptors, providing evidence of inter-phage crosstalk. Here, we synthesize current knowledge of the molecular basis of arbitrium signaling, the structural determinants of peptide-receptor specificity, and the potential ecological and evolutionary consequences of inter-phage communication. We suggest that arbitrium crosstalk may shape phage ecology by mediating competitive and potentially cooperative interactions within shared signaling environments. We also discuss its potential uses in engineered phage systems, synthetic biology, and microbiome engineering. Collectively, the available evidence broadens the concept of viral communication beyond lineage-specific signaling, while the ecological significance and practical applications of arbitrium crosstalk remain to be established.",
-      "summaryZh": "仲裁系统通过证明温带噬菌体通过细胞外肽进行通信来协调裂解-溶源决策，改变了我们对噬菌体生物学的理解。最初被认为是仅限于单个噬菌体谱系的高度特异性信号传导途径，现在已证明任意通讯在某些噬菌体系统中延伸到谱系边界之外。最近的研究表明，非同源任意肽可以与异源受体相互作用，提供噬菌体间串扰的证据。在这里，我们综合了目前关于任意信号传导的分子基础、肽受体特异性的结构决定因素以及噬菌体间通讯的潜在生态和进化后果的知识。我们认为，任意串扰可能通过调节共享信号环境中的竞争性和潜在的合作性相互作用来塑造噬菌体生态。我们还讨论了它在工程噬菌体系统、合成生物学和微生物组工程中的潜在用途。总的来说，现有证据拓宽了病毒传播的概念，超越了谱系特异性信号传导，而任意串扰的生态意义和实际应用仍有待确定。",
-      "translationSource": "6978557eaf3d1f03"
-    },
-    {
       "pmid": "42962024",
       "title": "A dual-targeting lipid nanoparticle delivery system for precision phage therapy against multidrug-resistant Gram-negative bacteria.",
       "titleZh": "一种双靶向脂质纳米颗粒递送系统，用于针对多重耐药革兰氏阴性菌的精准噬菌体治疗。",
@@ -1507,27 +1677,6 @@
       "translationSource": "bdf0baaed3f04616"
     },
     {
-      "pmid": "42965864",
-      "title": "Clusterin, through exercise-mediated liver-heart crosstalk, promotes heart regeneration after myocardial infarction.",
-      "titleZh": "凝聚素通过运动介导的肝-心串扰，促进心肌梗塞后的心脏再生。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-30",
-      "doi": "10.1016/j.celrep.2026.118234",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118234",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42965864/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "proteasome"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
-      "abstractEn": "Loss of cardiomyocytes drives cardiac remodeling and ultimately leads to heart failure, highlighting the need to promote cardiac regeneration. Exercise has been known to enhance cardiac repair and stimulate cardiomyocyte proliferation; however, the underlying mechanisms remain unclear. In this study, we demonstrated that exercise-induced exerkine clusterin mediates the pro-regenerative effects of running plasma on cardiac repair and cardiomyocyte proliferation following myocardial infarction (MI). Cardiac-specific Clu knockout attenuated, whereas clusterin overexpression enhanced, post-MI cardiac regeneration. Recombinant clusterin administration promoted heart regeneration in adult mice after MI. Mechanistically, clusterin activated NF-κB via proteasome-dependent IκBα degradation through direct binding with IκBα. Furthermore, the liver was identified as the major source of exercise-induced circulating clusterin; hepatocyte-specific Clu knockdown abolished the stimulatory effect of exercise plasma on cardiac regeneration. This study reveals a liver-heart crosstalk mechanism by which exercise-induced clusterin promotes cardiomyocyte proliferation, positioning clusterin as a potential therapeutic target for post-MI heart failure.",
-      "summaryZh": "心肌细胞的损失会导致心脏重塑并最终导致心力衰竭，这凸显了促进心脏再生的必要性。众所周知，运动可以增强心脏修复并刺激心肌细胞增殖。然而，其根本机制仍不清楚。在这项研究中，我们证明运动诱导的运动素簇蛋白介导跑步血浆对心肌梗死（MI）后心脏修复和心肌细胞增殖的促再生作用。心脏特异性 Clu 敲除减弱，而 clusterin 过度表达增强 MI 后心脏再生。重组凝聚素的施用促进了成年小鼠心肌梗死后的心脏再生。从机制上讲，凝聚素通过与 IκBα 直接结合，通过蛋白酶体依赖性 IκBα 降解来激活 NF-κB。此外，肝脏被认为是运动引起的循环凝聚蛋白的主要来源。肝细胞特异性 Clu 敲低消除了运动血浆对心脏再生的刺激作用。这项研究揭示了运动诱导的聚集蛋白促进心肌细胞增殖的肝-心串扰机制，将聚集蛋白定位为心肌梗死后心力衰竭的潜在治疗靶点。",
-      "translationSource": "b84e67183aba90c1"
-    },
-    {
       "pmid": "42956153",
       "title": "Stimulated protein degradation to promote mitochondrial function and neuronal survival.",
       "titleZh": "刺激蛋白质降解，促进线粒体功能和神经元存活。",
@@ -1550,48 +1699,6 @@
       "translationSource": "5c4767878c3be805"
     },
     {
-      "pmid": "42955949",
-      "title": "Sense-and-respond: Engineered bacteria drive epithelial repair during gut inflammation.",
-      "titleZh": "感知和响应：工程细菌在肠道炎症期间驱动上皮修复。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-29",
-      "doi": "10.1016/j.celrep.2026.118198",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118198",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42955949/",
-      "categories": [
-        "合成生物学"
-      ],
-      "matchedTerms": [
-        "engineered bacteria"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：engineered bacteria。",
-      "abstractEn": "Zhao et al. 1 engineer a reactive oxygen species-responsive probiotic strain of Escherichia coli that senses intestinal inflammation and responds by locally delivering IL-22-Fc to promote epithelial repair, establishing an integrated sense-and-respond platform for inflammatory bowel disease diagnosis and mucosal healing.",
-      "summaryZh": "赵等人。 1 设计了一种活性氧响应型大肠杆菌益生菌菌株，它能够感知肠道炎症，并通过局部递送 IL-22-Fc 来促进上皮修复，从而建立一个用于炎症性肠病诊断和粘膜愈合的综合感知和响应平台。",
-      "translationSource": "9708c01169874c94"
-    },
-    {
-      "pmid": "42955945",
-      "title": "ALS-linked FUS mutation impairs GEMIN5-dependent mRNA recruitment to neuronal late endosomes.",
-      "titleZh": "ALS 相关的 FUS 突变会损害 GEMIN5 依赖性 mRNA 向神经元晚期内体的募集。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-29",
-      "doi": "10.1016/j.celrep.2026.118206",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118206",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42955945/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "endosome"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：endosome。",
-      "abstractEn": "Neurons depend on tightly regulated positioning of cellular components to maintain long-distance signaling, but the mechanisms guiding specific mRNAs to distant regions remain unclear. Here, we show that late endosomes function as selective RNA carriers in human motor neurons and uncover the molecular logic guiding their loading. Using APEX2-mediated proximity labeling, we identify the external transcriptome of RAB7A-positive endosomes and find a specific population of mRNAs enriched for endosomal, axonal, and synaptic functions. We find that mRNAs enriched in RAB7A endosomes contain evolutionarily conserved 5'UTRs that act as localization signals, and that the RNA-binding protein GEMIN5 interacts with these regions to promote endosomal RNA recruitment. Finally, we show that there is a conspicuous loss of endosome-associated transcripts in amyotrophic lateral sclerosis-associated conditions, accompanied by the mislocalization of GEMIN5 from endosomes. These findings uncover fundamental principles of RNA compartmentalization and highlight endosomal mRNA loading as a vulnerable axis in neuronal homeostasis.",
-      "summaryZh": "神经元依靠严格调节的细胞成分定位来维持长距离信号传导，但引导特定 mRNA 到达远处区域的机制仍不清楚。在这里，我们展示了晚期内体在人类运动神经元中作为选择性 RNA 载体发挥作用，并揭示了指导其装载的分子逻辑。使用 APEX2 介导的邻近标记，我们鉴定了 RAB7A 阳性内体的外部转录组，并找到了富含内体、轴突和突触功能的特定 mRNA 群体。我们发现，RAB7A 内体中富集的 mRNA 含有进化上保守的 5'UTR，可作为定位信号，并且 RNA 结合蛋白 GEMIN5 与这些区域相互作用，促进内体 RNA 募集。最后，我们发现，在肌萎缩侧索硬化症相关病症中，内体相关转录物明显丢失，并伴有 GEMIN5 从内体的错误定位。这些发现揭示了 RNA 区室化的基本原理，并强调内体 mRNA 负载是神经元稳态中的一个脆弱轴。",
-      "translationSource": "e06578859058c4ae"
-    },
-    {
       "pmid": "43086211",
       "title": "CPRISP: an interpretable deep learning framework predicting circRNA-RBP interactions and guiding therapeutic discovery in neurodegeneration.",
       "titleZh": "CPRISP：一个可解释的深度学习框架，预测 circRNA-RBP 相互作用并指导神经退行性疾病的治疗发现。",
@@ -1611,49 +1718,6 @@
       "abstractEn": "Circular RNAs regulate gene expression through interactions with ribonucleic acid binding proteins, but their binding sites remain difficult to predict across proteins and cellular contexts. Existing methods often focus on transcript features while making limited use of protein-specific information and structural context. Here, we show that an integrated deep learning framework combining circular transcript sequence composition, physicochemical properties, secondary structure, pretrained representations and protein features improves interaction-site prediction across 37 benchmark datasets and generalizes across cell lines; model interpretation recovers conserved single-stranded sequence patterns, while analyses of proteins linked to Alzheimer disease, Parkinson disease and amyotrophic lateral sclerosis identify recurrent pathways involving nucleocytoplasmic transport, lysosomal signaling and guanosine triphosphatase activity and prioritize compounds for experimental follow-up, supporting accurate and interpretable mapping of circular ribonucleic acid protein interactions without implying therapeutic efficacy.",
       "summaryZh": "环状RNA通过与核糖核酸结合蛋白的相互作用来调节基因表达，但它们的结合位点仍然难以在蛋白质和细胞环境中预测。现有方法通常关注转录本特征，同时有限地利用蛋白质特异性信息和结构背景。在这里，我们展示了一个集成的深度学习框架，结合了循环转录序列组成、理化性质、二级结构、预训练表示和蛋白质特征，改进了跨 37 个基准数据集的相互作用位点预测，并在细胞系之间进行了推广；模型解释恢复了保守的单链序列模式，而对与阿尔茨海默病、帕金森病和肌萎缩侧索硬化症相关的蛋白质的分析则确定了涉及核细胞质转运、溶酶体信号传导和鸟苷三磷酸酶活性的循环通路，并优先考虑用于实验随访的化合物，支持准确且可解释的环状核糖核酸蛋白质相互作用图谱，而不暗示治疗效果。",
       "translationSource": "e0292b44adb3c01d"
-    },
-    {
-      "pmid": "42949915",
-      "title": "Stress hyperglycemia impairs FOXK2-dependent macrophage cardiac repair after myocardial infarction.",
-      "titleZh": "应激性高血糖会损害心肌梗死后 FOXK2 依赖性巨噬细胞心脏修复。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-28",
-      "doi": "10.1016/j.celrep.2026.118203",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118203",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42949915/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "proteasome",
-        "ubiquitin-proteasome"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome, ubiquitin-proteasome。",
-      "abstractEn": "Stress hyperglycemia (SHG) predicts poor outcomes after myocardial infarction (MI), but the underlying mechanisms remain unclear. Here, we identify FOXK2 as a key regulator of macrophage-mediated cardiac repair. FOXK2 expression was reduced in cardiac macrophages from hyperglycemic mice after MI and in peripheral blood mononuclear cells from patients with MI with SHG, whereas macrophage-specific FOXK2 deficiency aggravated cardiac injury. Under high-glucose conditions, FOXK2 was glycosylated at T552 by O-GlcNAc transferase, promoting its ubiquitin-proteasome-dependent degradation. Mass spectrometry and functional assays showed that the FOXK2 T552A variant resisted hyperglycemia-induced degradation. Integrated CUT&Tag and RNA-seq analyses revealed that FOXK2 restrained pro-inflammatory cytokine expression by suppressing H3K27 acetylation. Thus, our findings identify FOXK2 as a critical regulator that supports cardiac repair during hyperglycemia, and targeting excessive FOXK2 O-GlcNAcylation may offer a therapeutic strategy for patients with MI and SHG.",
-      "summaryZh": "应激性高血糖（SHG）可预测心肌梗死（MI）后的不良预后，但其潜在机制仍不清楚。在这里，我们将 FOXK2 确定为巨噬细胞介导的心脏修复的关键调节因子。 MI后高血糖小鼠的心脏巨噬细胞以及患有SHG的MI患者的外周血单核细胞中FOXK2表达降低，而巨噬细胞特异性FOXK2缺乏会加重心脏损伤。在高葡萄糖条件下，FOXK2 在 T552 处被 O-GlcNAc 转移酶糖基化，促进其泛素蛋白酶体依赖性降解。质谱分析和功能分析表明 FOXK2 T552A 变体可抵抗高血糖诱导的降解。综合 CUT&Tag 和 RNA-seq 分析表明，FOXK2 通过抑制 H3K27 乙酰化来抑制促炎细胞因子的表达。因此，我们的研究结果确定 FOXK2 是支持高血糖期间心脏修复的关键调节因子，并且针对过度的 FOXK2 O-GlcNAcNA 酰化可能为 MI 和 SHG 患者提供治疗策略。",
-      "translationSource": "91560f125852d140"
-    },
-    {
-      "pmid": "42945212",
-      "title": "Mesothelin-induced lysosomal biogenesis sustains neutrophil longevity to drive brain metastasis.",
-      "titleZh": "间皮素诱导的溶酶体生物发生维持中性粒细胞的寿命以驱动脑转移。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-27",
-      "doi": "10.1016/j.celrep.2026.118181",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118181",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42945212/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
-      "abstractEn": "Tumor-associated neutrophil (TAN) enrichment is a defining feature and driving force of brain metastases (BrMs), a leading cause of death in solid tumors. Yet, the mechanisms governing TAN enrichment in BrM remains undefined. Herein, we demonstrate that BrM cell-derived shed soluble mesothelin (sMSLN) critically prolongs neutrophil survival to facilitate tumor cell colonization and outgrowth in the brain. Specifically, sMSLN binds to toll-like receptor 4 (TLR4) on neutrophil to activate the JAK2-STAT3 pathway. This activation promotes lysosomal biogenesis and function, reducing cellular reactive oxygen species (ROS) and inhibiting neutrophil apoptosis. Neutrophil depletion or TLR4-STAT3 blockade abrogates sMSLN-induced BrM progression. Targeting MSLN with Anetumab effectively reduces TAN enrichment, and combining this with TLR4 inhibition synergistically suppresses lung cancer BrM. Our findings establish a critical role for tumor cell-derived sMSLN in sustaining neutrophil longevity and driving BrM, highlighting the sMSLN-TLR4 axis as a promising therapeutic target for brain metastatic tumors.",
-      "summaryZh": "肿瘤相关中性粒细胞 (TAN) 富集是脑转移 (BrM) 的一个决定性特征和驱动力，而脑转移是实体瘤死亡的主要原因。然而，控制 BrM 中 TAN 富集的机制仍不明确。在此，我们证明 BrM 细胞衍生的可溶性间皮素 (sMSLN) 可以显着延长中性粒细胞的存活时间，从而促进肿瘤细胞在大脑中定植和生长。具体来说，sMSLN 与中性粒细胞上的 Toll 样受体 4 (TLR4) 结合，激活 JAK2-STAT3 通路。这种激活促进溶酶体的生物发生和功能，减少细胞活性氧（ROS）并抑制中性粒细胞凋亡。中性粒细胞耗竭或 TLR4-STAT3 阻断可消除 sMSLN 诱导的 BrM 进展。使用 Anetumab 靶向 MSLN 可有效降低 TAN 富集，并将其与 TLR4 抑制相结合可协同抑制肺癌 BrM。我们的研究结果确立了肿瘤细胞衍生的 sMSLN 在维持中性粒细胞寿命和驱动 BrM 方面的关键作用，强调 sMSLN-TLR4 轴作为脑转移肿瘤的有前途的治疗靶点。",
-      "translationSource": "50ffef0207d57bf7"
     },
     {
       "pmid": "42879277",
@@ -1806,28 +1870,6 @@
       "translationSource": "1763b7f80dd96e71"
     },
     {
-      "pmid": "42945215",
-      "title": "Early mitophagy defects and impaired mitochondrial energy metabolism drive target organ damage progression: Lessons from the Fabry heart.",
-      "titleZh": "早期线粒体自噬缺陷和线粒体能量代谢受损导致靶器官损伤进展：法布里心脏的教训。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-26",
-      "doi": "10.1016/j.celrep.2026.118183",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118183",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42945215/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosome",
-        "lysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal。",
-      "abstractEn": "Increasing evidence supports a pathogenic role for impaired energy metabolism in organ damage. Genetic diseases provide opportunities to investigate these mechanisms, as exemplified by Fabry disease (FD), caused by an α-galactosidase A (GLA) deficiency and globotriaosylceramide (Gb3) accumulation, with cardiomyopathy as the leading cause of death. Beyond Gb3 storage, impaired energy metabolism may contribute to cardiomyopathy. Here, we demonstrate mitochondrial dysfunction in FD heart and its therapeutic targeting. Using a humanized FD mouse model (R301Q-Tg/GLA knockout), embryonic fibroblasts, and neonatal and adult cardiomyocytes, we found impaired mitophagy and mitochondrial respiration, increased reactive oxygen species, and a vicious cycle aggravating lysosomal dysfunction. These defects progressed with age, causing accumulation of dysfunctional mitochondria, energetic failure, apoptosis, cardiac hypertrophy, and diastolic dysfunction. L-arginine, promoting NO/PGC-1α-dependent mitochondrial rescue, prevented cardiac abnormalities. Our findings identify mitochondrial dysfunction as a key driver of FD cardiomyopathy and reveal the lysosome-mitochondria axis as a targetable pathway in FD and beyond.",
-      "summaryZh": "越来越多的证据支持能量代谢受损在器官损伤中的致病作用。遗传疾病为研究这些机制提供了机会，例如法布里病 (FD)，它是由 α-半乳糖苷酶 A (GLA) 缺乏和三酰神经酰胺 (Gb3) 积累引起的，心肌病是导致死亡的主要原因。除了 Gb3 存储之外，能量代谢受损也可能导致心肌病。在这里，我们展示了 FD 心脏中的线粒体功能障碍及其治疗靶点。使用人源化 FD 小鼠模型（R301Q-Tg/GLA 敲除）、胚胎成纤维细胞以及新生儿和成人心肌细胞，我们发现线粒体自噬和线粒体呼吸受损、活性氧增加以及加剧溶酶体功能障碍的恶性循环。这些缺陷随着年龄的增长而进展，导致功能失调的线粒体积累、能量衰竭、细胞凋亡、心脏肥大和舒张功能障碍。 L-精氨酸可促进 NO/PGC-1α 依赖性线粒体救援，预防心脏异常。我们的研究结果确定线粒体功能障碍是 FD 心肌病的关键驱动因素，并揭示溶酶体-线粒体轴是 FD 及其他疾病的可靶向途径。",
-      "translationSource": "d1724b634bab968c"
-    },
-    {
       "pmid": "42912989",
       "title": "PhagoID: Quantitative in situ proximity labeling defines the proteomes of bead- and microbe-containing phagosome lumina across species, maturation, and immune activation.",
       "titleZh": "PhagoID：定量原位邻近标记定义了跨物种、成熟和免疫激活的包含珠子和微生物的吞噬体管腔的蛋白质组。",
@@ -1976,48 +2018,6 @@
       "abstractEn": "T cell exhaustion limits the success of cancer immunotherapies, yet the proteomic changes underlying this dysfunctional state remain poorly understood. We integrated transcriptomics, quantitative proteomics, turnover proteomics, and ubiquitin proteomics to construct a multi-omic atlas of T cell exhaustion. These studies identified pathways regulated through transcriptional and post-translational mechanisms, including degradative and nondegradative ubiquitin modifications, and uncovered widespread changes in proteostasis, metabolism, and DNA repair. Major shifts were revealed in the ubiquitin-proteasome system, as differential expression of E3 ubiquitin ligases correlates with immunotherapy outcomes. These findings position the collapse of proteostasis as a central, underappreciated feature of T cell exhaustion and reveal opportunities to restore T cell function. We demonstrate that overexpression of the E3 ligase RNF166 enhances T cell persistence in vitro and in vivo. This work defines proteome-turnover dynamics as a critical regulatory layer in progressive T cell dysfunction, with broad implications for advancing cancer immunotherapy through manipulation of E3 ligases.",
       "summaryZh": "T 细胞耗竭限制了癌症免疫疗法的成功，但这种功能失调状态背后的蛋白质组变化仍然知之甚少。我们整合了转录组学、定量蛋白质组学、周转蛋白质组学和泛素蛋白质组学，构建了 T 细胞耗竭的多组学图谱。这些研究确定了通过转录和翻译后机制调节的途径，包括降解和非降解泛素修饰，并揭示了蛋白质稳态、代谢和 DNA 修复的广泛变化。泛素-蛋白酶体系统发生了重大变化，因为 E3 泛素连接酶的差异表达与免疫治疗结果相关。这些发现将蛋白质稳态的崩溃定位为 T 细胞耗竭的一个核心但未被充分认识的特征，并揭示了恢复 T 细胞功能的机会。我们证明 E3 连接酶 RNF166 的过度表达可增强 T 细胞在体外和体内的持久性。这项工作将蛋白质组更新动态定义为进行性 T 细胞功能障碍的关键调节层，对于通过 E3 连接酶的操作推进癌症免疫治疗具有广泛的影响。",
       "translationSource": "ce83ef39081ce265"
-    },
-    {
-      "pmid": "42905518",
-      "title": "SMURFs regulate mesendoderm differentiation through SMAD2-dependent ubiquitination of CDK9.",
-      "titleZh": "SMURF 通过 SMAD2 依赖性 CDK9 泛素化来调节中内胚层分化。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-20",
-      "doi": "10.1016/j.celrep.2026.118172",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118172",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42905518/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "proteasome"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
-      "abstractEn": "Precise control of transcriptional timing is essential during embryonic development, where dynamic gene expression programs govern lineage specification. Promoter-proximal pausing of RNA polymerase II (Pol II) and its regulated release into productive elongation constitute a critical checkpoint in transcriptional regulation. Nodal, a transforming growth factor β (TGF-β) family morphogen, promotes mesendoderm differentiation through SMAD2-dependent transcription, in part by promoting cyclin-dependent kinase 9 (CDK9)-mediated release of paused Pol II. While mechanisms of transcriptional activation downstream of Nodal are well characterized, how this transcriptional program is attenuated during gastrulation remains unclear. Here, we show that E3 ubiquitin ligases SMAD Ubiquitination Regulatory Factor (SMURF) 1 and SMURF2 are critical regulators of SMAD2-driven transcription. SMURF1/2 ubiquitinate CDK9 and promote its proteasome-mediated degradation, thereby restraining CDK9-dependent promoter-proximal pause release and productive transcription of SMAD2-dependent genes. Loss of SMURF function stabilizes CDK9, increases its occupancy at SMAD2 target genes, and enhances Pol II pause release, thereby sustaining mesendodermal gene expression. These findings reveal a ubiquitin-dependent mechanism that restricts morphogen-induced gene expression and ensures timely developmental progression. Published by Elsevier Inc.",
-      "summaryZh": "转录时间的精确控制在胚胎发育过程中至关重要，其中动态基因表达程序控制着谱系规范。 RNA 聚合酶 II (Pol II) 的启动子近端暂停及其调节释放到生产性延伸构成了转录调控的关键检查点。 Nodal 是一种转化生长因子 β (TGF-β) 家族形态发生素，通过 SMAD2 依赖性转录促进中内胚层分化，部分是通过促进细胞周期蛋白依赖性激酶 9 (CDK9) 介导的暂停 Pol II 的释放。虽然 Nodal 下游转录激活机制已得到很好的表征，但这种转录程序在原肠胚形成过程中如何减弱仍不清楚。在这里，我们证明 E3 泛素连接酶 SMAD 泛素化调节因子 (SMURF) 1 和 SMURF2 是 SMAD2 驱动转录的关键调节因子。 SMURF1/2 泛素化 CDK9 并促进其蛋白酶体介导的降解，从而抑制 CDK9 依赖性启动子近端暂停释放和 SMAD2 依赖性基因的高效转录。 SMURF 功能的丧失可稳定 CDK9，增加其对 SMAD2 靶基因的占据，并增强 Pol II 暂停释放，从而维持中内胚层基因表达。这些发现揭示了一种泛素依赖性机制，该机制限制形态发生素诱导的基因表达并确保及时的发育进展。由爱思唯尔公司出版",
-      "translationSource": "39a6158f369fb120"
-    },
-    {
-      "pmid": "42895853",
-      "title": "The conserved NUS-1/DHDDS-1 complex links N-glycosylation to lipid and lysosomal homeostasis in C. elegans.",
-      "titleZh": "保守的 NUS-1/DHDDS-1 复合物将 N-糖基化与线虫中的脂质和溶酶体稳态联系起来。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-10-19",
-      "doi": "10.1016/j.celrep.2026.118178",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118178",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42895853/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
-      "abstractEn": "N-glycosylation is essential for proteome integrity, yet the systemic roles of the cis-prenyltransferase (cis-PT) complex remain poorly defined. Using Caenorhabditis elegans, we demonstrate that this complex is a dual regulator of global lipid and lysosomal homeostasis. Mechanistically, NUS-1 physically associates with the core oligosaccharyltransferase (OST) complex to coordinate N-glycan transfer. Loss of NUS-1/DHDDS-1 triggers endoplasmic reticulum stress, lysosomal collapse, and systemic lipopenia. This lipid defect arises from impaired N-glycosylation of the SREBP cleavage-activating protein (SCAP). cis-PT deficiency causes unglycosylated SCAP to undergo massive degradation and absolute physical entrapment within the ER, preventing SREBP nuclear translocation and downstream lipid synthesis. Furthermore, pathogenic mutations cause dysfunction through distinct molecular mechanisms: pocket integrity disruption or catalytic impairment. These findings uncover an essential crosstalk between protein glycosylation and global lipid metabolism, providing a mechanistic framework for understanding the systemic pathophysiology of congenital disorders of glycosylation (CDG).",
-      "summaryZh": "N-糖基化对于蛋白质组完整性至关重要，但顺式异戊二烯基转移酶 (cis-PT) 复合物的系统作用仍不清楚。使用秀丽隐杆线虫，我们证明该复合物是整体脂质和溶酶体稳态的双重调节剂。从机制上讲，NUS-1 与核心寡糖转移酶 (OST) 复合物物理结合以协调 N-聚糖转移。 NUS-1/DHDDS-1 的缺失会引发内质网应激、溶酶体塌陷和全身性脂肪减少。这种脂质缺陷是由 SREBP 裂解激活蛋白 (SCAP) 的 N-糖基化受损引起的。 cis-PT 缺乏会导致未糖基化的 SCAP 发生大量降解并绝对物理截留在 ER 内，从而阻止 SREBP 核转位和下游脂质合成。此外，致病突变通过不同的分子机制导致功能障碍：口袋完整性破坏或催化损伤。这些发现揭示了蛋白质糖基化与整体脂质代谢之间的重要串扰，为理解先天性糖基化障碍（CDG）的系统病理生理学提供了机制框架。",
-      "translationSource": "818720254c8b97f0"
     },
     {
       "pmid": "42892655",
