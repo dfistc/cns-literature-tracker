@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:40:23+00:00",
+  "updatedAt": "2026-12-01T12:30:05+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -23,6 +23,48 @@
       "abstractEn": "Phage therapy is a promising antibacterial approach but it has limited efficacy against enteric bacterial infections, such as Salmonella enterica Typhimurium (STm). Here we hypothesized that establishing high concentrations of a pathogen-targeting phage in the gut before infection would prophylactically protect against future infection. To this end, we engineered non-pathogenic Escherichia coli to encode a prophage that produces obligately lytic phage progeny targeting STm while overcoming its host defence systems, including restriction-modification systems. We show that prophylactic gut colonization with this lytic phage-producing lysogen of E. coli produces high levels of lytic phage before infection, inhibits the establishment of STm after infection and improves survival in mouse models of STm-induced colitis. Using a mutant STm strain limited to intestinal colonization, we show that phage-producing E. coli consistently colonized, produced high phage levels and eliminated STm from the intestinal tract. Our findings present a proof-of-concept that prophylactic prophage therapy can protect against an enteric infection.",
       "summaryZh": "噬菌体疗法是​​一种有前途的抗菌方法，但其对抗肠道细菌感染（例如鼠伤寒沙门氏菌（STm））的功效有限。在这里，我们假设在感染前在肠道中建立高浓度的针对病原体的噬菌体可以预防性地防止未来的感染。为此，我们设计了非致病性大肠杆菌来编码一种原噬菌体，该原噬菌体产生针对 STm 的专性裂解噬菌体后代，同时克服其宿主防御系统，包括限制性修饰系统。我们发现，用这种产生裂解性噬菌体的大肠杆菌溶原菌进行预防性肠道定植，可以在感染前产生高水平的裂解性噬菌体，抑制感染后 STm 的建立，并提高 STm 诱导的结肠炎小鼠模型的存活率。使用仅限于肠道定植的突变 STm 菌株，我们发现产生噬菌体的大肠杆菌持续定殖，产生高水平的噬菌体并从肠道中消除 STm。我们的研究结果证明了预防性前噬菌体疗法可以预防肠道感染。",
       "translationSource": "896defdcac2589cd"
+    },
+    {
+      "pmid": "43113791",
+      "title": "A sticky situation inside the lysosome.",
+      "titleZh": "溶酶体内的粘性情况。",
+      "journal": "Nature Cell Biology",
+      "year": 2026,
+      "published": "2026-11-30",
+      "doi": "10.1038/s41556-026-02129-x",
+      "doiUrl": "https://doi.org/10.1038/s41556-026-02129-x",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43113791/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome。",
+      "abstractEn": "",
+      "summaryZh": "PubMed 未提供可翻译的摘要。",
+      "translationSource": "293cf04cd48e3492"
+    },
+    {
+      "pmid": "43109554",
+      "title": "Maternal obesity programs offspring MASLD Susceptibility through palmitic Acid-Induced FABP1 signaling.",
+      "titleZh": "母亲肥胖通过棕榈酸诱导的 FABP1 信号传导来影响后代 MASLD 的易感性。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-11-30",
+      "doi": "10.1016/j.celrep.2026.118413",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118413",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43109554/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "The perinatal period is a critical window for programming lifelong metabolic disease risk. Maternal obesity increases offspring susceptibility to hepatic steatosis and metabolic dysfunction-associated steatotic liver disease (MASLD) but the mechanisms are largely unknown. Here, we identify palmitic acid as a crucial nutritional mediator linking maternal obesity to offspring MASLD. Mechanistically, palmitic acid increases the production and secretion of fatty acid-binding protein 1 (FABP1) and promotes hepatic lipogenesis via histone H3K4me3 modification. This H3K4me3 modification is required for palmitic acid-induced FABP1 expression and hepatic steatosis. FABP1 signals palmitic acid sufficiency to activate mTORC1 and lipogenesis by enhancing GATOR2 interactions and lysosomal recruitment. FABP1 deficiency protects offspring from maternal obesity-induced lipogenesis and MASLD. In humans, neonatal serum levels of FABP1 are elevated and positively correlate with maternal obesity. Collectively, the H3K4me3-FABP1-GATOR2 pathway responds to palmitic acid and transduces maternal obesity stress across generations, ultimately driving MASLD and systemic metabolic disorders.",
+      "summaryZh": "围产期是规划终生代谢疾病风险的关键窗口。母亲肥胖会增加后代对肝脂肪变性和代谢功能障碍相关脂肪肝病（MASLD）的易感性，但其机制在很大程度上尚不清楚。在这里，我们将棕榈酸确定为将母亲肥胖与后代 MASLD 联系起来的关键营养介质。从机制上讲，棕榈酸可增加脂肪酸结合蛋白 1 (FABP1) 的产生和分泌，并通过组蛋白 H3K4me3 修饰促进肝脏脂肪生成。这种 H3K4me3 修饰是棕榈酸诱导 FABP1 表达和肝脂肪变性所必需的。 FABP1 发出棕榈酸充足信号，通过增强 GATOR2 相互作用和溶酶体募集来激活 mTORC1 和脂肪生成。 FABP1 缺陷可保护后代免受母体肥胖诱导的脂肪生成和 MASLD 的影响。在人类中，新生儿血清中 FABP1 水平升高，并且与母亲肥胖呈正相关。总的来说，H3K4me3-FABP1-GATOR2 通路对棕榈酸做出反应，并在几代人之间传递母体肥胖压力，最终导致 MASLD 和全身代谢紊乱。",
+      "translationSource": "0edf2cfd52cc9eef"
     },
     {
       "pmid": "43102954",
@@ -1675,6 +1717,27 @@
       "abstractEn": "Chaperone-mediated autophagy (CMA), regulated by its lysosomal receptor LAMP2A, is a key pathway for αSynuclein (αSyn) clearance and a direct target of αSyn-related neurotoxicity. Rodent studies show that LAMP2A enhancement reverses neurodegeneration, whereas its deficiency accelerates pathology. To test translational relevance, we examined whether increasing LAMP2A expression in nonhuman primates could mitigate α-synucleinopathy induced by injections of Parkinson's disease patient-derived Lewy body (LB) extract. Increasing LAMP2A expression protected nigral dopaminergic neurons from LB-induced αSyn neurodegeneration, delayed the formation and release of pathology-related αSyn species, and evoked a beneficial effect on motor behavior and on cognitive functions of the primate model. Our findings provide preliminary preclinical evidence supporting CMA enhancement as a therapeutic strategy for αSynucleinopathies.",
       "summaryZh": "伴侣介导的自噬 (CMA) 受其溶酶体受体 LAMP2A 调节，是 αSyn 清除的关键途径，也是 αSyn 相关神经毒性的直接目标。啮齿类动物研究表明，LAMP2A 的增强可逆转神经退行性变，而 LAMP2A 的缺乏则会加速病理变化。为了测试翻译相关性，我们检查了非人灵长类动物中增加 LAMP2A 表达是否可以减轻注射帕金森病患者来源的路易体 (LB) 提取物引起的 α-突触核蛋白病。增加 LAMP2A 表达可保护黑质多巴胺能神经元免受 LB 诱导的 αSyn 神经变性的影响，延迟病理相关 αSyn 物种的形成和释放，并对灵长类动物模型的运动行为和认知功能产生有益影响。我们的研究结果提供了初步的临床前证据，支持 CMA 增强作为 α 突触核蛋白病的治疗策略。",
       "translationSource": "bdf0baaed3f04616"
+    },
+    {
+      "pmid": "43108033",
+      "title": "Synthetic tools to redirect the ubiquitin E3 ligase activity of a plant-specific N-recognin.",
+      "titleZh": "重定向植物特异性 N-识别蛋白的泛素 E3 连接酶活性的合成工具。",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-10-30",
+      "doi": "10.1038/s41467-026-78958-z",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-78958-z",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43108033/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "degron"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：degron。",
+      "abstractEn": "The Arg/N-degron pathway regulates important agronomic traits. In plants, the PROTEOLYSIS 1 (PRT1) protein binds to aromatic amino-terminal residues and recruits ubiquitin (Ub) conjugating enzymes to ubiquitinate substrate proteins. Here, we demonstrate that PRT1 recruits the UBC35-UEV1A complex via RING1 of PRT1. This stimulates UBC35 to produce K63-linked Ub chains. To afford chemical control over Ub signalling, we construct a synthetic substrate of PRT1 with an N-terminal calmodulin-binding peptide (CBP). The addition of the CBP sequence to the substrate creates an off switch for PRT1-dependent ubiquitination that is regulated by calcium and calmodulin. Finally, we produce a set of nanobodies that are recognised by PRT1 and induce the ubiquitination of a reporter protein. Altogether, we introduce and biochemically validate several tools to both redirect and chemically control the Arg/N-degron pathway.",
+      "summaryZh": "Arg/N-degron 途径调节重要的农艺性状。在植物中，蛋白水解 1 (PRT1) 蛋白与芳香族氨基末端残基结合，并招募泛素 (Ub) 结合酶来泛素化底物蛋白。在这里，我们证明 PRT1 通过 PRT1 的 RING1 招募 UBC35-UEV1A 复合物。这会刺激 UBC35 产生 K63 连接的 Ub 链。为了对 Ub 信号传导提供化学控制，我们构建了带有 N 端钙调蛋白结合肽 (CBP) 的 PRT1 合成底物。将 CBP 序列添加到底物中，为 PRT1 依赖性泛素化创建了一个关闭开关，该泛素化由钙和钙调蛋白调节。最后，我们生产了一组可被 PRT1 识别并诱导报告蛋白泛素化的纳米抗体。总之，我们引入并生化验证了几种工具来重定向和化学控制 Arg/N-degron 途径。",
+      "translationSource": "2cd695a321eeff48"
     },
     {
       "pmid": "42956153",
@@ -4365,28 +4428,6 @@
       "translationSource": "b62c73d21a163011"
     },
     {
-      "pmid": "42587154",
-      "title": "Glucose-responsive probiotics for glycaemic modulation in mice and monkeys.",
-      "titleZh": "用于小鼠和猴子血糖调节的葡萄糖反应性益生菌。",
-      "journal": "Nature",
-      "year": 2026,
-      "published": "2026-09-01",
-      "doi": "10.1038/s41586-026-10909-6",
-      "doiUrl": "https://doi.org/10.1038/s41586-026-10909-6",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42587154/",
-      "categories": [
-        "合成生物学"
-      ],
-      "matchedTerms": [
-        "synthetic gene circuit",
-        "gene circuit"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic gene circuit, gene circuit。",
-      "abstractEn": "Sustained and controlled delivery of glucose-lowering agents using engineered designer cells is recognized as an effective strategy for diabetes therapy 1 . However, current technologies rely on external signal control or have been programmed into mammalian cells using synthetic gene networks, which pose safety concerns arising from transplantation 2,3 . Here we developed an engineered oral-deliverable glucose-sensing and functional response probiotic living drug for 'sense-and-respond'-based control of diabetic blood glucose. We created a glucose sensor based on a synthetic gene circuit that incorporates the glucose-responsive transcriptional regulator HexR, coupled with a synthetic promoter. Upon oral administration of the engineered probiotics carrying the sensor, the cells reside temporarily in the intestine and regulate the expression of therapeutic transgenes in response to glucose levels that exceed the normal threshold. We show efficacy from the engineered probiotics for glycaemic control in multiple diabetic mouse and non-human primate models, demonstrating that long-term oral administration drives clear improvements in lipid profiles, while also attenuating development of multiple diabetic complications. Our probiotics-based living drug enables therapeutic dosing in response to real-time blood glucose levels, providing a programmable, orally deliverable sense-and-respond platform for metabolic therapy without transplantation.",
-      "summaryZh": "使用工程设计细胞持续和受控地输送降糖药物被认为是糖尿病治疗的有效策略 1 。然而，当前的技术依赖于外部信号控制或已使用合成基因网络编程到哺乳动物细胞中，这引起了移植引起的安全问题 2,3 。在这里，我们开发了一种工程化的口服葡萄糖感应和功能反应益生菌活性药物，用于基于“感应和反应”的糖尿病血糖控制。我们创建了一种基于合成基因电路的葡萄糖传感器，该电路包含葡萄糖响应转录调节因子 HexR 以及合成启动子。口服携带传感器的工程益生菌后，细胞会暂时驻留在肠道中，并根据超过正常阈值的葡萄糖水平调节治疗性转基因的表达。我们在多种糖尿病小鼠和非人类灵长类动物模型中展示了工程益生菌对血糖控制的功效，证明长期口服给药可明显改善血脂状况，同时还可减轻多种糖尿病并发症的发展。我们基于益生菌的活体药物能够根据实时血糖水平进行治疗剂量，为无需移植的代谢治疗提供可编程的、口服的感知和响应平台。",
-      "translationSource": "2805b4a7bbf217b4"
-    },
-    {
       "pmid": "42557329",
       "title": "DCAF11-dependent molecular glue degrader activated by glutathionylation.",
       "titleZh": "由谷胱甘肽激活的 DCAF11 依赖性分子胶降解剂。",
@@ -4412,6 +4453,28 @@
       "abstractEn": "Targeted protein degradation is a powerful pharmacological strategy that harnesses the ubiquitin proteasome system to eliminate disease-relevant proteins, including otherwise undruggable proteins 1 . Here we report an unbiased and broadly applicable platform for the systematic discovery of molecular glues across diverse E3 ligases. Using multiplexed mass spectrometry-based chemical screening, we identified M12, a molecular glue that reprogrammes the E3 ligase DCAF11 to degrade DDX18. Mechanistically, M12 functions as a prodrug that is activated through glutathione S-transferase-mediated glutathionylation. The glutathione moiety binds to an evolutionary conserved glutathione-binding site on DCAF11, and the exposed M12 moiety facilitates neo-substrate recruitment. We demonstrate that this glutathione-dependent mechanism readily enables targeted degradation of a range of proteins. Collectively, these findings establish that metabolically activated compounds can redirect E3 ligase function, thereby expanding the scope of targeted protein degradation and chemically induced proximity.",
       "summaryZh": "靶向蛋白质降解是一种强大的药理学策略，它利用泛素蛋白酶体系统来消除与疾病相关的蛋白质，包括其他不可成药的蛋白质 1 。在这里，我们报告了一个公正且广泛适用的平台，用于系统地发现跨不同 E3 连接酶的分子胶。使用基于多重质谱的化学筛选，我们鉴定了 M12，一种分子胶，可对 E3 连接酶 DCAF11 进行重编程以降解 DDX18。从机制上讲，M12 作为前药发挥作用，通过谷胱甘肽 S-转移酶介导的谷胱甘肽酰化被激活。谷胱甘肽部分与 DCAF11 上进化保守的谷胱甘肽结合位点结合，暴露的 M12 部分有利于新底物的招募。我们证明这种谷胱甘肽依赖性机制很容易实现一系列蛋白质的定向降解。总的来说，这些发现证实代谢激活的化合物可以重新定向 E3 连接酶的功能，从而扩大目标蛋白质降解和化学诱导接近的范围。",
       "translationSource": "1bfedb09cc0a77b6"
+    },
+    {
+      "pmid": "42587154",
+      "title": "Glucose-responsive probiotics for glycaemic modulation in mice and monkeys.",
+      "titleZh": "用于小鼠和猴子血糖调节的葡萄糖反应性益生菌。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-09-01",
+      "doi": "10.1038/s41586-026-10909-6",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-10909-6",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42587154/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic gene circuit",
+        "gene circuit"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic gene circuit, gene circuit。",
+      "abstractEn": "Sustained and controlled delivery of glucose-lowering agents using engineered designer cells is recognized as an effective strategy for diabetes therapy 1 . However, current technologies rely on external signal control or have been programmed into mammalian cells using synthetic gene networks, which pose safety concerns arising from transplantation 2,3 . Here we developed an engineered oral-deliverable glucose-sensing and functional response probiotic living drug for 'sense-and-respond'-based control of diabetic blood glucose. We created a glucose sensor based on a synthetic gene circuit that incorporates the glucose-responsive transcriptional regulator HexR, coupled with a synthetic promoter. Upon oral administration of the engineered probiotics carrying the sensor, the cells reside temporarily in the intestine and regulate the expression of therapeutic transgenes in response to glucose levels that exceed the normal threshold. We show efficacy from the engineered probiotics for glycaemic control in multiple diabetic mouse and non-human primate models, demonstrating that long-term oral administration drives clear improvements in lipid profiles, while also attenuating development of multiple diabetic complications. Our probiotics-based living drug enables therapeutic dosing in response to real-time blood glucose levels, providing a programmable, orally deliverable sense-and-respond platform for metabolic therapy without transplantation.",
+      "summaryZh": "使用工程设计细胞持续和受控地输送降糖药物被认为是糖尿病治疗的有效策略 1 。然而，当前的技术依赖于外部信号控制或已使用合成基因网络编程到哺乳动物细胞中，这引起了移植引起的安全问题 2,3 。在这里，我们开发了一种工程化的口服葡萄糖感应和功能反应益生菌活性药物，用于基于“感应和反应”的糖尿病血糖控制。我们创建了一种基于合成基因电路的葡萄糖传感器，该电路包含葡萄糖响应转录调节因子 HexR 以及合成启动子。口服携带传感器的工程益生菌后，细胞会暂时驻留在肠道中，并根据超过正常阈值的葡萄糖水平调节治疗性转基因的表达。我们在多种糖尿病小鼠和非人类灵长类动物模型中展示了工程益生菌对血糖控制的功效，证明长期口服给药可明显改善血脂状况，同时还可减轻多种糖尿病并发症的发展。我们基于益生菌的活体药物能够根据实时血糖水平进行治疗剂量，为无需移植的代谢治疗提供可编程的、口服的感知和响应平台。",
+      "translationSource": "2805b4a7bbf217b4"
     },
     {
       "pmid": "42557317",
