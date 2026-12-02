@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-01T12:30:05+00:00",
+  "updatedAt": "2026-12-02T18:43:19+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43120076",
+      "title": "Structural basis for Faf2/Ubx2-mediated hyperactivation of the p97/CDC48 segregase.",
+      "titleZh": "",
+      "journal": "Nature Structural & Molecular Biology",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41594-026-01949-7",
+      "doiUrl": "https://doi.org/10.1038/s41594-026-01949-7",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43120076/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteostasis"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
+      "abstractEn": "The AAA+ segregase VCP/Cdc48 extracts polyubiquitinated proteins from entrenched cellular environments to maintain proteostasis. However, its functional capacity is not uniform; extracting substrates from dense assemblies such as stress granules or membrane necessitates a fully potentiated state. Using chemically defined ubiquitinated substrates, we demonstrate that the Faf2/Ubx2 cofactor not only activates the activity of p97/Cdc48 but also reshapes its function, enabling it to process shorter ubiquitin chains and likely branched ubiquitin architectures. Cryo-electron microscopy analysis of the activated complex demonstrates that Faf2/Ubx2 potentiates p97/Cdc48 segregase activity by structurally remodeling the substrate-recognition module (K48-diUb Prox ) and priming its engagement with the AAA+ motor (p97/Cdc48-Npl4-Ufd1). These coordinated actions establish a scaffold architecture that drives efficient substrate processing. Our findings illustrate a conserved mechanism that unlocks the maximal capacity of p97/Cdc48 and provide a potential blueprint for therapeutically targeting its hyperactivated state in disease.",
+      "summaryZh": "",
+      "translationSource": "d338e2cf95801066"
+    },
     {
       "pmid": "42749893",
       "title": "Prophage-encoding engineered bacteria enable prophylactic lytic phage therapy for enteric infection in mice.",
@@ -4407,27 +4428,6 @@
       "translationSource": "38dc87ad4b7dd264"
     },
     {
-      "pmid": "42717083",
-      "title": "TM184C is a GPCR-like regulator of intercellular exchange and autophagy.",
-      "titleZh": "TM184C 是一种类似 GPCR 的细胞间交换和自噬调节因子。",
-      "journal": "Nature",
-      "year": 2026,
-      "published": "2026-09-01",
-      "doi": "10.1038/s41586-026-10993-8",
-      "doiUrl": "https://doi.org/10.1038/s41586-026-10993-8",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42717083/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Sequence similarity underlies most protein annotation, yet many functions remain hidden beyond detectable homology 1-3 . By mining millions of AlphaFold2 models 4,5 , we identify two human families of 'superdark' seven-transmembrane proteins-TM184 and PRRT-with structural homology to G-protein-coupled receptors (GPCRs). These proteins exhibit hallmark GPCR activities, including β-arrestin recruitment and GPCR kinase (GRK)-dependent phosphorylation. Here we focus on TM184C-the most broadly expressed and evolutionarily conserved superdark GPCR-like protein, which localizes to highly dynamic intracellular vesicles rather than the plasma membrane. These vesicles move along microtubules, accumulate in cell projections and promote the formation of tunnelling nanotube- and tumour microtubule-like intercellular connections. These bridges mediate organelle sharing through a process that requires the TM184C C-terminal tail and its arrestin code motif 6 , linking GPCR-like β-arrestin and GRK regulation to vesicle function and intercellular connectivity. TM184C also constrains autophagic flux by limiting LC3B lipidation and autophagosome accumulation-a role that is deeply conserved, as human TM184C restores autophagic body homeostasis in yeast lacking its homologue, Hfl1. Together, these findings illustrate how structure-based protein discovery can illuminate the dark proteome and identify TM184C as an ancient GPCR-like regulator of autophagy, intercellular connectivity and material exchange.",
-      "summaryZh": "序列相似性是大多数蛋白质注释的基础，但许多功能仍然隐藏在可检测的同源性之外 1-3 。通过挖掘数百万个 AlphaFold2 模型 4,5 ，我们确定了两个人类“超暗”七跨膜蛋白家族 - TM184 和 PRRT - 与 G 蛋白偶联受体 (GPCR) 具有结构同源性。这些蛋白质表现出标志性的 GPCR 活性，包括 β-arrestin 募集和 GPCR 激酶 (GRK) 依赖性磷酸化。在这里，我们重点关注 TM184C——表达最广泛、进化上最保守的超暗 GPCR 样蛋白，它定位于高度动态的细胞内囊泡而不是质膜。这些囊泡沿着微管移动，在细胞突起中积累，并促进隧道纳米管和肿瘤微管样细胞间连接的形成。这些桥通过需要 TM184C C 末端尾部及其抑制蛋白代码基序 6 的过程介导细胞器共享，将 GPCR 样 β-抑制蛋白和 GRK 调节与囊泡功能和细胞间连接联系起来。 TM184C 还通过限制 LC3B 脂化和自噬体积累来限制自噬通量，这一作用是高度保守的，因为人 TM184C 在缺乏其同源物 Hfl1 的酵母中恢复自噬体稳态。总之，这些发现说明了基于结构的蛋白质发现如何阐明暗蛋白质组，并将 TM184C 识别为自噬、细胞间连接和物质交换的古老 GPCR 样调节因子。",
-      "translationSource": "b62c73d21a163011"
-    },
-    {
       "pmid": "42557329",
       "title": "DCAF11-dependent molecular glue degrader activated by glutathionylation.",
       "titleZh": "由谷胱甘肽激活的 DCAF11 依赖性分子胶降解剂。",
@@ -4453,6 +4453,27 @@
       "abstractEn": "Targeted protein degradation is a powerful pharmacological strategy that harnesses the ubiquitin proteasome system to eliminate disease-relevant proteins, including otherwise undruggable proteins 1 . Here we report an unbiased and broadly applicable platform for the systematic discovery of molecular glues across diverse E3 ligases. Using multiplexed mass spectrometry-based chemical screening, we identified M12, a molecular glue that reprogrammes the E3 ligase DCAF11 to degrade DDX18. Mechanistically, M12 functions as a prodrug that is activated through glutathione S-transferase-mediated glutathionylation. The glutathione moiety binds to an evolutionary conserved glutathione-binding site on DCAF11, and the exposed M12 moiety facilitates neo-substrate recruitment. We demonstrate that this glutathione-dependent mechanism readily enables targeted degradation of a range of proteins. Collectively, these findings establish that metabolically activated compounds can redirect E3 ligase function, thereby expanding the scope of targeted protein degradation and chemically induced proximity.",
       "summaryZh": "靶向蛋白质降解是一种强大的药理学策略，它利用泛素蛋白酶体系统来消除与疾病相关的蛋白质，包括其他不可成药的蛋白质 1 。在这里，我们报告了一个公正且广泛适用的平台，用于系统地发现跨不同 E3 连接酶的分子胶。使用基于多重质谱的化学筛选，我们鉴定了 M12，一种分子胶，可对 E3 连接酶 DCAF11 进行重编程以降解 DDX18。从机制上讲，M12 作为前药发挥作用，通过谷胱甘肽 S-转移酶介导的谷胱甘肽酰化被激活。谷胱甘肽部分与 DCAF11 上进化保守的谷胱甘肽结合位点结合，暴露的 M12 部分有利于新底物的招募。我们证明这种谷胱甘肽依赖性机制很容易实现一系列蛋白质的定向降解。总的来说，这些发现证实代谢激活的化合物可以重新定向 E3 连接酶的功能，从而扩大目标蛋白质降解和化学诱导接近的范围。",
       "translationSource": "1bfedb09cc0a77b6"
+    },
+    {
+      "pmid": "42717083",
+      "title": "TM184C is a GPCR-like regulator of intercellular exchange and autophagy.",
+      "titleZh": "TM184C 是一种类似 GPCR 的细胞间交换和自噬调节因子。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-09-01",
+      "doi": "10.1038/s41586-026-10993-8",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-10993-8",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42717083/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Sequence similarity underlies most protein annotation, yet many functions remain hidden beyond detectable homology 1-3 . By mining millions of AlphaFold2 models 4,5 , we identify two human families of 'superdark' seven-transmembrane proteins-TM184 and PRRT-with structural homology to G-protein-coupled receptors (GPCRs). These proteins exhibit hallmark GPCR activities, including β-arrestin recruitment and GPCR kinase (GRK)-dependent phosphorylation. Here we focus on TM184C-the most broadly expressed and evolutionarily conserved superdark GPCR-like protein, which localizes to highly dynamic intracellular vesicles rather than the plasma membrane. These vesicles move along microtubules, accumulate in cell projections and promote the formation of tunnelling nanotube- and tumour microtubule-like intercellular connections. These bridges mediate organelle sharing through a process that requires the TM184C C-terminal tail and its arrestin code motif 6 , linking GPCR-like β-arrestin and GRK regulation to vesicle function and intercellular connectivity. TM184C also constrains autophagic flux by limiting LC3B lipidation and autophagosome accumulation-a role that is deeply conserved, as human TM184C restores autophagic body homeostasis in yeast lacking its homologue, Hfl1. Together, these findings illustrate how structure-based protein discovery can illuminate the dark proteome and identify TM184C as an ancient GPCR-like regulator of autophagy, intercellular connectivity and material exchange.",
+      "summaryZh": "序列相似性是大多数蛋白质注释的基础，但许多功能仍然隐藏在可检测的同源性之外 1-3 。通过挖掘数百万个 AlphaFold2 模型 4,5 ，我们确定了两个人类“超暗”七跨膜蛋白家族 - TM184 和 PRRT - 与 G 蛋白偶联受体 (GPCR) 具有结构同源性。这些蛋白质表现出标志性的 GPCR 活性，包括 β-arrestin 募集和 GPCR 激酶 (GRK) 依赖性磷酸化。在这里，我们重点关注 TM184C——表达最广泛、进化上最保守的超暗 GPCR 样蛋白，它定位于高度动态的细胞内囊泡而不是质膜。这些囊泡沿着微管移动，在细胞突起中积累，并促进隧道纳米管和肿瘤微管样细胞间连接的形成。这些桥通过需要 TM184C C 末端尾部及其抑制蛋白代码基序 6 的过程介导细胞器共享，将 GPCR 样 β-抑制蛋白和 GRK 调节与囊泡功能和细胞间连接联系起来。 TM184C 还通过限制 LC3B 脂化和自噬体积累来限制自噬通量，这一作用是高度保守的，因为人 TM184C 在缺乏其同源物 Hfl1 的酵母中恢复自噬体稳态。总之，这些发现说明了基于结构的蛋白质发现如何阐明暗蛋白质组，并将 TM184C 识别为自噬、细胞间连接和物质交换的古老 GPCR 样调节因子。",
+      "translationSource": "b62c73d21a163011"
     },
     {
       "pmid": "42587154",
