@@ -1,12 +1,34 @@
 {
-  "updatedAt": "2026-12-02T18:43:19+00:00",
+  "updatedAt": "2026-12-03T22:26:41+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
     {
+      "pmid": "43123672",
+      "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease.",
+      "titleZh": "超分辨空间转录组学揭示了阿尔茨海默病小鼠模型中早期海马 RNA 定位的变化。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-02",
+      "doi": "10.1016/j.celrep.2026.118418",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118418",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43123672/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal",
+        "endolysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal, endolysosomal。",
+      "abstractEn": "Cell-type-specific changes in gene expression and RNA localization are hallmarks of Alzheimer's disease (AD) and other neurodegenerative disorders, yet spatial dysregulation in early disease stages remains poorly defined. Here, we applied expansion sequencing (ExSeq) to map the spatial distribution of 101 genes at super-resolution in the hippocampus of 4-week-old 5xFAD and wild-type (WT) mice, prior to overt pathology. We find early alterations in RNA spatial organization and gene expression, including 27 genes showing altered spatial organization without corresponding abundance changes in specific hippocampal regions. We further show that cell-type- and region-specific molecular programs associated with synaptic communication, glial remodeling, and endolysosomal homeostasis differ between 5xFAD and WT mice. Spatial RNA velocity indicates state differences influenced by local cell-cell interactions. Together, these results suggest that RNA positioning and transcriptional programs are perturbed early in disease. Finally, we provide the complete super-resolution ExSeq dataset as an open resource for early AD research.",
+      "summaryZh": "基因表达和 RNA 定位的细胞类型特异性变化是阿尔茨海默病 (AD) 和其他神经退行性疾病的标志，但疾病早期阶段的空间失调仍不清楚。在这里，我们应用扩展测序 (ExSeq) 在明显病理学之前以超分辨率绘制 4 周龄 5xFAD 和野生型 (WT) 小鼠海马体中 101 个基因的空间分布图。我们发现 RNA 空间组织和基因表达的早期改变，包括 27 个显示空间组织改变的基因，但在特定海马区域没有相应的丰度变化。我们进一步表明，与突触通讯、神经胶质重塑和内溶酶体稳态相关的细胞类型和区域特异性分子程序在 5xFAD 和 WT 小鼠之间存在差异。空间 RNA 速度表明受局部细胞间相互作用影响的状态差异。总之，这些结果表明 RNA 定位和转录程序在疾病早期受到干扰。最后，我们提供完整的超分辨率 ExSeq 数据集作为早期 AD 研究的开放资源。",
+      "translationSource": "2dc19dac98154355"
+    },
+    {
       "pmid": "43120076",
       "title": "Structural basis for Faf2/Ubx2-mediated hyperactivation of the p97/CDC48 segregase.",
-      "titleZh": "",
+      "titleZh": "Faf2/Ubx2 介导的 p97/CDC48 分离酶过度激活的结构基础。",
       "journal": "Nature Structural & Molecular Biology",
       "year": 2026,
       "published": "2026-12-01",
@@ -21,7 +43,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
       "abstractEn": "The AAA+ segregase VCP/Cdc48 extracts polyubiquitinated proteins from entrenched cellular environments to maintain proteostasis. However, its functional capacity is not uniform; extracting substrates from dense assemblies such as stress granules or membrane necessitates a fully potentiated state. Using chemically defined ubiquitinated substrates, we demonstrate that the Faf2/Ubx2 cofactor not only activates the activity of p97/Cdc48 but also reshapes its function, enabling it to process shorter ubiquitin chains and likely branched ubiquitin architectures. Cryo-electron microscopy analysis of the activated complex demonstrates that Faf2/Ubx2 potentiates p97/Cdc48 segregase activity by structurally remodeling the substrate-recognition module (K48-diUb Prox ) and priming its engagement with the AAA+ motor (p97/Cdc48-Npl4-Ufd1). These coordinated actions establish a scaffold architecture that drives efficient substrate processing. Our findings illustrate a conserved mechanism that unlocks the maximal capacity of p97/Cdc48 and provide a potential blueprint for therapeutically targeting its hyperactivated state in disease.",
-      "summaryZh": "",
+      "summaryZh": "AAA+ 分离酶 VCP/Cdc48 从根深蒂固的细胞环境中提取多聚泛素化蛋白以维持蛋白质稳态。但其功能容量并不统一；从致密组件（例如应力颗粒或膜）中提取底物需要完全增强的状态。使用化学定义的泛素化底物，我们证明 Faf2/Ubx2 辅因子不仅激活 p97/Cdc48 的活性，而且重塑其功能，使其能够处理更短的泛素链和可能的分支泛素结构。对活化复合物的冷冻电镜分析表明，Faf2/Ubx2 通过结构重塑底物识别模块 (K48-diUb Prox ) 并启动其与 AAA+ 马达 (p97/Cdc48-Npl4-Ufd1) 的接合来增强 p97/Cdc48 分离酶活性。这些协调行动建立了一个支架架构，可驱动高效的基材处理。我们的研究结果说明了一种保守机制，可以释放 p97/Cdc48 的最大能力，并为治疗疾病中其过度激活状态提供潜在的蓝图。",
       "translationSource": "d338e2cf95801066"
     },
     {
@@ -44,6 +66,48 @@
       "abstractEn": "Phage therapy is a promising antibacterial approach but it has limited efficacy against enteric bacterial infections, such as Salmonella enterica Typhimurium (STm). Here we hypothesized that establishing high concentrations of a pathogen-targeting phage in the gut before infection would prophylactically protect against future infection. To this end, we engineered non-pathogenic Escherichia coli to encode a prophage that produces obligately lytic phage progeny targeting STm while overcoming its host defence systems, including restriction-modification systems. We show that prophylactic gut colonization with this lytic phage-producing lysogen of E. coli produces high levels of lytic phage before infection, inhibits the establishment of STm after infection and improves survival in mouse models of STm-induced colitis. Using a mutant STm strain limited to intestinal colonization, we show that phage-producing E. coli consistently colonized, produced high phage levels and eliminated STm from the intestinal tract. Our findings present a proof-of-concept that prophylactic prophage therapy can protect against an enteric infection.",
       "summaryZh": "噬菌体疗法是​​一种有前途的抗菌方法，但其对抗肠道细菌感染（例如鼠伤寒沙门氏菌（STm））的功效有限。在这里，我们假设在感染前在肠道中建立高浓度的针对病原体的噬菌体可以预防性地防止未来的感染。为此，我们设计了非致病性大肠杆菌来编码一种原噬菌体，该原噬菌体产生针对 STm 的专性裂解噬菌体后代，同时克服其宿主防御系统，包括限制性修饰系统。我们发现，用这种产生裂解性噬菌体的大肠杆菌溶原菌进行预防性肠道定植，可以在感染前产生高水平的裂解性噬菌体，抑制感染后 STm 的建立，并提高 STm 诱导的结肠炎小鼠模型的存活率。使用仅限于肠道定植的突变 STm 菌株，我们发现产生噬菌体的大肠杆菌持续定殖，产生高水平的噬菌体并从肠道中消除 STm。我们的研究结果证明了预防性前噬菌体疗法可以预防肠道感染。",
       "translationSource": "896defdcac2589cd"
+    },
+    {
+      "pmid": "42875493",
+      "title": "Modelling mouse embryogenesis from chemically induced totipotent stem cells.",
+      "titleZh": "化学诱导全能干细胞模拟小鼠胚胎发生。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41586-026-11164-5",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11164-5",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42875493/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "The ability to faithfully initiate embryogenesis from a single, induced non-germline cell type, akin to the totipotent blastomeres, remains a considerable challenge in developmental and synthetic biology 1-14 . Here we established conditions that enable the continuous ex utero development of mouse embryo models (EMs), starting solely from the chemically induced totipotent-like stem cells (ciTotiSCs) 15 and spanning the pre-implantation morula, blastocysts and post-gastrulation stages with both embryonic and extraembryonic compartments. These ciTotiSCs self-organized into blastocyst-like structures that closely resembled natural blastocysts in both morphology and lineage segregation. The resulting ciTotiSC-derived EMs (ciToti-EMs) successfully progressed through key developmental milestones, including gastrulation, embryonic axis formation, haematopoiesis and early organogenesis, closely resembling embryonic day 8.5 (E8.5) natural embryos (NEs). Furthermore, extended culture led to the development of functional cardiac tissues in ciToti-EMs, highly comparable to those of E10.5 NEs. These findings demonstrate an extraordinary ability of a single induced cell type, ciTotiSCs, to autonomously recapitulate the complete spectrum of early mouse embryogenesis. Our ciToti-EM system provides a powerful model for investigating mammalian embryonic development and opens new avenues for creating multicellular organisms from non-germline cells.",
+      "summaryZh": "从单一的诱导非种系细胞类型（类似于全能卵裂球）忠实地启动胚胎发生的能力，仍然是发育和合成生物学中的一个相当大的挑战 1-14 。在这里，我们建立了小鼠胚胎模型 (EM) 持续体外发育的条件，仅从化学诱导的全能样干细胞 (ciTotiSC) 15 开始，跨越胚胎和胚胎外区室的植入前桑葚胚、囊胚和原肠胚形成后阶段。这些细胞自组织成囊胚样结构，在形态和谱系分离方面与天然囊胚非常相似。由此产生的 ciTotiSC 衍生的 EM (ciToti-EM) 成功地完成了关键的发育里程碑，包括原肠胚形成、胚胎轴形成、造血和早期器官发生，与胚胎 8.5 天 (E8.5) 自然胚胎 (NE) 非常相似。此外，扩展培养导致 ciToti-EM 中功能性心脏组织的发育，与 E10.5 NE 的功能性心脏组织高度相似。这些发现证明了单一诱导细胞类型 ciTotiSCs 具有自主重现早期小鼠胚胎发生的完整谱系的非凡能力。我们的 ciToti-EM 系统为研究哺乳动物胚胎发育提供了强大的模型，并为从非种系细胞创建多细胞生物体开辟了新途径。",
+      "translationSource": "b6f3b59a497e923a"
+    },
+    {
+      "pmid": "42744304",
+      "title": "Quality control of glycogen through direct ubiquitylation by RNF213.",
+      "titleZh": "通过 RNF213 直接泛素化来控制糖原的质量。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41586-026-11139-6",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11139-6",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42744304/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Quality control of biomolecules is vital for organismal health. Although DNA repair and protein quality control are well understood, how cells monitor other important biomolecules such as glycogen remains ill defined. Accumulation of aberrant, poorly branched glycogen into insoluble polyglucosan bodies causes severe disease 1,2 . Here we identify autophagy of ubiquitylated aberrant glycogen as a quality control mechanism safeguarding the brain from polyglucosan buildup. This mechanism depends on the E3 ubiquitin ligase RNF213. Mice lacking ligase activity in RNF213 accumulate polyglucosan in the cerebellum, pons and hippocampus. Using cells engineered to produce polyglucosan, we show that RNF213 selectively ubiquitylates abnormal glycogen. Cryo-electron microscopy analysis of RNF213 bound to glycogen-derived maltoheptaose showed that its CBM20 domain binds linear oligosaccharides. Disruption of carbohydrate binding results in gain of E3 ligase activity towards physiological glycogen, indicating that the CBM20 domain limits RNF213 activity towards physiological glycogen. Epistasis analysis places RNF213 upstream of LUBAC, suggesting a hierarchical network of multiple E3 ligases surveying glycogen quality. Ubiquitylated polyglucosan recruits autophagy receptors SQSTM1, TAX1BP1 and optineurin, thereby triggering uptake into autophagosomes. These findings identify RNF213 as a quality control factor preventing polyglucosan accumulation in astrocytes through direct ubiquitylation of polyglucosan, demonstrating an essential role for non-protein ubiquitylation in glycogen quality control.",
+      "summaryZh": "生物分子的质量控制对于机体健康至关重要。尽管 DNA 修复和蛋白质质量控​​制已广为人知，但细胞如何监测糖原等其他重要生物分子仍不清楚。异常的、支化不良的糖原在不溶性聚葡聚糖体中积累会导致严重的疾病 1,2 。在这里，我们将泛素化异常糖原的自噬确定为一种质量控制机制，可保护大脑免受聚葡萄糖积聚的影响。该机制依赖于 E3 泛素连接酶 RNF213。 RNF213 缺乏连接酶活性的小鼠在小脑、脑桥和海马中积累聚葡聚糖。使用经过改造的细胞来生产聚葡聚糖，我们发现 RNF213 选择性地泛素化异常糖原。与糖原衍生的麦芽七糖结合的 RNF213 的冷冻电子显微镜分析表明，其 CBM20 结构域与线性寡糖结合。碳水化合物结合的破坏导致 E3 连接酶对生理糖原的活性增加，表明 CBM20 结构域限制 RNF213 对生理糖原的活性。上位性分析将 RNF213 置于 LUBAC 上游，表明多个 E3 连接酶的分层网络可测量糖原质量。泛素化聚葡聚糖招募自噬受体 SQSTM1、TAX1BP1 和 optineurin，从而触发自噬体的摄取。这些发现将RNF213确定为一种质量控制因子，通过聚葡聚糖的直接泛素化来防止星形胶质细胞中聚葡聚糖的积累，证明非蛋白质泛素化在糖原质量控制中的重要作用。",
+      "translationSource": "92520a0e784cd5e8"
     },
     {
       "pmid": "43113791",
@@ -2359,27 +2423,6 @@
       "translationSource": "7e31290a4566c402"
     },
     {
-      "pmid": "42875493",
-      "title": "Modelling mouse embryogenesis from chemically induced totipotent stem cells.",
-      "titleZh": "化学诱导全能干细胞模拟小鼠胚胎发生。",
-      "journal": "Nature",
-      "year": 2026,
-      "published": "2026-10-14",
-      "doi": "10.1038/s41586-026-11164-5",
-      "doiUrl": "https://doi.org/10.1038/s41586-026-11164-5",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42875493/",
-      "categories": [
-        "合成生物学"
-      ],
-      "matchedTerms": [
-        "synthetic biology"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
-      "abstractEn": "The ability to faithfully initiate embryogenesis from a single, induced non-germline cell type, akin to the totipotent blastomeres, remains a considerable challenge in developmental and synthetic biology 1-14 . Here we established conditions that enable the continuous ex utero development of mouse embryo models (EMs), starting solely from the chemically induced totipotent-like stem cells (ciTotiSCs) 15 and spanning the pre-implantation morula, blastocysts and post-gastrulation stages with both embryonic and extraembryonic compartments. These ciTotiSCs self-organized into blastocyst-like structures that closely resembled natural blastocysts in both morphology and lineage segregation. The resulting ciTotiSC-derived EMs (ciToti-EMs) successfully progressed through key developmental milestones, including gastrulation, embryonic axis formation, haematopoiesis and early organogenesis, closely resembling embryonic day 8.5 (E8.5) natural embryos (NEs). Furthermore, extended culture led to the development of functional cardiac tissues in ciToti-EMs, highly comparable to those of E10.5 NEs. These findings demonstrate an extraordinary ability of a single induced cell type, ciTotiSCs, to autonomously recapitulate the complete spectrum of early mouse embryogenesis. Our ciToti-EM system provides a powerful model for investigating mammalian embryonic development and opens new avenues for creating multicellular organisms from non-germline cells.",
-      "summaryZh": "从单一的诱导非种系细胞类型（类似于全能卵裂球）忠实地启动胚胎发生的能力，仍然是发育和合成生物学中的一个相当大的挑战 1-14 。在这里，我们建立了小鼠胚胎模型 (EM) 持续体外发育的条件，仅从化学诱导的全能样干细胞 (ciTotiSC) 15 开始，跨越胚胎和胚胎外区室的植入前桑葚胚、囊胚和原肠胚形成后阶段。这些细胞自组织成囊胚样结构，在形态和谱系分离方面与天然囊胚非常相似。由此产生的 ciTotiSC 衍生的 EM (ciToti-EM) 成功地完成了关键的发育里程碑，包括原肠胚形成、胚胎轴形成、造血和早期器官发生，与胚胎 8.5 天 (E8.5) 自然胚胎 (NE) 非常相似。此外，扩展培养导致 ciToti-EM 中功能性心脏组织的发育，与 E10.5 NE 的功能性心脏组织高度相似。这些发现证明了单一诱导细胞类型 ciTotiSCs 具有自主重现早期小鼠胚胎发生的完整谱系的非凡能力。我们的 ciToti-EM 系统为研究哺乳动物胚胎发育提供了强大的模型，并为从非种系细胞创建多细胞生物体开辟了新途径。",
-      "translationSource": "b6f3b59a497e923a"
-    },
-    {
       "pmid": "42875488",
       "title": "De novo design of cysteine proteases.",
       "titleZh": "半胱氨酸蛋白酶的从头设计。",
@@ -3700,27 +3743,6 @@
       "abstractEn": "E3 ubiquitin ligases regulate protein turnover and signaling by mediating degradative or nondegradative types of ubiquitylation. In the 20 August 2026 issue of Science , Glassman et al. identified mechanisms by which viral proteins commandeer the ubiquitin-proteasome system to dysregulate innate immunity, unveiling potential avenues for designing antiviral interventions.",
       "summaryZh": "E3 泛素连接酶通过介导降解或非降解类型的泛素化来调节蛋白质周转和信号传导。在 2026 年 8 月 20 日出版的《科学》杂志上，Glassman 等人。确定了病毒蛋白利用泛素蛋白酶体系统失调先天免疫的机制，揭示了设计抗病毒干预措施的潜在途径。",
       "translationSource": "a0b6479f5f394569"
-    },
-    {
-      "pmid": "42744304",
-      "title": "Quality control of glycogen through direct ubiquitylation by RNF213.",
-      "titleZh": "通过 RNF213 直接泛素化来控制糖原的质量。",
-      "journal": "Nature",
-      "year": 2026,
-      "published": "2026-09-15",
-      "doi": "10.1038/s41586-026-11139-6",
-      "doiUrl": "https://doi.org/10.1038/s41586-026-11139-6",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42744304/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Quality control of biomolecules is vital for organismal health. Although DNA repair and protein quality control are well understood, how cells monitor other important biomolecules such as glycogen remains ill defined. Accumulation of aberrant, poorly branched glycogen into insoluble polyglucosan bodies causes severe disease 1,2 . Here we identify autophagy of ubiquitylated aberrant glycogen as a quality control mechanism safeguarding the brain from polyglucosan buildup. This mechanism depends on the E3 ubiquitin ligase RNF213. Mice lacking ligase activity in RNF213 accumulate polyglucosan in the cerebellum, pons and hippocampus. Using cells engineered to produce polyglucosan, we show that RNF213 selectively ubiquitylates abnormal glycogen. Cryo-electron microscopy analysis of RNF213 bound to glycogen-derived maltoheptaose showed that its CBM20 domain binds linear oligosaccharides. Disruption of carbohydrate binding results in gain of E3 ligase activity towards physiological glycogen, indicating that the CBM20 domain limits RNF213 activity towards physiological glycogen. Epistasis analysis places RNF213 upstream of LUBAC, suggesting a hierarchical network of multiple E3 ligases surveying glycogen quality. Ubiquitylated polyglucosan recruits autophagy receptors SQSTM1, TAX1BP1 and optineurin, thereby triggering uptake into autophagosomes. These findings identify RNF213 as a quality control factor preventing polyglucosan accumulation in astrocytes through direct ubiquitylation of polyglucosan, demonstrating an essential role for non-protein ubiquitylation in glycogen quality control.",
-      "summaryZh": "生物分子的质量控制对于机体健康至关重要。尽管 DNA 修复和蛋白质质量控​​制已广为人知，但细胞如何监测糖原等其他重要生物分子仍不清楚。异常的、支化不良的糖原在不溶性聚葡聚糖体中积累会导致严重的疾病 1,2 。在这里，我们将泛素化异常糖原的自噬确定为一种质量控制机制，可保护大脑免受聚葡萄糖积聚的影响。该机制依赖于 E3 泛素连接酶 RNF213。 RNF213 缺乏连接酶活性的小鼠在小脑、脑桥和海马中积累聚葡聚糖。使用经过改造的细胞来生产聚葡聚糖，我们发现 RNF213 选择性地泛素化异常糖原。与糖原衍生的麦芽七糖结合的 RNF213 的冷冻电子显微镜分析表明，其 CBM20 结构域与线性寡糖结合。碳水化合物结合的破坏导致 E3 连接酶对生理糖原的活性增加，表明 CBM20 结构域限制 RNF213 对生理糖原的活性。上位性分析将 RNF213 置于 LUBAC 上游，表明多个 E3 连接酶的分层网络可测量糖原质量。泛素化聚葡聚糖招募自噬受体 SQSTM1、TAX1BP1 和 optineurin，从而触发自噬体的摄取。这些发现将RNF213确定为一种质量控制因子，通过聚葡聚糖的直接泛素化来防止星形胶质细胞中聚葡聚糖的积累，证明非蛋白质泛素化在糖原质量控制中的重要作用。",
-      "translationSource": "92520a0e784cd5e8"
     },
     {
       "pmid": "42546705",
