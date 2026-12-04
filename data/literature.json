@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-03T22:26:41+00:00",
+  "updatedAt": "2026-12-04T11:46:32+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "42994429",
+      "title": "Nuclear TRiC states captured in situ.",
+      "titleZh": "原位捕获的核 TRiC 状态。",
+      "journal": "Molecular Cell",
+      "year": 2026,
+      "published": "2026-12-03",
+      "doi": "10.1016/j.molcel.2026.10.018",
+      "doiUrl": "https://doi.org/10.1016/j.molcel.2026.10.018",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42994429/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteostasis"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
+      "abstractEn": "The chaperonin T-complex protein ring complex (TRiC) is an essential protein-folding machine in eukaryotic cells. Although its cytosolic role in folding newly synthesized proteins is well established, nuclear TRiC remains less well described. Here, we combined cryo-electron tomography (cryo-ET), cross-linking and affinity purification mass spectrometry with AlphaFold3 (AF3)-based structural modeling to examine nuclear TRiC in human cells. We detected intermediates of the TRiC duty cycle in the nucleus and identified several nuclear proteins that bind to TRiC. The respective AF3 models suggest interaction surfaces at the inside of the TRiC chamber. Our findings point toward compartment-specific roles of TRiC and a potential function in maintaining nuclear proteostasis. By data-mining very large datasets, our study establishes that rather low-abundant events can be analyzed by cryo-ET. It thus paves the way toward broader applications.",
+      "summaryZh": "伴侣蛋白 T 复合物蛋白环复合物 (TRiC) 是真核细胞中重要的蛋白质折叠机器。尽管其在折叠新合成蛋白质中的胞质作用已得到充分证实，但核 TRiC 的描述仍较少。在这里，我们将冷冻电子断层扫描 (cryo-ET)、交联和亲和纯化质谱与基于 AlphaFold3 (AF3) 的结构模型相结合，以检查人类细胞中的核 TRiC。我们检测了细胞核中 TRiC 工作循环的中间体，并鉴定了几种与 TRiC 结合的核蛋白。各自的 AF3 模型表明了 TRiC 室内部的相互作用表面。我们的研究结果指出了 TRiC 的区室特异性作用以及维持核蛋白质稳态的潜在功能。通过对非常大的数据集进行数据挖掘，我们的研究表明，可以通过冷冻电子断层扫描来分析相当低丰度的事件。因此，它为更广泛的应用铺平了道路。",
+      "translationSource": "e6d2aa5f3b282451"
+    },
     {
       "pmid": "43123672",
       "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease.",
@@ -1312,27 +1333,6 @@
       "translationSource": "2a6612802504a40a"
     },
     {
-      "pmid": "42994429",
-      "title": "Nuclear TRiC states captured in situ.",
-      "titleZh": "原位捕获的核 TRiC 状态。",
-      "journal": "Molecular Cell",
-      "year": 2026,
-      "published": "2026-11-06",
-      "doi": "10.1016/j.molcel.2026.10.018",
-      "doiUrl": "https://doi.org/10.1016/j.molcel.2026.10.018",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42994429/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "proteostasis"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
-      "abstractEn": "The chaperonin T-complex protein ring complex (TRiC) is an essential protein-folding machine in eukaryotic cells. Although its cytosolic role in folding newly synthesized proteins is well established, nuclear TRiC remains less well described. Here, we combined cryo-electron tomography (cryo-ET), cross-linking and affinity purification mass spectrometry with AlphaFold3 (AF3)-based structural modeling to examine nuclear TRiC in human cells. We detected intermediates of the TRiC duty cycle in the nucleus and identified several nuclear proteins that bind to TRiC. The respective AF3 models suggest interaction surfaces at the inside of the TRiC chamber. Our findings point toward compartment-specific roles of TRiC and a potential function in maintaining nuclear proteostasis. By data-mining very large datasets, our study establishes that rather low-abundant events can be analyzed by cryo-ET. It thus paves the way toward broader applications.",
-      "summaryZh": "伴侣蛋白 T 复合物蛋白环复合物 (TRiC) 是真核细胞中重要的蛋白质折叠机器。尽管其在折叠新合成蛋白质中的胞质作用已得到充分证实，但核 TRiC 的描述仍较少。在这里，我们将冷冻电子断层扫描 (cryo-ET)、交联和亲和纯化质谱与基于 AlphaFold3 (AF3) 的结构模型相结合，以检查人类细胞中的核 TRiC。我们检测了细胞核中 TRiC 工作循环的中间体，并鉴定了几种与 TRiC 结合的核蛋白。各自的 AF3 模型表明了 TRiC 室内部的相互作用表面。我们的研究结果指出了 TRiC 的区室特异性作用以及维持核蛋白质稳态的潜在功能。通过对非常大的数据集进行数据挖掘，我们的研究表明，可以通过冷冻电子断层扫描来分析相当低丰度的事件。因此，它为更广泛的应用铺平了道路。",
-      "translationSource": "e6d2aa5f3b282451"
-    },
-    {
       "pmid": "43078838",
       "title": "Pathology-adapted peptide-oligonucleotide nanohybrid mitigates glucocorticoid-induced bone loss.",
       "titleZh": "适应病理学的肽-寡核苷酸纳米杂化物可减轻糖皮质激素引起的骨质流失。",
@@ -1523,6 +1523,27 @@
       "abstractEn": "Plants must continually balance growth with arrest, especially under stress. Auxin signaling acts as a central regulatory hub in this process, yet the mechanisms that dynamically tune auxin signaling in real time remain unknown. Here, we use the light-gated, Ca 2+ -permeable Channelrhodopsin 2 variant XXM2.0 to optogenetically impose defined Ca 2+ signatures on Arabidopsis root cells. Repetitive light activation triggers cytosolic Ca 2+ signals that in turn suppress membrane depolarization and Ca 2+ transients triggered by exogenous auxin. Moreover, prolonged optogenetic Ca 2+ stimulation affects auxin-responsive transcriptional reprogramming. As phenotypic output, reversible inhibition of root growth by suppressing cell division and elongation is observed. We further identify a candidate CaM7-CNGC14 module that likely mediates Ca 2+ -dependent gating of responsiveness to exogenous auxin as well as Ca 2+ -dependent root growth inhibition. Our study thus introduces a synthetic biology approach to decompose calcium-auxin crosstalk in plant cells, and demonstrates that optogenetically imposed cytosolic Ca 2+ signals act as dynamic regulators of auxin susceptibility in roots.",
       "summaryZh": "植物必须不断平衡生长与停滞，尤其是在压力下。生长素信号传导在此过程中充当中央调节中心，但实时动态调节生长素信号传导的机制仍然未知。在这里，我们使用光门控、Ca 2+ 渗透性通道视紫红质 2 变体 XXM2.0 在拟南芥根细胞上通过光遗传学方式施加定义的 Ca 2+ 特征。重复的光激活会触发胞质 Ca 2+ 信号，进而抑制由外源生长素触发的膜去极化和 Ca 2+ 瞬变。此外，长时间的光遗传学Ca 2+ 刺激会影响生长素响应性转录重编程。作为表型输出，观察到通过抑制细胞分裂和伸长对根生长的可逆抑制。我们进一步确定了一个候选 CaM7-CNGC14 模块，该模块可能介导对外源生长素的 Ca 2+ 依赖性门控反应以及 Ca 2+ 依赖性根生长抑制。因此，我们的研究引入了一种合成生物学方法来分解植物细胞中的钙-生长素串扰，并证明光遗传学施加的胞质Ca 2+ 信号可作为根中生长素敏感性的动态调节剂。",
       "translationSource": "8e1bb1bf25efeccf"
+    },
+    {
+      "pmid": "43132767",
+      "title": "The Genome Atlas of 1,020 Probands and 409 Unaffected Parents Decodes the Clinical Heterogeneity in β-thalassemia.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-11-02",
+      "doi": "10.1038/s41467-026-79107-2",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-79107-2",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43132767/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "β-thalassemia is an extensively studied monogenic disorder, yet the basis of its striking phenotypic diversity remains unresolved. Here we present the 1000 β-Thalassemia Genomes Project (KbTGP), providing the first comprehensive atlas of 1,429 Chinese genomes (1,020 probands and 409 unaffected parents, 61.63× coverage) linked to 77 clinical traits. We identify 11 independent phenotype-associated loci in probands, and 15 additional loci by integrating 2,746 ethnically matched controls from the NyuWa Project and the 1000 Genomes Project. Functional experiments further highlight non-coding regions at 17p13.3 and the autophagy-related gene PIK3C3 as modulators of thalassemic phenotypes. Loss-of-function structural variants are enriched in hemoglobinopathy-related genes, and structural variants in TF and SLC25A37 are significantly associated with iron metabolism and fetal hemoglobin, respectively. Notably, de novo structural variants and clonal hematopoiesis mutations are enriched in severe cases. These findings collectively establish a phenome-genome resource that delineates the genetic architecture of β-thalassemia, offering candidate targets for precision therapies and laying the groundwork for future research into dissecting the Mendelian disease variability.",
+      "summaryZh": "",
+      "translationSource": "527042b0967e9d31"
     },
     {
       "pmid": "42897348",
