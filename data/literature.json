@@ -1,8 +1,54 @@
 {
-  "updatedAt": "2026-12-05T04:51:18+00:00",
+  "updatedAt": "2026-12-06T04:27:16+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43139828",
+      "title": "Programmable extension of β-barrel nanopores enhances analyte retention and resolution.",
+      "titleZh": "",
+      "journal": "Nature Nanotechnology",
+      "year": 2026,
+      "published": "2026-12-04",
+      "doi": "10.1038/s41565-026-02336-5",
+      "doiUrl": "https://doi.org/10.1038/s41565-026-02336-5",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43139828/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "β-Barrel nanopores underpin single-molecule sensing, yet functional advantages of their length remain largely unexplored. Here we systematically extend the 14-stranded, 5.2-nm β-barrel of staphylococcal α-haemolysin by inserting rationally designed peptide repeats into the extramembrane domain. The elongated variants assemble into extended β-barrel nanopores with estimated barrel lengths of up to 14.2 nm. Structural and functional integrity is confirmed by measurements of single-channel conductance, alternating side-chain orientation, analyte binding and electron microscopy. Barrel extension markedly increases the dwell times of non-translocating analytes, thereby resolving previously indistinguishable analytes. For example, the β-cyclodextrin dwell time increases by ~70-fold with a ~9-nm extension, and event durations for peptides of various lengths increase by up to ~4,000-fold with a ~3-nm extension, thereby enabling detection of peptide modifications. These findings establish nanopore length as a powerful and orthogonal design parameter for controlling molecular transport and interactions. Programmable β-barrel elongation therefore expands the nanopore engineering toolbox for high-resolution sensing, sequencing and synthetic biology applications.",
+      "summaryZh": "",
+      "translationSource": "715c07f725a56a3f"
+    },
+    {
+      "pmid": "43139891",
+      "title": "Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq.",
+      "titleZh": "",
+      "journal": "Nature Chemical Biology",
+      "year": 2026,
+      "published": "2026-12-04",
+      "doi": "10.1038/s41589-026-02381-0",
+      "doiUrl": "https://doi.org/10.1038/s41589-026-02381-0",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43139891/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "targeted protein degradation",
+        "molecular glue degrader",
+        "molecular glue",
+        "degron",
+        "proteolysis-targeting chimera"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, molecular glue degrader, molecular glue, degron, proteolysis-targeting chimera。",
+      "abstractEn": "Targeted protein degradation (TPD) uses small molecules to induce proximity between targets and E3 ubiquitin ligases, leading to proteasomal degradation. Molecular glue degraders are monovalent compounds that redirect ligases to engage otherwise intractable proteins but are challenging to discover. Although the von Hippel-Lindau (VHL) ligase is widely used for TPD, VHL-based degraders are predominantly heterobifunctional proteolysis-targeting chimeras and VHL molecular glues remain rare. Here we report a target-agnostic discovery strategy using ultraminiaturized microfluidic picowell devices to couple pooled compound screening with RNA-seq. Screening a biased E3-focused library identified dGEM3, a VHL molecular glue that induces degradation of GEMIN3, a component of the survival of motor neuron complex. Cellular, biochemical and biophysical analyses map the GEMIN3 degron to its helicase ATP-binding domain and reveal how ternary complex kinetics influence degradation. These results demonstrate the potential to reprogram VHL for new substrates and establish a scalable platform for discovering drug-like molecular glues.",
+      "summaryZh": "",
+      "translationSource": "76b39935cd1b6eea"
+    },
     {
       "pmid": "42994429",
       "title": "Nuclear TRiC states captured in situ.",
