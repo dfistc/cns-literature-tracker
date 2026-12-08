@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-07T04:48:39+00:00",
+  "updatedAt": "2026-12-08T08:46:09+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43147730",
+      "title": "The autophagy receptor Ncoa4 controls adipogenesis and PPARγ target gene expression.",
+      "titleZh": "",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-07",
+      "doi": "10.1016/j.celrep.2026.118378",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118378",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43147730/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "De novo lipogenesis (DNL) in white adipose tissue (WAT) is required for normal autophagic flux, which in turn regulates adipocyte thermogenesis. However, the molecular link between autophagy and thermogenesis is unknown. Here, we report the crosstalk between these pathways is mediated by PPARγ modulation. Screening for PPARγ coactivators regulated by autophagy revealed nuclear receptor coactivator 4 (Ncoa4), known to mediate ferritinophagy and coregulate nuclear receptors. Indeed, Ncoa4 is elevated upon autophagy inhibition in adipocytes and promotes activation of PPARγ target genes in WAT of the autophagy-impaired DNL knockout mouse. In vitro, Ncoa4 is necessary for maximal Ucp1 expression, and Ncoa4 knockout reduces thermogenesis and Ucp1 in brown fat in vivo. Similarly, Ncoa4 is required for adipogenesis in vitro and supports PPARγ target gene expression in obese WAT. These findings reveal Ncoa4 regulates adipocyte biology and PPARγ activity and establish that autophagy flux modulates PPARγ activity and adipocyte functions via Ncoa4.",
+      "summaryZh": "",
+      "translationSource": "b3a1aaa411d1bbf0"
+    },
+    {
+      "pmid": "43147727",
+      "title": "MRG15 orchestrates glycolysis and the pentose phosphate pathway to facilitate heart regeneration following myocardial infarction.",
+      "titleZh": "",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-07",
+      "doi": "10.1016/j.celrep.2026.118400",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118400",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43147727/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Metabolic reprogramming is crucial for adult heart regeneration after myocardial infarction (MI). Here, we identify the MORF4-related gene on chromosome 15 (MRG15) as a key orchestrator of cardiomyocyte metabolism to drive cardiomyocyte proliferation. MRG15 expression is upregulated in both hypoxic cardiomyocytes and infarcted human and mouse hearts. Cardiomyocyte-specific Mrg15 overexpression enhances glycolysis and the pentose phosphate pathway (PPP), promoting cardiomyocyte proliferation and cardiac function restoration following MI in adult mice, whereas Mrg15 deficiency impairs heart regeneration. Mechanistically, cytoplasmic MRG15 interacts with hexokinase 2 (HK2) and enhances its protein stability by preventing its chaperone-mediated autophagy (CMA)-dependent degradation, which requires MRG15 residues 141-145. MRG15-mediated stabilization of HK2 orchestrates glycolysis and PPP, thereby facilitating cardiomyocyte proliferation and heart regeneration in adult mice post-MI. Our results underscore the importance of MRG15-mediated metabolic reprogramming in heart regeneration. By fine-tuning glycolysis and PPP, MRG15 represents a compelling therapeutic target for regenerative interventions following ischemic injury.",
+      "summaryZh": "",
+      "translationSource": "77bfab9c7cdda5f8"
+    },
+    {
+      "pmid": "43145113",
+      "title": "Powering next-generation synthetic biology by de novo protein design.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-12-06",
+      "doi": "10.1038/s41467-026-80023-8",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-80023-8",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43145113/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with defined structures and functions. Here, we propose a hierarchical framework in which designed proteins function across input, processing, actuator, and infrastructure layers, mediating molecular recognition, signal processing, cellular control, and spatial organization. This framework organizes designed proteins by system-level role and connectivity, clarifying their integration into cellular information processing and architecture. We review advances, design principles, and challenges in reliability, validation, and system-level integration.",
+      "summaryZh": "",
+      "translationSource": "c53e81c94eb29616"
+    },
     {
       "pmid": "43139828",
       "title": "Programmable extension of β-barrel nanopores enhances analyte retention and resolution.",
