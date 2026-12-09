@@ -1,8 +1,50 @@
 {
-  "updatedAt": "2026-12-08T08:46:09+00:00",
+  "updatedAt": "2026-12-09T08:07:31+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43153387",
+      "title": "TOR regulates Arabidopsis nuclear lamina dynamics under energy deficiency via S6K2-mediated CRWN1 phosphorylation and degradation.",
+      "titleZh": "",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-08",
+      "doi": "10.1016/j.celrep.2026.118433",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118433",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43153387/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteasome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
+      "abstractEn": "Energy and nutrients are central to all life processes. The target of rapamycin (TOR) kinase is important to nutrient and energy signaling pathways. Although downstream signaling of the plant TOR complex has been extensively characterized, how TOR regulates nuclear morphology under energy-deficient conditions remains elusive. Here, we show that the lamina protein CROWDED NUCLEI 1 (CRWN1) is a direct phosphorylation target of the ribosomal protein S6 kinase 2 (S6K2), a conserved TOR kinase substrate in Arabidopsis. Under energy-limited conditions, S6K2 exhibits enhanced interaction with CRWN1, accompanied by increased CRWN1 phosphorylation. This phosphorylation is associated with enhanced CRWN1 turnover via the 26S proteasome, while reduced nuclear expansion and altered growth are also observed. Collectively, our findings identify the TOR-S6K2-CRWN1 module as a regulatory link between cellular energy status and nuclear lamina dynamics, suggesting its potential association with plant responses to limited energy availability.",
+      "summaryZh": "",
+      "translationSource": "6aa7e5d610a815d3"
+    },
+    {
+      "pmid": "43149748",
+      "title": "Site-resolved mapping of endogenous lipid modifications reveals an extensive S-acylation landscape of ribosomes.",
+      "titleZh": "",
+      "journal": "Nature Structural & Molecular Biology",
+      "year": 2026,
+      "published": "2026-12-07",
+      "doi": "10.1038/s41594-026-01923-3",
+      "doiUrl": "https://doi.org/10.1038/s41594-026-01923-3",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43149748/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteostasis"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
+      "abstractEn": "Emerging evidence indicates that ribosomes are regulated by various post-translational modifications to maintain proteostasis. However, the landscape and functional impacts of lipid modification on ribosomes remain largely unexplored, owing to technical limitations. Here we present a simple, probe- and chemical-reaction-free workflow that enables global, site-resolved analysis of intact protein lipidation. Using this approach, we identify over 1,200 endogenous lipidation sites and simultaneously detect multiple lipid modifications, including myristoylation, palmitoylation and prenylation, revealing hundreds of previously unreported lipidation events on diverse proteins. Applying this method to human ribosomes reveals an extensive landscape of long-chain S-acylation, with approximately 75% of cysteine-containing ribosomal proteins modified. Functional analysis shows that palmitoylation at cysteine 66 of RPS5/uS7 influences nuclear export of pre-40S ribosomes. These findings suggest a regulatory role for S-acylation in ribosome biology, offering insights into the modulation of translation machinery through lipid modifications.",
+      "summaryZh": "",
+      "translationSource": "4a597e8a919f6f11"
+    },
     {
       "pmid": "43147730",
       "title": "The autophagy receptor Ncoa4 controls adipogenesis and PPARγ target gene expression.",
