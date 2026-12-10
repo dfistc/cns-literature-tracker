@@ -1,12 +1,99 @@
 {
-  "updatedAt": "2026-12-09T08:07:31+00:00",
+  "updatedAt": "2026-12-10T11:42:45+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
     {
+      "pmid": "43161382",
+      "title": "How phosphoinositides put the brakes on lysosomal chloride transport.",
+      "titleZh": "磷酸肌醇如何抑制溶酶体氯化物的运输。",
+      "journal": "Nature Structural & Molecular Biology",
+      "year": 2026,
+      "published": "2026-12-09",
+      "doi": "10.1038/s41594-026-01931-3",
+      "doiUrl": "https://doi.org/10.1038/s41594-026-01931-3",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43161382/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "",
+      "summaryZh": "PubMed 未提供可翻译的摘要。",
+      "translationSource": "b3bd12d82ef9bf32"
+    },
+    {
+      "pmid": "43161380",
+      "title": "Mechanism of phosphoinositide regulation of lysosomal pH through inhibition of ClC7.",
+      "titleZh": "磷酸肌醇通过抑制 ClC7 调节溶酶体 pH 的机制。",
+      "journal": "Nature Structural & Molecular Biology",
+      "year": 2026,
+      "published": "2026-12-09",
+      "doi": "10.1038/s41594-026-01954-w",
+      "doiUrl": "https://doi.org/10.1038/s41594-026-01954-w",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43161380/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome",
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal。",
+      "abstractEn": "Lysosomes process cellular waste and coordinate responses to metabolic challenge. Phosphoinositide lipids are central to lysosomal homeostasis by establishing organelle identity and regulating membrane dynamics; they are linked to lysosomal storage disorders, neurodegeneration and cancer. Phosphatidylinositol 3,5-bisphosphate (PtdIns(3,5)P 2 ) interacts with lysosomal membrane proteins and has a critical role in regulating lysosomal pH by directly inhibiting the human chloride-proton antiporter ClC7, although the molecular mechanism of this inhibition remains unclear. Here, using a combination of functional, structural and computational analyses, we demonstrate that PtdIns(3,5)P 2 binding remodels the structure of ClC7 by inducing close association between cytosolic and transmembrane domains. Disease-causing mutations show increased transport activity through loss of PtdIns(3,5)P 2 binding and subsequent inhibition. Conversely, ClC7 activation is correlated with dissociation and increased disorder of the cytoplasmic domain along with changes in transmembrane domain conformations, suggesting a mechanistic link among specific lysosomal lipids, transporter regulation and the enigmatic basis of the ClC7 slow gate.",
+      "summaryZh": "溶酶体处理细胞废物并协调对代谢挑战的反应。磷酸肌醇脂质通过建立细胞器特性和调节膜动力学，对于溶酶体稳态至关重要；它们与溶酶体贮积症、神经变性和癌症有关。磷脂酰肌醇 3,5-二磷酸 (PtdIns(3,5)P 2 ) 与溶酶体膜蛋白相互作用，并通过直接抑制人氯质子逆向转运蛋白 ClC7 在调节溶酶体 pH 方面发挥关键作用，尽管这种抑制的分子机制仍不清楚。在这里，通过结合功能、结构和计算分析，我们证明 PtdIns(3,5)P 2 结合通过诱导胞质域和跨膜域之间的紧密关联来重塑 ClC7 的结构。致病突变通过 PtdIns(3,5)P 2 结合的丧失和随后的抑制显示出转运活性增加。相反，ClC7 激活与细胞质结构域的解离和紊乱增加以及跨膜结构域构象的变化相关，表明特定溶酶体脂质、转运蛋白调节和 ClC7 慢门的神秘基础之间存在机制联系。",
+      "translationSource": "3e7e6b5d2860f01a"
+    },
+    {
+      "pmid": "43161274",
+      "title": "IKKα regulates β-catenin to promote pathogen uptake through the late endosome.",
+      "titleZh": "IKKα 调节 β-连环蛋白以促进病原体通过晚期内体的摄取。",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-12-09",
+      "doi": "10.1038/s41467-026-80543-3",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-80543-3",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43161274/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal",
+        "endolysosomal",
+        "endosome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal, endolysosomal, endosome。",
+      "abstractEn": "Inflammatory processes serve as critical defense mechanisms against microbial pathogens, yet their dysregulation can lead to collateral damage, including multi-organ failure and exacerbated disease pathogenesis. How inflammation influences microbial propagation and disease progression remains incompletely understood. Here, we show that the central NF-κB kinase IKKα contributes to the endosomal uptake and maturation pathway that is commonly used by viruses and bacteria. Chemical inhibition or genetic deletion of IKKα impaired uptake of coronaviruses, poxviruses, Shigella and Salmonella in vitro and reduced viral RNA abundance in lungs in a SARS-CoV-2 in vivo mouse model. Functionally, IKKα depletion or inhibition trapped viral particles in the endolysosomal compartment, while viruses that enter cells by plasma membrane fusion were not affected. The here described activity of IKKα is independent of NF-κB transcription factors but involves IKKα-dependent phosphorylation of β-catenin, a critical regulator of endocytosis. We here propose a mechanistic link between inflammation and the endosomal uptake machinery. The aggravated inflammatory response, commonly associated with inflammation-driven diseases, may represent a pathogen-driven mechanism that favors IKKα activity and might thereby contribute to pathogen uptake in inflamed tissue.",
+      "summaryZh": "炎症过程是针对微生物病原体的关键防御机制，但其失调可能导致附带损害，包括多器官衰竭和加剧的疾病发病机制。炎症如何影响微生物繁殖和疾病进展仍不完全清楚。在这里，我们发现中央 NF-κB 激酶 IKKα 有助于病毒和细菌常用的内体摄取和成熟途径。 IKKα 的化学抑制或基因删除会损害体外对冠状病毒、痘病毒、志贺氏菌和沙门氏菌的摄取，并降低 SARS-CoV-2 体内小鼠模型中肺部病毒 RNA 的丰度。从功能上讲，IKKα 的消耗或抑制将病毒颗粒捕获在内溶酶体隔室中，而通过质膜融合进入细胞的病毒则不受影响。这里描述的 IKKα 活性独立于 NF-κB 转录因子，但涉及 IKKα 依赖性的 β-连环蛋白磷酸化，β-连环蛋白是内吞作用的关键调节因子。我们在这里提出炎症和内体摄取机制之间的机制联系。加剧的炎症反应通常与炎症驱动的疾病相关，可能代表一种有利于 IKKα 活性的病原体驱动机制，从而可能有助于炎症组织中病原体的摄取。",
+      "translationSource": "39fd9d74282a4fbd"
+    },
+    {
+      "pmid": "43161483",
+      "title": "Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity.",
+      "titleZh": "旁系同源物筛选显示 RNF19A-RNF19B 是肿瘤免疫的冗余抑制剂。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-09",
+      "doi": "10.1038/s41586-026-11404-8",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11404-8",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43161483/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity. However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype 1,2 . Here we systematically interrogated paralogue redundancy in cancer immune evasion using large-scale in vivo multiplexed CRISPR screens targeting 2,147 paralogue pairs across syngeneic tumour models under immune checkpoint blockade. This combinatorial screen revealed paralogue pairs for which their simultaneous loss, but not individual deletion, markedly enhanced immune checkpoint blockade efficacy. We identified the E3 ubiquitin ligases RNF19A and RNF19B as previously unrecognized, functionally redundant tumour-intrinsic suppressors of antitumour immunity. Deletion of both ligases sensitized diverse tumours to immunotherapy. Mechanistically, RNF19A and RNF19B promote the lysosomal degradation of key cytokine receptors, including IFNGR1, IFNGR2, TNFR1 and lymphotoxin-β receptor. Moreover, their dual loss increased the surface abundance of these receptors, which enhanced tumour sensitivity to inflammatory cytokines and T cell-mediated killing. Notably, targeting RNF19A and RNF19B in immune cells further potentiated immunotherapy by increasing cell surface 4-1BB and IFNGR1 expression and boosting T cell effector function. Together, our study uncovers RNF19A and RNF19B as dual-acting negative regulators in both tumour and immune compartments. We also establish systematic paralogue co-deletion as a generalizable strategy to identify functional immune regulators hidden by genetic redundancy.",
+      "summaryZh": "CRISPR 筛选提供了一种稳健、公正的方法来识别肿瘤免疫的新治疗靶点。然而，旁系同源基因之间的遗传冗余经常掩盖关键的调控途径，因为单个基因的丢失通常不足以产生表型 1,2 。在这里，我们使用大规模体内多重 CRISPR 筛选，针对免疫检查点封锁下同基因肿瘤模型中的 2,147 个旁系同源物对，系统地询问了癌症免疫逃避中的旁系同源物冗余。这种组合筛选揭示了旁系同源物对，它们的同时丢失（而不是个体删除）显着增强了免疫检查点阻断功效。我们鉴定出 E3 泛素连接酶 RNF19A 和 RNF19B 是以前未被识别的、功能冗余的抗肿瘤免疫的肿瘤内在抑制因子。两种连接酶的缺失使不同的肿瘤对免疫疗法敏感。从机制上讲，RNF19A和RNF19B促进关键细胞因子受体的溶酶体降解，包括IFNGR1、IFNGR2、TNFR1和淋巴毒素-β受体。此外，它们的双重损失增加了这些受体的表面丰度，从而增强了肿瘤对炎性细胞因子和 T 细胞介导的杀伤的敏感性。值得注意的是，靶向免疫细胞中的 RNF19A 和 RNF19B 通过增加细胞表面 4-1BB 和 IFNGR1 表达并增强 T 细胞效应器功能，进一步增强了免疫治疗。总之，我们的研究发现 RNF19A 和 RNF19B 在肿​​瘤和免疫区室中具有双重作用的负调节因子。我们还建立了系统的旁系同源共删除作为一种通用策略，以识别遗传冗余隐藏的功能性免疫调节因子。",
+      "translationSource": "e933154a8212b084"
+    },
+    {
       "pmid": "43153387",
       "title": "TOR regulates Arabidopsis nuclear lamina dynamics under energy deficiency via S6K2-mediated CRWN1 phosphorylation and degradation.",
-      "titleZh": "",
+      "titleZh": "TOR 通过 S6K2 介导的 CRWN1 磷酸化和降解来调节能量缺乏下的拟南芥核纤层动力学。",
       "journal": "Cell Reports",
       "year": 2026,
       "published": "2026-12-08",
@@ -21,13 +108,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
       "abstractEn": "Energy and nutrients are central to all life processes. The target of rapamycin (TOR) kinase is important to nutrient and energy signaling pathways. Although downstream signaling of the plant TOR complex has been extensively characterized, how TOR regulates nuclear morphology under energy-deficient conditions remains elusive. Here, we show that the lamina protein CROWDED NUCLEI 1 (CRWN1) is a direct phosphorylation target of the ribosomal protein S6 kinase 2 (S6K2), a conserved TOR kinase substrate in Arabidopsis. Under energy-limited conditions, S6K2 exhibits enhanced interaction with CRWN1, accompanied by increased CRWN1 phosphorylation. This phosphorylation is associated with enhanced CRWN1 turnover via the 26S proteasome, while reduced nuclear expansion and altered growth are also observed. Collectively, our findings identify the TOR-S6K2-CRWN1 module as a regulatory link between cellular energy status and nuclear lamina dynamics, suggesting its potential association with plant responses to limited energy availability.",
-      "summaryZh": "",
+      "summaryZh": "能量和营养素是所有生命过程的核心。雷帕霉素 (TOR) 激酶的靶标对于营养和能量信号通路非常重要。尽管植物 TOR 复合物的下游信号传导已被广泛表征，但 TOR 在能量缺乏条件下如何调节核形态仍然难以捉摸。在这里，我们证明核纤层蛋白 CROWDED NUCLEI 1 (CRWN1) 是核糖体蛋白 S6 激酶 2 (S6K2) 的直接磷酸化靶标，核糖体蛋白 S6 激酶 2 (S6K2) 是拟南芥中保守的 TOR 激酶底物。在能量限制条件下，S6K2 与 CRWN1 的相互作用增强，同时 CRWN1 磷酸化增强。这种磷酸化与通过 26S 蛋白酶体增强的 CRWN1 周转有关，同时还观察到核扩张减少和生长改变。总的来说，我们的研究结果确定 TOR-S6K2-CRWN1 模块是细胞能量状态和核层动力学之间的调节联系，表明它与植物对有限能量可用性的反应存在潜在关联。",
       "translationSource": "6aa7e5d610a815d3"
     },
     {
       "pmid": "43149748",
       "title": "Site-resolved mapping of endogenous lipid modifications reveals an extensive S-acylation landscape of ribosomes.",
-      "titleZh": "",
+      "titleZh": "内源脂质修饰的位点解析图谱揭示了核糖体广泛的 S-酰化景观。",
       "journal": "Nature Structural & Molecular Biology",
       "year": 2026,
       "published": "2026-12-07",
@@ -42,13 +129,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
       "abstractEn": "Emerging evidence indicates that ribosomes are regulated by various post-translational modifications to maintain proteostasis. However, the landscape and functional impacts of lipid modification on ribosomes remain largely unexplored, owing to technical limitations. Here we present a simple, probe- and chemical-reaction-free workflow that enables global, site-resolved analysis of intact protein lipidation. Using this approach, we identify over 1,200 endogenous lipidation sites and simultaneously detect multiple lipid modifications, including myristoylation, palmitoylation and prenylation, revealing hundreds of previously unreported lipidation events on diverse proteins. Applying this method to human ribosomes reveals an extensive landscape of long-chain S-acylation, with approximately 75% of cysteine-containing ribosomal proteins modified. Functional analysis shows that palmitoylation at cysteine 66 of RPS5/uS7 influences nuclear export of pre-40S ribosomes. These findings suggest a regulatory role for S-acylation in ribosome biology, offering insights into the modulation of translation machinery through lipid modifications.",
-      "summaryZh": "",
+      "summaryZh": "新的证据表明核糖体受到各种翻译后修饰的调节以维持蛋白质稳态。然而，由于技术限制，脂质修饰对核糖体的景观和功能影响在很大程度上仍未被探索。在这里，我们提出了一个简单的、无探针和化学反应的工作流程，可以对完整蛋白质脂化进行全局、位点解析分析。使用这种方法，我们识别了超过 1,200 个内源性脂化位点，并同时检测多种脂质修饰，包括肉豆蔻酰化、棕榈酰化和异戊二烯化，揭示了不同蛋白质上数百个先前未报告的脂化事件。将这种方法应用于人类核糖体，揭示了长链 S-酰化的广泛景观，大约 75% 的含半胱氨酸的核糖体蛋白被修饰。功能分析表明，RPS5/uS7 半胱氨酸 66 处的棕榈酰化影响前 40S 核糖体的核输出。这些发现表明 S-酰化在核糖体生物学中的调节作用，为通过脂质修饰调节翻译机制提供了见解。",
       "translationSource": "4a597e8a919f6f11"
     },
     {
       "pmid": "43147730",
       "title": "The autophagy receptor Ncoa4 controls adipogenesis and PPARγ target gene expression.",
-      "titleZh": "",
+      "titleZh": "自噬受体 Ncoa4 控制脂肪生成和 PPARγ 靶基因表达。",
       "journal": "Cell Reports",
       "year": 2026,
       "published": "2026-12-07",
@@ -63,13 +150,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
       "abstractEn": "De novo lipogenesis (DNL) in white adipose tissue (WAT) is required for normal autophagic flux, which in turn regulates adipocyte thermogenesis. However, the molecular link between autophagy and thermogenesis is unknown. Here, we report the crosstalk between these pathways is mediated by PPARγ modulation. Screening for PPARγ coactivators regulated by autophagy revealed nuclear receptor coactivator 4 (Ncoa4), known to mediate ferritinophagy and coregulate nuclear receptors. Indeed, Ncoa4 is elevated upon autophagy inhibition in adipocytes and promotes activation of PPARγ target genes in WAT of the autophagy-impaired DNL knockout mouse. In vitro, Ncoa4 is necessary for maximal Ucp1 expression, and Ncoa4 knockout reduces thermogenesis and Ucp1 in brown fat in vivo. Similarly, Ncoa4 is required for adipogenesis in vitro and supports PPARγ target gene expression in obese WAT. These findings reveal Ncoa4 regulates adipocyte biology and PPARγ activity and establish that autophagy flux modulates PPARγ activity and adipocyte functions via Ncoa4.",
-      "summaryZh": "",
+      "summaryZh": "白色脂肪组织 (WAT) 中的从头脂肪生成 (DNL) 是正常自噬通量所必需的，而自噬通量反过来又调节脂肪细胞生热作用。然而，自噬和产热之间的分子联系尚不清楚。在这里，我们报告这些通路之间的串扰是由 PPARγ 调节介导的。筛选受自噬调节的 PPARγ 共激活剂发现了核受体共激活剂 4 (Ncoa4)，已知它可以介导铁蛋白自噬并共同调节核受体。事实上，Ncoa4 在脂肪细胞自噬抑制后升高，并促进自噬受损的 DNL 敲除小鼠 WAT 中 PPARγ 靶基因的激活。在体外，Ncoa4 对于最大 Ucp1 表达是必需的，并且 Ncoa4 敲除会减少体内棕色脂肪中的生热作用和 Ucp1。同样，Ncoa4 是体外脂肪生成所必需的，并支持肥胖 WAT 中 PPARγ 靶基因的表达。这些发现揭示了 Ncoa4 调节脂肪细胞生物学和 PPARγ 活性，并确定自噬流通过 Ncoa4 调节 PPARγ 活性和脂肪细胞功能。",
       "translationSource": "b3a1aaa411d1bbf0"
     },
     {
       "pmid": "43147727",
       "title": "MRG15 orchestrates glycolysis and the pentose phosphate pathway to facilitate heart regeneration following myocardial infarction.",
-      "titleZh": "",
+      "titleZh": "MRG15 协调糖酵解和磷酸戊糖途径，以促进心肌梗塞后的心脏再生。",
       "journal": "Cell Reports",
       "year": 2026,
       "published": "2026-12-07",
@@ -84,13 +171,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
       "abstractEn": "Metabolic reprogramming is crucial for adult heart regeneration after myocardial infarction (MI). Here, we identify the MORF4-related gene on chromosome 15 (MRG15) as a key orchestrator of cardiomyocyte metabolism to drive cardiomyocyte proliferation. MRG15 expression is upregulated in both hypoxic cardiomyocytes and infarcted human and mouse hearts. Cardiomyocyte-specific Mrg15 overexpression enhances glycolysis and the pentose phosphate pathway (PPP), promoting cardiomyocyte proliferation and cardiac function restoration following MI in adult mice, whereas Mrg15 deficiency impairs heart regeneration. Mechanistically, cytoplasmic MRG15 interacts with hexokinase 2 (HK2) and enhances its protein stability by preventing its chaperone-mediated autophagy (CMA)-dependent degradation, which requires MRG15 residues 141-145. MRG15-mediated stabilization of HK2 orchestrates glycolysis and PPP, thereby facilitating cardiomyocyte proliferation and heart regeneration in adult mice post-MI. Our results underscore the importance of MRG15-mediated metabolic reprogramming in heart regeneration. By fine-tuning glycolysis and PPP, MRG15 represents a compelling therapeutic target for regenerative interventions following ischemic injury.",
-      "summaryZh": "",
+      "summaryZh": "代谢重编程对于心肌梗死（MI）后成人心脏再生至关重要。在这里，我们确定 15 号染色体上的 MORF4 相关基因 (MRG15) 是心肌细胞代谢的关键协调者，可驱动心肌细胞增殖。 MRG15 表达在缺氧心肌细胞以及梗死的人和小鼠心脏中均上调。心肌细胞特异性 Mrg15 过度表达可增强糖酵解和磷酸戊糖途径 (PPP)，促进成年小鼠 MI 后心肌细胞增殖和心脏功能恢复，而 Mrg15 缺乏会损害心脏再生。从机制上讲，细胞质 MRG15 与己糖激酶 2 (HK2) 相互作用，并通过防止其伴侣介导的自噬 (CMA) 依赖性降解来增强其蛋白质稳定性，这需要 MRG15 残基 141-145。 MRG15 介导的 HK2 稳定可协调糖酵解和 PPP，从而促进成年小鼠 MI 后的心肌细胞增殖和心脏再生。我们的结果强调了 MRG15 介导的代谢重编程在心脏再生中的重要性。通过微调糖酵解和 PPP，MRG15 代表了缺血性损伤后再生干预的一个引人注目的治疗靶点。",
       "translationSource": "77bfab9c7cdda5f8"
     },
     {
       "pmid": "43145113",
       "title": "Powering next-generation synthetic biology by de novo protein design.",
-      "titleZh": "",
+      "titleZh": "通过从头蛋白质设计为下一代合成生物学提供动力。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-12-06",
@@ -105,13 +192,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
       "abstractEn": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with defined structures and functions. Here, we propose a hierarchical framework in which designed proteins function across input, processing, actuator, and infrastructure layers, mediating molecular recognition, signal processing, cellular control, and spatial organization. This framework organizes designed proteins by system-level role and connectivity, clarifying their integration into cellular information processing and architecture. We review advances, design principles, and challenges in reliability, validation, and system-level integration.",
-      "summaryZh": "",
+      "summaryZh": "合成生物学正在超越天然成分的重新利用和重新配置，转向从第一原理设计和构建可编程生物系统。从头蛋白质设计通过使蛋白质具有明确的结构和功能来支持这种转变。在这里，我们提出了一个分层框架，其中设计的蛋白质在输入、处理、执行器和基础设施层之间发挥作用，介导分子识别、信号处理、细胞控制和空间组织。该框架通过系统级角色和连接性来组织设计的蛋白质，阐明它们与细胞信息处理和架构的集成。我们回顾了可靠性、验证和系统级集成方面的进展、设计原则和挑战。",
       "translationSource": "c53e81c94eb29616"
     },
     {
       "pmid": "43139828",
       "title": "Programmable extension of β-barrel nanopores enhances analyte retention and resolution.",
-      "titleZh": "",
+      "titleZh": "β-桶纳米孔的可编程扩展增强了分析物的保留和分辨率。",
       "journal": "Nature Nanotechnology",
       "year": 2026,
       "published": "2026-12-04",
@@ -126,13 +213,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
       "abstractEn": "β-Barrel nanopores underpin single-molecule sensing, yet functional advantages of their length remain largely unexplored. Here we systematically extend the 14-stranded, 5.2-nm β-barrel of staphylococcal α-haemolysin by inserting rationally designed peptide repeats into the extramembrane domain. The elongated variants assemble into extended β-barrel nanopores with estimated barrel lengths of up to 14.2 nm. Structural and functional integrity is confirmed by measurements of single-channel conductance, alternating side-chain orientation, analyte binding and electron microscopy. Barrel extension markedly increases the dwell times of non-translocating analytes, thereby resolving previously indistinguishable analytes. For example, the β-cyclodextrin dwell time increases by ~70-fold with a ~9-nm extension, and event durations for peptides of various lengths increase by up to ~4,000-fold with a ~3-nm extension, thereby enabling detection of peptide modifications. These findings establish nanopore length as a powerful and orthogonal design parameter for controlling molecular transport and interactions. Programmable β-barrel elongation therefore expands the nanopore engineering toolbox for high-resolution sensing, sequencing and synthetic biology applications.",
-      "summaryZh": "",
+      "summaryZh": "β-桶纳米孔支撑着单分子传感，但其长度的功能优势在很大程度上仍未被探索。在这里，我们通过将合理设计的肽重复序列插入膜外结构域，系统地延伸了葡萄球菌 α-溶血素的 14 链、5.2 nm β-桶。细长的变体组装成延长的 β 桶纳米孔，估计桶长度可达 14.2 nm。通过单通道电导、交替侧链方向、分析物结合和电子显微镜的测量来确认结构和功能完整性。桶延伸显着增加了非易位分析物的停留时间，从而解析了以前无法区分的分析物。例如，β-环糊精的停留时间随着 ~9 nm 的延伸而增加了 ~70 倍，各种长度的肽的事件持续时间随着 ~3 nm 的延伸而增加了高达 ~4,000 倍，从而能够检测肽修饰。这些发现将纳米孔长度确立为控制分子传输和相互作用的强大的正交设计参数。因此，可编程 β 桶伸长扩展了用于高分辨率传感、测序和合成生物学应用的纳米孔工程工具箱。",
       "translationSource": "715c07f725a56a3f"
     },
     {
       "pmid": "43139891",
       "title": "Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq.",
-      "titleZh": "",
+      "titleZh": "通过 picowell RNA-seq 发现 GEMIN3 的 VHL 分子胶降解剂。",
       "journal": "Nature Chemical Biology",
       "year": 2026,
       "published": "2026-12-04",
@@ -151,7 +238,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, molecular glue degrader, molecular glue, degron, proteolysis-targeting chimera。",
       "abstractEn": "Targeted protein degradation (TPD) uses small molecules to induce proximity between targets and E3 ubiquitin ligases, leading to proteasomal degradation. Molecular glue degraders are monovalent compounds that redirect ligases to engage otherwise intractable proteins but are challenging to discover. Although the von Hippel-Lindau (VHL) ligase is widely used for TPD, VHL-based degraders are predominantly heterobifunctional proteolysis-targeting chimeras and VHL molecular glues remain rare. Here we report a target-agnostic discovery strategy using ultraminiaturized microfluidic picowell devices to couple pooled compound screening with RNA-seq. Screening a biased E3-focused library identified dGEM3, a VHL molecular glue that induces degradation of GEMIN3, a component of the survival of motor neuron complex. Cellular, biochemical and biophysical analyses map the GEMIN3 degron to its helicase ATP-binding domain and reveal how ternary complex kinetics influence degradation. These results demonstrate the potential to reprogram VHL for new substrates and establish a scalable platform for discovering drug-like molecular glues.",
-      "summaryZh": "",
+      "summaryZh": "靶向蛋白质降解 (TPD) 使用小分子诱导靶标和 E3 泛素连接酶之间的接近，从而导致蛋白酶体降解。分子胶降解剂是单价化合物，可重新定向连接酶以接合其他难以处理的蛋白质，但发现起来具有挑战性。尽管 von Hippel-Lindau (VHL) 连接酶广泛用于 TPD，但基于 VHL 的降解剂主要是异双功能蛋白水解靶向嵌合体，而 VHL 分子胶仍然很少。在这里，我们报告了一种与目标无关的发现策略，使用超小型微流控 picowell 设备将混合化合物筛选与 RNA-seq 结合起来。筛选偏向 E3 聚焦的文库后，发现了 dGEM3，这是一种 VHL 分子胶，可诱导 GEMIN3 降解，而 GEMIN3 是运动神经元复合体存活的组成部分。细胞、生物化学和生物物理分析将 GEMIN3 降解决定子映射到其解旋酶 ATP 结合域，并揭示三元复合动力学如何影响降解。这些结果证明了针对新底物重新编程 VHL 并建立用于发现类药物分子胶的可扩展平台的潜力。",
       "translationSource": "76b39935cd1b6eea"
     },
     {
@@ -259,6 +346,27 @@
       "abstractEn": "The ability to faithfully initiate embryogenesis from a single, induced non-germline cell type, akin to the totipotent blastomeres, remains a considerable challenge in developmental and synthetic biology 1-14 . Here we established conditions that enable the continuous ex utero development of mouse embryo models (EMs), starting solely from the chemically induced totipotent-like stem cells (ciTotiSCs) 15 and spanning the pre-implantation morula, blastocysts and post-gastrulation stages with both embryonic and extraembryonic compartments. These ciTotiSCs self-organized into blastocyst-like structures that closely resembled natural blastocysts in both morphology and lineage segregation. The resulting ciTotiSC-derived EMs (ciToti-EMs) successfully progressed through key developmental milestones, including gastrulation, embryonic axis formation, haematopoiesis and early organogenesis, closely resembling embryonic day 8.5 (E8.5) natural embryos (NEs). Furthermore, extended culture led to the development of functional cardiac tissues in ciToti-EMs, highly comparable to those of E10.5 NEs. These findings demonstrate an extraordinary ability of a single induced cell type, ciTotiSCs, to autonomously recapitulate the complete spectrum of early mouse embryogenesis. Our ciToti-EM system provides a powerful model for investigating mammalian embryonic development and opens new avenues for creating multicellular organisms from non-germline cells.",
       "summaryZh": "从单一的诱导非种系细胞类型（类似于全能卵裂球）忠实地启动胚胎发生的能力，仍然是发育和合成生物学中的一个相当大的挑战 1-14 。在这里，我们建立了小鼠胚胎模型 (EM) 持续体外发育的条件，仅从化学诱导的全能样干细胞 (ciTotiSC) 15 开始，跨越胚胎和胚胎外区室的植入前桑葚胚、囊胚和原肠胚形成后阶段。这些细胞自组织成囊胚样结构，在形态和谱系分离方面与天然囊胚非常相似。由此产生的 ciTotiSC 衍生的 EM (ciToti-EM) 成功地完成了关键的发育里程碑，包括原肠胚形成、胚胎轴形成、造血和早期器官发生，与胚胎 8.5 天 (E8.5) 自然胚胎 (NE) 非常相似。此外，扩展培养导致 ciToti-EM 中功能性心脏组织的发育，与 E10.5 NE 的功能性心脏组织高度相似。这些发现证明了单一诱导细胞类型 ciTotiSCs 具有自主重现早期小鼠胚胎发生的完整谱系的非凡能力。我们的 ciToti-EM 系统为研究哺乳动物胚胎发育提供了强大的模型，并为从非种系细胞创建多细胞生物体开辟了新途径。",
       "translationSource": "b6f3b59a497e923a"
+    },
+    {
+      "pmid": "42875488",
+      "title": "De novo design of cysteine proteases.",
+      "titleZh": "半胱氨酸蛋白酶的从头设计。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41586-026-11143-w",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11143-w",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42875488/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "Despite advances in de novo enzyme design, success has been largely limited to low-energy-barrier model reactions. Amide bonds such as those linking amino acids along the peptide backbone are stable for hundreds of years in neutral aqueous solution because of the high energy barrier to hydrolysis 1 . Here we describe the de novo design of enzymes that use an activated cysteine nucleophile to hydrolyse the polypeptide backbone in a sequence-dependent manner, with a success rate of 13/69 = 19% and rate enhancements over the background reaction (k cat /k uncat ) of up to 3 × 10 7 . The designed proteases have folds that are very different from proteases in nature (TM score < 0.50), and six crystal structures are very close to the design models (Cα root mean squared deviation of <1.2 Å), highlighting the capacity for generalization and the accuracy of the design methodology. Experimental and computational analyses suggest that the remaining gap in activity to the most active native cysteine proteases arises from imperfections in active-site preorganization and substrate positioning. The designed proteases efficiently cleave their targets in mammalian cells, opening the door to a wide range of synthetic biology applications.",
+      "summaryZh": "尽管从头酶设计取得了进展，但成功很大程度上仅限于低能垒模型反应。由于水解能垒较高，酰胺键（例如沿肽主链连接氨基酸的酰胺键）在中性水溶液中可稳定数百年 1 。在这里，我们描述了酶的从头设计，该酶使用活化的半胱氨酸亲核试剂以序列依赖性方式水解多肽主链，成功率为 13/69 = 19%，并且比背景反应 (k cat /k uncat ) 的速率增强高达 3 × 10 7 。设计的蛋白酶具有与自然界蛋白酶非常不同的折叠（TM分数<0.50），六种晶体结构与设计模型非常接近（Cα均方根偏差<1.2 Å），凸显了设计方法的泛化能力和准确性。实验和计算分析表明，与最活跃的天然半胱氨酸蛋白酶的活性剩余差距源于活性位点预组织和底物定位的缺陷。设计的蛋白酶可有效切割哺乳动物细胞中的靶标，为广泛的合成生物学应用打开了大门。",
+      "translationSource": "1bf306977a40e663"
     },
     {
       "pmid": "42744304",
@@ -1655,6 +1763,27 @@
       "translationSource": "d7a12c32bf257f09"
     },
     {
+      "pmid": "43155086",
+      "title": "Chromosomal location reprograms genetic circuit function.",
+      "titleZh": "染色体位置重新编程遗传电路功能。",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-11-03",
+      "doi": "10.1038/s41467-026-78916-9",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-78916-9",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43155086/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "genetic circuit"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：genetic circuit。",
+      "abstractEn": "Chromosomal position is known to influence gene expression, yet its impact on the function of genetic circuits remains largely unexplored. Here, we expand the scope of positional effects by showing that circuit function can be reprogrammed solely through spatial positioning. Using bacteria as a living chassis, we engineer 219 spatially distinct genetic circuits of four different types-three regulatory cascade circuits and a toggle switch. We show that spatial positioning can not only modulate circuit performance but also switch circuits between different dynamics, giving rise to new operational modes as circuit complexity increases. A mathematical model parameterized from experimental data predicts three distinct functional regimes for the toggle switch and links chromosomal position to switch stability through noise. This reprogramming is fundamentally mediated by changes in gene expression noise, moving beyond simple Boolean (on/off) or analog (more/less) interpretations of gene regulation and towards stochastic and probabilistic principles for cellular computation.",
+      "summaryZh": "众所周知，染色体位置会影响基因表达，但其对遗传回路功能的影响在很大程度上仍未得到探索。在这里，我们通过证明电路功能可以仅通过空间定位来重新编程，从而扩大了位置效应的范围。使用细菌作为活体底盘，我们设计了 4 种不同类型的 219 个空间不同的遗传电路——三个调节级联电路和一个拨动开关。我们表明，空间定位不仅可以调节电路性能，还可以在不同动态之间切换电路，随着电路复杂性的增加而产生新的操作模式。根据实验数据参数化的数学模型预测了拨动开关的三种不同的功能状态，并将染色体位置与噪声的开关稳定性联系起来。这种重编程从根本上是由基因表达噪声的变化介导的，超越了基因调控的简单布尔（开/关）或模拟（更多/更少）解释，转向细胞计算的随机和概率原理。",
+      "translationSource": "24985f37634c61a2"
+    },
+    {
       "pmid": "42977750",
       "title": "Ca 2+ signature gates responsiveness to exogenous auxin in Arabidopsis roots.",
       "titleZh": "Ca 2+ 特征门控拟南芥根部对外源生长素的反应。",
@@ -1678,7 +1807,7 @@
     {
       "pmid": "43132767",
       "title": "The Genome Atlas of 1,020 Probands and 409 Unaffected Parents Decodes the Clinical Heterogeneity in β-thalassemia.",
-      "titleZh": "",
+      "titleZh": "1,020 位先证者和 409 位未患病父母的基因组图谱解码了 β-地中海贫血的临床异质性。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-11-02",
@@ -1693,7 +1822,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
       "abstractEn": "β-thalassemia is an extensively studied monogenic disorder, yet the basis of its striking phenotypic diversity remains unresolved. Here we present the 1000 β-Thalassemia Genomes Project (KbTGP), providing the first comprehensive atlas of 1,429 Chinese genomes (1,020 probands and 409 unaffected parents, 61.63× coverage) linked to 77 clinical traits. We identify 11 independent phenotype-associated loci in probands, and 15 additional loci by integrating 2,746 ethnically matched controls from the NyuWa Project and the 1000 Genomes Project. Functional experiments further highlight non-coding regions at 17p13.3 and the autophagy-related gene PIK3C3 as modulators of thalassemic phenotypes. Loss-of-function structural variants are enriched in hemoglobinopathy-related genes, and structural variants in TF and SLC25A37 are significantly associated with iron metabolism and fetal hemoglobin, respectively. Notably, de novo structural variants and clonal hematopoiesis mutations are enriched in severe cases. These findings collectively establish a phenome-genome resource that delineates the genetic architecture of β-thalassemia, offering candidate targets for precision therapies and laying the groundwork for future research into dissecting the Mendelian disease variability.",
-      "summaryZh": "",
+      "summaryZh": "β-地中海贫血是一种被广泛研究的单基因疾病，但其显着的表型多样性的基础仍未解决。在这里，我们推出了千人β地中海贫血基因组计划 (KbTGP)，提供了第一个与 77 个临床特征相关的 1,429 个中国基因组的综合图谱（1,020 个先证者和 409 个未受影响的父母，61.63 倍覆盖率）。我们通过整合来自 NyuWa 项目和 1000 基因组计划的 2,746 个种族匹配对照，确定了先证者中的 11 个独立的表型相关基因座，以及 15 个额外的基因座。功能实验进一步强调 17p13.3 的非编码区和自噬相关基因 PIK3C3 作为地中海贫血表型的调节剂。功能丧失的结构变异在血红蛋白病相关基因中丰富，TF和SLC25A37的结构变异分别与铁代谢和胎儿血红蛋白显着相关。值得注意的是，在严重病例中，从头结构变异和克隆造血突变会丰富。这些发现共同建立了一个表型基因组资源，描述了β地中海贫血的遗传结构，为精准治疗提供了候选靶点，并为未来剖析孟德尔疾病变异性的研究奠定了基础。",
       "translationSource": "527042b0967e9d31"
     },
     {
@@ -2593,27 +2722,6 @@
       "abstractEn": "The incidence and mortality of high-grade endometrial cancers are increasing, and heterozygous hotspot mutations in PPP2R1A are drivers of the most aggressive forms of uterine cancer. PPP2R1A encodes the Aα scaffolding subunit of the heterotrimeric phosphatase PP2A. These recurrent mutations, specifically at the Pro 179 and Ser 256 residues, disrupt the binding of tumor-suppressive substrate-directing B56 and B55 subunits to the PP2A scaffolding subunit while maintaining binding to other regulatory subunits. Here, we identified a series of molecular glues that correct PP2A trimer formation in the context of the P179R (Pro 179 →Arg) and S256F (Ser 256 →Phe) mutants. A small-molecule library was designed to fit into the pocket at the binding interface of the Aα/B56α/C heterotrimer. The lead molecule, RPT04402, promoted B56α heterotrimerization to the Aα P179R and Aα S256F mutant scaffolds. In mice, RPT04402 treatment drove tumor regressions and extended median survival in multiple independent mutant cell lines and patient-derived xenografts, proving a robust single-agent activity. This activity was abrogated upon knockout of B56α. Combined, these data demonstrate that PP2A molecular glues are a promising first-in-class therapy that might benefit patients with PPP2R1A mutant uterine cancer by targeting a driver of this aggressive disease.",
       "summaryZh": "高级别子宫内膜癌的发病率和死亡率正在增加，PPP2R1A 的杂合热点突变是最具侵袭性的子宫癌的驱动因素。 PPP2R1A 编码异源三聚体磷酸酶 PP2A 的 Aα 支架亚基。这些反复发生的突变，特别是 Pro 179 和 Ser 256 残基处的突变，破坏了肿瘤抑制底物导向的 B56 和 B55 亚基与 PP2A 支架亚基的结合，同时保持与其他调节亚基的结合。在这里，我们鉴定了一系列在 P179R (Pro 179 →Arg) 和 S256F (Ser 256 →Phe) 突变体背景下纠正 PP2A 三聚体形成的分子胶。小分子文库被设计成适合 Aα/B56α/C 异三聚体结合界面处的口袋。先导分子 RPT04402 促进 B56α 异三聚化为 Aα P179R 和 Aα S256F 突变支架。在小鼠中，RPT04402 治疗可促进肿瘤消退，并延长多个独立突变细胞系和患者来源的异种移植物的中位生存期，证明了其强大的单药活性。 B56α 敲除后该活性被消除。综合起来，这些数据表明 PP2A 分子胶是一种有前途的一流疗法，可能通过针对这种侵袭性疾病的驱动因素使患有 PPP2R1A 突变子宫癌的患者受益。",
       "translationSource": "7e31290a4566c402"
-    },
-    {
-      "pmid": "42875488",
-      "title": "De novo design of cysteine proteases.",
-      "titleZh": "半胱氨酸蛋白酶的从头设计。",
-      "journal": "Nature",
-      "year": 2026,
-      "published": "2026-10-14",
-      "doi": "10.1038/s41586-026-11143-w",
-      "doiUrl": "https://doi.org/10.1038/s41586-026-11143-w",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42875488/",
-      "categories": [
-        "合成生物学"
-      ],
-      "matchedTerms": [
-        "synthetic biology"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
-      "abstractEn": "Despite advances in de novo enzyme design, success has been largely limited to low-energy-barrier model reactions. Amide bonds such as those linking amino acids along the peptide backbone are stable for hundreds of years in neutral aqueous solution because of the high energy barrier to hydrolysis 1 . Here we describe the de novo design of enzymes that use an activated cysteine nucleophile to hydrolyse the polypeptide backbone in a sequence-dependent manner, with a success rate of 13/69 = 19% and rate enhancements over the background reaction (k cat /k uncat ) of up to 3 × 10 7 . The designed proteases have folds that are very different from proteases in nature (TM score < 0.50), and six crystal structures are very close to the design models (Cα root mean squared deviation of <1.2 Å), highlighting the capacity for generalization and the accuracy of the design methodology. Experimental and computational analyses suggest that the remaining gap in activity to the most active native cysteine proteases arises from imperfections in active-site preorganization and substrate positioning. The designed proteases efficiently cleave their targets in mammalian cells, opening the door to a wide range of synthetic biology applications.",
-      "summaryZh": "尽管从头酶设计取得了进展，但成功很大程度上仅限于低能垒模型反应。由于水解能垒较高，酰胺键（例如沿肽主链连接氨基酸的酰胺键）在中性水溶液中可稳定数百年 1 。在这里，我们描述了酶的从头设计，该酶使用活化的半胱氨酸亲核试剂以序列依赖性方式水解多肽主链，成功率为 13/69 = 19%，并且比背景反应 (k cat /k uncat ) 的速率增强高达 3 × 10 7 。设计的蛋白酶具有与自然界蛋白酶非常不同的折叠（TM分数<0.50），六种晶体结构与设计模型非常接近（Cα均方根偏差<1.2 Å），凸显了设计方法的泛化能力和准确性。实验和计算分析表明，与最活跃的天然半胱氨酸蛋白酶的活性剩余差距源于活性位点预组织和底物定位的缺陷。设计的蛋白酶可有效切割哺乳动物细胞中的靶标，为广泛的合成生物学应用打开了大门。",
-      "translationSource": "1bf306977a40e663"
     },
     {
       "pmid": "42826720",
