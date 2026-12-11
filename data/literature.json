@@ -1,8 +1,95 @@
 {
-  "updatedAt": "2026-12-10T11:42:45+00:00",
+  "updatedAt": "2026-12-11T12:27:09+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43167382",
+      "title": "A PDZD8-binding protein helps lysosomal Ca 2+ responses.",
+      "titleZh": "PDZD8 结合蛋白有助于溶酶体 Ca 2+ 反应。",
+      "journal": "Nature Structural & Molecular Biology",
+      "year": 2026,
+      "published": "2026-12-10",
+      "doi": "10.1038/s41594-026-01955-9",
+      "doiUrl": "https://doi.org/10.1038/s41594-026-01955-9",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167382/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "",
+      "summaryZh": "PubMed 未提供可翻译的摘要。",
+      "translationSource": "82edb4ae0e36a802"
+    },
+    {
+      "pmid": "43167379",
+      "title": "Engineering life and matter with synthetic biology.",
+      "titleZh": "用合成生物学工程生命和物质。",
+      "journal": "Nature Nanotechnology",
+      "year": 2026,
+      "published": "2026-12-10",
+      "doi": "10.1038/s41565-026-02368-x",
+      "doiUrl": "https://doi.org/10.1038/s41565-026-02368-x",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167379/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "",
+      "summaryZh": "PubMed 未提供可翻译的摘要。",
+      "translationSource": "145f589d3f17f565"
+    },
+    {
+      "pmid": "43167297",
+      "title": "Multispecific nanobody degraders co-deplete membrane receptors and enable targeted delivery of diverse payloads.",
+      "titleZh": "多特异性纳米抗体降解剂共同消耗膜受体，并能够靶向递送不同的有效负载。",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-12-10",
+      "doi": "10.1038/s41467-026-80055-0",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-80055-0",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167297/",
+      "categories": [
+        "靶向蛋白降解",
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "molecular glue",
+        "protac",
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：molecular glue, protac, lysosomal。",
+      "abstractEn": "Targeting membrane receptors underlies the success of antibody-drug conjugates (ADCs), yet single-receptor formats can be limited by heterogeneous expression, compensatory signaling, and variable internalization. Here, we present the Multivalent Interchangeable Nanobody Degradation System (MINDS), a modular nanobody-Fc chassis that co-engages multiple membrane receptors, promotes their lysosomal co-depletion, and enables delivery of diverse intracellular payloads. Tritazumab, a lead MINDS construct based on an Fc-fused trispecific nanobody-against EGFR, cMET, and TfR1, incorporates a non-transferrin-competing anti-TfR1 nanobody to drive efficient lysosomal depletion of all three receptors. Across non-small cell lung cancer and breast cancer models, Tritazumab displays rapid and sustained multi-receptor surface loss with picomolar degradation potency. VC-MMAE conjugates of Tritazumab display broader antiproliferative activity relative to clinical ADC comparators, together with potent in vivo tumor growth inhibition and favorable tolerability in xenograft models. Extending MINDS beyond traditional payloads, a BRD4-targeting molecular glue conjugate improves the cellular selectivity index by ~730-fold while an EZH2-targeting PROTAC conjugate increases intracellular degradation potency by approximately 1,000-fold. These findings support the potential of MINDS as a modular multispecific degrader-payload platform combining receptor co-depletion with targeted delivery of mechanistically diverse intracellular payloads.",
+      "summaryZh": "靶向膜受体是抗体药​​物偶联物 (ADC) 成功的基础，但单受体形式可能受到异质表达、补偿信号传导和可变内化的限制。在这里，我们提出了多价可互换纳米抗体降解系统（MINDS），这是一种模块化纳米抗体-Fc底盘，可共同接合多个膜受体，促进其溶酶体共同耗尽，并能够递送多种细胞内有效负载。 Tritazumab 是一种基于 Fc 融合三特异性纳米抗体（针对 EGFR、cMET 和 TfR1）的领先 MINDS 构建体，结合了非转铁蛋白竞争性抗 TfR1 纳米抗体，可驱动所有三种受体的有效溶酶体耗竭。在非小细胞肺癌和乳腺癌模型中，Tritazumab 显示出快速且持续的多受体表面损失以及皮摩尔降解效力。相对于临床 ADC 比较药物，Tritazumab 的 VC-MMAE 缀合物表现出更广泛的抗增殖活性，以及​​有效的体内肿瘤生长抑制作用和异种移植模型中良好的耐受性。将 MINDS 扩展到传统有效负载之外，靶向 BRD4 的分子胶缀合物将细胞选择性指数提高约 730 倍，而靶向 EZH2 的 PROTAC 缀合物将细胞内降解效力提高约 1,000 倍。这些发现支持了 MINDS 作为模块化多特异性降解剂有效负载平台的潜力，该平台将受体共耗竭与机械上多样化的细胞内有效负载的靶向递送相结合。",
+      "translationSource": "8d0af39fbac635bc"
+    },
+    {
+      "pmid": "43166486",
+      "title": "Defining principles governing the fitness landscape of alanine codon compression in yeast.",
+      "titleZh": "定义控制酵母中丙氨酸密码子压缩适应度的原则。",
+      "journal": "Cell Genomics",
+      "year": 2026,
+      "published": "2026-12-10",
+      "doi": "10.1016/j.xgen.2026.101450",
+      "doiUrl": "https://doi.org/10.1016/j.xgen.2026.101450",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166486/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic genome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic genome。",
+      "abstractEn": "Synthetic genome recoding offers a powerful approach to imparting new capabilities to organisms. However, genome-wide synonymous codon compression in eukaryotes remains challenging due to limited understanding of its \"design rules\" and physiological consequences. Here, we systematically explore alanine codon compression in Saccharomyces cerevisiae. We established a scalable framework to evaluate four compression recoding rules (A1-A4) by synthesizing and replacing 34 recoded essential genes (∼100 kb per rule). Integrating phenomics, transcriptomics, and proteomics, we defined a comprehensive fitness landscape of multi-gene codon compression. While individual gene recoding is largely tolerated, extensive replacement with lower-frequency codons (rule A4, GCG) leads to systemic fitness collapse, whereas higher-frequency codon compression (rule A1, GCT) maintains wild-type-like fitness. We also find that site-specific recoding constraints underpin cryptic fitness impairment during respiratory growth. These findings define the boundaries of allowed and disallowed synonymous substitutions for alanine codons, providing rational recoding design principles for synthetic eukaryotic genomes.",
+      "summaryZh": "合成基因组重新编码提供了一种赋予生物体新能力的强大方法。然而，由于对其“设计规则”和生理后果的了解有限，真核生物中的全基因组同义密码子压缩仍然具有挑战性。在这里，我们系统地探索了酿酒酵母中的丙氨酸密码子压缩。我们建立了一个可扩展的框架，通过合成和替换 34 个重新编码的基本基因（每个规则~100 kb）来评估四个压缩重新编码规则（A1-A4）。整合表型组学、转录组学和蛋白质组学，我们定义了多基因密码子压缩的全面适应度景观。虽然个体基因重新编码在很大程度上是可以容忍的，但低频密码子（规则 A4，GCG）的广泛替换会导致系统适应性崩溃，而高频密码子压缩（规则 A1，GCT）则维持类似野生型的适应性。我们还发现，特定位点的重新编码限制是呼吸生长过程中隐秘的适应性损伤的基础。这些发现定义了丙氨酸密码子允许和不允许的同义替换的界限，为合成真核基因组提供了合理的重新编码设计原则。",
+      "translationSource": "525b5b90acebc848"
+    },
     {
       "pmid": "43161382",
       "title": "How phosphoinositides put the brakes on lysosomal chloride transport.",
@@ -327,6 +414,93 @@
       "translationSource": "896defdcac2589cd"
     },
     {
+      "pmid": "43113791",
+      "title": "A sticky situation inside the lysosome.",
+      "titleZh": "溶酶体内的粘性情况。",
+      "journal": "Nature Cell Biology",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41556-026-02129-x",
+      "doiUrl": "https://doi.org/10.1038/s41556-026-02129-x",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43113791/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome。",
+      "abstractEn": "",
+      "summaryZh": "PubMed 未提供可翻译的摘要。",
+      "translationSource": "293cf04cd48e3492"
+    },
+    {
+      "pmid": "43064811",
+      "title": "Endolysosomal damage promotes intraluminal protein condensate formation that limits cytosolic leakage.",
+      "titleZh": "内溶酶体损伤促进管腔内蛋白质冷凝物的形成，从而限制细胞溶质渗漏。",
+      "journal": "Nature Cell Biology",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41556-026-02119-z",
+      "doiUrl": "https://doi.org/10.1038/s41556-026-02119-z",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43064811/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome",
+        "lysosomal",
+        "endolysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal, endolysosomal。",
+      "abstractEn": "Endolysosomal membrane damage is a detrimental process in mammalian cells that results in leakage of the luminal contents into the cytosol. However, the nature and extent of the leakage during membrane damage are unknown. Here we show that endomembrane damage induces the rapid formation of intraluminal condensates in endolysosomes. A subset of resident luminal proteins undergoes spatially coordinated condensation on endomembrane damage. Electron microscopy reveals distinct luminal morphology, and cryo-electron tomography confirms the compact ultrastructure in their native state. Condensate formation occurs across mechanistically distinct modes of membrane injury, and the condensates are reversibly dissociated on lysosomal recovery. Remarkably, these condensates impose a barrier to endolysosomal escape of therapeutic oligonucleotides. Despite endomembrane damage, luminal oligonucleotide therapeutics are sequestered in damaged endolysosomes through condensate-mediated biophysical immobilization. Targeting condensate sequestration could represent a strategy to improve oligonucleotide-based therapeutics.",
+      "summaryZh": "内溶酶体膜损伤是哺乳动物细胞中的一个有害过程，导致管腔内容物渗漏到细胞质中。然而，膜损坏期间泄漏的性质和程度尚不清楚。在这里，我们发现内膜损伤诱导内溶酶体中管腔内冷凝物的快速形成。常驻管腔蛋白的一个子集在内膜损伤时经历空间协调的凝结。电子显微镜揭示了独特的管腔形态，冷冻电子断层扫描证实了其自然状态下的致密超微结构。冷凝物的形成发生在机械上不同的膜损伤模式中，并且冷凝物在溶酶体恢复时可逆地解离。值得注意的是，这些缩合物对治疗性寡核苷酸的内溶酶体逃逸施加了屏障。尽管存在内膜损伤，但管腔寡核苷酸治疗剂通过冷凝物介导的生物物理固定被隔离在受损的内溶酶体中。以冷凝物封存为目标可能代表一种改进基于寡核苷酸的治疗方法的策略。",
+      "translationSource": "a5e2bbc02db09660"
+    },
+    {
+      "pmid": "43020890",
+      "title": "The optogenetic tool ASAP acutely inhibits autophagy.",
+      "titleZh": "光遗传学工具 ASAP 可以强烈抑制自噬。",
+      "journal": "Nature Cell Biology",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41556-026-02124-2",
+      "doiUrl": "https://doi.org/10.1038/s41556-026-02124-2",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43020890/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Autophagy, a conserved recycling process, manages intracellular quality control to mitigate stress. To determine the rapid effects of autophagy perturbation, we developed an optogenetic tool to rapidly inhibit autophagy, termed ASAP. Our approach leverages light-induced proteolytic cleavage to selectively inhibit autophagy within 5 min of light exposure, providing a precise and dynamic approach to study autophagy regulation. Proteomic profiling with ASAP revealed the most tightly regulated autophagy substrates along with previously unidentified substrates, including nuclear pore complex proteins. Of note, autophagy regulates quality control of cytoplasmic complexes of nucleoporins via specific LC3-interacting regions, sparing nuclear pore complex proteins embedded in the nuclear envelope. Upon rapid autophagy inhibition, incomplete nucleoporin complexes accumulate and instead of undergoing autophagic degradation, cytoplasmic nucleoporin complexes aggregate in processing bodies (P bodies). Using ASAP, we demonstrate rapid and specific inhibition of autophagy, revealing that nuclear pore complex proteins are tightly regulated autophagy substrates.",
+      "summaryZh": "自噬是一种保守的回收过程，可管理细胞内质量控制以减轻压力。为了确定自噬扰动的快速影响，我们开发了一种快速抑制自噬的光遗传学工具，称为 ASAP。我们的方法利用光诱导的蛋白水解裂解在光照后 5 分钟内选择性抑制自噬，为研究自噬调节提供了精确和动态的方法。 ASAP 的蛋白质组分析揭示了受最严格调控的自噬底物以及以前未识别的底物，包括核孔复合蛋白。值得注意的是，自噬通过特定的 LC3 相互作用区域调节核孔蛋白细胞质复合物的质量控制，从而避免嵌入核膜中的核孔复合物蛋白。在快速自噬抑制后，不完整的核孔蛋白复合物积累，并且细胞质核孔蛋白复合物不经历自噬降解，而是聚集在加工体（P体）中。使用 ASAP，我们证明了自噬的快速和特异性抑制，揭示核孔复合蛋白是严格调节的自噬底物。",
+      "translationSource": "f9607a76c2787dbe"
+    },
+    {
+      "pmid": "43003885",
+      "title": "Full-length RNA sequencing profiles intracellular and extracellular RNAs in euploid and aneuploid human embryos.",
+      "titleZh": "全长 RNA 测序可分析整倍体和非整倍体人类胚胎的细胞内和细胞外 RNA。",
+      "journal": "Nature Cell Biology",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41556-026-02123-3",
+      "doiUrl": "https://doi.org/10.1038/s41556-026-02123-3",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43003885/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome",
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, autophagy。",
+      "abstractEn": "Cell-free RNA (cfRNA) in human embryo culture medium may provide molecular information about preimplantation development, but its origin and regulation remain unclear. Here we show, using full-length total RNA sequencing of individual human blastocysts and matched spent media, that extracellular cfRNA profiles differ according to embryonic chromosomal status. Euploid embryos showed relatively stable intracellular and extracellular transcriptomic programmes, whereas aneuploid embryos displayed disrupted transcriptional states with stress-associated signatures, including nonsense-mediated decay and TP53-mediated apoptosis. Analyses of stable non-differentially expressed genes and long non-coding RNA-mRNA co-expression modules linked cfRNA signatures to RNA processing, RNA export, vesicle trafficking, autophagy and RNA degradation pathways. Mouse perturbation experiments further supported a connection between autophagy-lysosome-vesicle pathway activity and embryo-derived cfRNA signatures. These data establish a transcriptomic resource for studying intracellular and extracellular RNA states in human embryos and support cfRNA as a biologically informative readout of embryonic state.",
+      "summaryZh": "人类胚胎培养基中的游离RNA（cfRNA）可能提供有关植入前发育的分子信息，但其起源和调控仍不清楚。在这里，我们使用单个人类囊胚和匹配的废培养基的全长总 RNA 测序表明，细胞外 cfRNA 图谱根据胚胎染色体状态而有所不同。整倍体胚胎表现出相对稳定的细胞内和细胞外转录组程序，而非整倍体胚胎则表现出具有应激相关特征的破坏的转录状态，包括无义介导的衰变和TP53介导的细胞凋亡。对稳定非差异表达基因和长非编码 RNA-mRNA 共表达模块的分析将 cfRNA 特征与 RNA 加工、RNA 输出、囊泡运输、自噬和 RNA 降解途径联系起来。小鼠扰动实验进一步支持自噬-溶酶体-囊泡途径活性与胚胎衍生的 cfRNA 特征之间的联系。这些数据建立了用于研究人类胚胎细胞内和细胞外 RNA 状态的转录组资源，并支持 cfRNA 作为胚胎状态的生物学信息读数。",
+      "translationSource": "83893facab493bba"
+    },
+    {
       "pmid": "42875493",
       "title": "Modelling mouse embryogenesis from chemically induced totipotent stem cells.",
       "titleZh": "化学诱导全能干细胞模拟小鼠胚胎发生。",
@@ -388,27 +562,6 @@
       "abstractEn": "Quality control of biomolecules is vital for organismal health. Although DNA repair and protein quality control are well understood, how cells monitor other important biomolecules such as glycogen remains ill defined. Accumulation of aberrant, poorly branched glycogen into insoluble polyglucosan bodies causes severe disease 1,2 . Here we identify autophagy of ubiquitylated aberrant glycogen as a quality control mechanism safeguarding the brain from polyglucosan buildup. This mechanism depends on the E3 ubiquitin ligase RNF213. Mice lacking ligase activity in RNF213 accumulate polyglucosan in the cerebellum, pons and hippocampus. Using cells engineered to produce polyglucosan, we show that RNF213 selectively ubiquitylates abnormal glycogen. Cryo-electron microscopy analysis of RNF213 bound to glycogen-derived maltoheptaose showed that its CBM20 domain binds linear oligosaccharides. Disruption of carbohydrate binding results in gain of E3 ligase activity towards physiological glycogen, indicating that the CBM20 domain limits RNF213 activity towards physiological glycogen. Epistasis analysis places RNF213 upstream of LUBAC, suggesting a hierarchical network of multiple E3 ligases surveying glycogen quality. Ubiquitylated polyglucosan recruits autophagy receptors SQSTM1, TAX1BP1 and optineurin, thereby triggering uptake into autophagosomes. These findings identify RNF213 as a quality control factor preventing polyglucosan accumulation in astrocytes through direct ubiquitylation of polyglucosan, demonstrating an essential role for non-protein ubiquitylation in glycogen quality control.",
       "summaryZh": "生物分子的质量控制对于机体健康至关重要。尽管 DNA 修复和蛋白质质量控​​制已广为人知，但细胞如何监测糖原等其他重要生物分子仍不清楚。异常的、支化不良的糖原在不溶性聚葡聚糖体中积累会导致严重的疾病 1,2 。在这里，我们将泛素化异常糖原的自噬确定为一种质量控制机制，可保护大脑免受聚葡萄糖积聚的影响。该机制依赖于 E3 泛素连接酶 RNF213。 RNF213 缺乏连接酶活性的小鼠在小脑、脑桥和海马中积累聚葡聚糖。使用经过改造的细胞来生产聚葡聚糖，我们发现 RNF213 选择性地泛素化异常糖原。与糖原衍生的麦芽七糖结合的 RNF213 的冷冻电子显微镜分析表明，其 CBM20 结构域与线性寡糖结合。碳水化合物结合的破坏导致 E3 连接酶对生理糖原的活性增加，表明 CBM20 结构域限制 RNF213 对生理糖原的活性。上位性分析将 RNF213 置于 LUBAC 上游，表明多个 E3 连接酶的分层网络可测量糖原质量。泛素化聚葡聚糖招募自噬受体 SQSTM1、TAX1BP1 和 optineurin，从而触发自噬体的摄取。这些发现将RNF213确定为一种质量控制因子，通过聚葡聚糖的直接泛素化来防止星形胶质细胞中聚葡聚糖的积累，证明非蛋白质泛素化在糖原质量控制中的重要作用。",
       "translationSource": "92520a0e784cd5e8"
-    },
-    {
-      "pmid": "43113791",
-      "title": "A sticky situation inside the lysosome.",
-      "titleZh": "溶酶体内的粘性情况。",
-      "journal": "Nature Cell Biology",
-      "year": 2026,
-      "published": "2026-11-30",
-      "doi": "10.1038/s41556-026-02129-x",
-      "doiUrl": "https://doi.org/10.1038/s41556-026-02129-x",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43113791/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosome"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome。",
-      "abstractEn": "",
-      "summaryZh": "PubMed 未提供可翻译的摘要。",
-      "translationSource": "293cf04cd48e3492"
     },
     {
       "pmid": "43109554",
@@ -923,29 +1076,6 @@
       "translationSource": "cb9afdcb29811d1f"
     },
     {
-      "pmid": "43064811",
-      "title": "Endolysosomal damage promotes intraluminal protein condensate formation that limits cytosolic leakage.",
-      "titleZh": "内溶酶体损伤促进管腔内蛋白质冷凝物的形成，从而限制细胞溶质渗漏。",
-      "journal": "Nature Cell Biology",
-      "year": 2026,
-      "published": "2026-11-20",
-      "doi": "10.1038/s41556-026-02119-z",
-      "doiUrl": "https://doi.org/10.1038/s41556-026-02119-z",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43064811/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosome",
-        "lysosomal",
-        "endolysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal, endolysosomal。",
-      "abstractEn": "Endolysosomal membrane damage is a detrimental process in mammalian cells that results in leakage of the luminal contents into the cytosol. However, the nature and extent of the leakage during membrane damage are unknown. Here we show that endomembrane damage induces the rapid formation of intraluminal condensates in endolysosomes. A subset of resident luminal proteins undergoes spatially coordinated condensation on endomembrane damage. Electron microscopy reveals distinct luminal morphology, and cryo-electron tomography confirms the compact ultrastructure in their native state. Condensate formation occurs across mechanistically distinct modes of membrane injury, and the condensates are reversibly dissociated on lysosomal recovery. Remarkably, these condensates impose a barrier to endolysosomal escape of therapeutic oligonucleotides. Despite endomembrane damage, luminal oligonucleotide therapeutics are sequestered in damaged endolysosomes through condensate-mediated biophysical immobilization. Targeting condensate sequestration could represent a strategy to improve oligonucleotide-based therapeutics.",
-      "summaryZh": "内溶酶体膜损伤是哺乳动物细胞中的一个有害过程，导致管腔内容物渗漏到细胞质中。然而，膜损坏期间泄漏的性质和程度尚不清楚。在这里，我们发现内膜损伤诱导内溶酶体中管腔内冷凝物的快速形成。常驻管腔蛋白的一个子集在内膜损伤时经历空间协调的凝结。电子显微镜揭示了独特的管腔形态，冷冻电子断层扫描证实了其自然状态下的致密超微结构。冷凝物的形成发生在机械上不同的膜损伤模式中，并且冷凝物在溶酶体恢复时可逆地解离。值得注意的是，这些缩合物对治疗性寡核苷酸的内溶酶体逃逸施加了屏障。尽管存在内膜损伤，但管腔寡核苷酸治疗剂通过冷凝物介导的生物物理固定被隔离在受损的内溶酶体中。以冷凝物封存为目标可能代表一种改进基于寡核苷酸的治疗方法的策略。",
-      "translationSource": "a5e2bbc02db09660"
-    },
-    {
       "pmid": "43062995",
       "title": "Modulating BCL11A levels and DNA binding to control fetal hemoglobin production in adult-like HUDEP-2 cells.",
       "titleZh": "调节 BCL11A 水平和 DNA 结合以控制成人样 HUDEP-2 细胞中胎儿血红蛋白的产生。",
@@ -1204,27 +1334,6 @@
       "abstractEn": "Lysophagy is a selective form of autophagy responsible for clearing damaged lysosomes. Although existing models predominantly highlight ubiquitin-dependent mechanisms, here we identify the lysosomal membrane protein TMEM192 as a key ubiquitin-independent receptor for lysophagy. We demonstrate that lysophagy persists in cells even when protein ubiquitination is inhibited or autophagy adaptors are deleted. Following lysosomal damage, the efflux of calcium from lysosomes activates calcineurin, leading to the dephosphorylation of TMEM192 at Ser229. This exposes a latent LC3-interacting region and enables direct recruitment of autophagosomes. Depletion of TMEM192 or blockade of its dephosphorylation severely impairs lysophagy, resulting in the accumulation of damaged lysosomes. In a mouse model of acute hyperuricemic nephropathy, deficiency in TMEM192 exacerbates renal tubular injury. Our findings establish a ubiquitin-independent lysophagy pathway, which holds important implications for understanding and intervening lysosomal-related diseases.",
       "summaryZh": "溶食是自噬的一种选择性形式，负责清除受损的溶酶体。尽管现有模型主要强调泛素依赖性机制，但在这里我们将溶酶体膜蛋白 TMEM192 确定为溶菌作用的关键泛素独立受体。我们证明，即使当蛋白质泛素化受到抑制或自噬接头被删除时，细胞中的溶食作用仍然存在。溶酶体损伤后，钙从溶酶体流出会激活钙调神经磷酸酶，导致 TMEM192 Ser229 去磷酸化。这暴露了潜在的 LC3 相互作用区域并能够直接招募自噬体。 TMEM192 的耗竭或去磷酸化的阻断会严重损害溶酶体，导致受损溶酶体的积累。在急性高尿酸血症肾病小鼠模型中，TMEM192 缺乏会加剧肾小管损伤。我们的研究结果建立了一种不依赖于泛素的溶食途径，这对于理解和干预溶酶体相关疾病具有重要意义。",
       "translationSource": "123e7358f82c66ab"
-    },
-    {
-      "pmid": "43020890",
-      "title": "The optogenetic tool ASAP acutely inhibits autophagy.",
-      "titleZh": "光遗传学工具 ASAP 可以强烈抑制自噬。",
-      "journal": "Nature Cell Biology",
-      "year": 2026,
-      "published": "2026-11-12",
-      "doi": "10.1038/s41556-026-02124-2",
-      "doiUrl": "https://doi.org/10.1038/s41556-026-02124-2",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43020890/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Autophagy, a conserved recycling process, manages intracellular quality control to mitigate stress. To determine the rapid effects of autophagy perturbation, we developed an optogenetic tool to rapidly inhibit autophagy, termed ASAP. Our approach leverages light-induced proteolytic cleavage to selectively inhibit autophagy within 5 min of light exposure, providing a precise and dynamic approach to study autophagy regulation. Proteomic profiling with ASAP revealed the most tightly regulated autophagy substrates along with previously unidentified substrates, including nuclear pore complex proteins. Of note, autophagy regulates quality control of cytoplasmic complexes of nucleoporins via specific LC3-interacting regions, sparing nuclear pore complex proteins embedded in the nuclear envelope. Upon rapid autophagy inhibition, incomplete nucleoporin complexes accumulate and instead of undergoing autophagic degradation, cytoplasmic nucleoporin complexes aggregate in processing bodies (P bodies). Using ASAP, we demonstrate rapid and specific inhibition of autophagy, revealing that nuclear pore complex proteins are tightly regulated autophagy substrates.",
-      "summaryZh": "自噬是一种保守的回收过程，可管理细胞内质量控制以减轻压力。为了确定自噬扰动的快速影响，我们开发了一种快速抑制自噬的光遗传学工具，称为 ASAP。我们的方法利用光诱导的蛋白水解裂解在光照后 5 分钟内选择性抑制自噬，为研究自噬调节提供了精确和动态的方法。 ASAP 的蛋白质组分析揭示了受最严格调控的自噬底物以及以前未识别的底物，包括核孔复合蛋白。值得注意的是，自噬通过特定的 LC3 相互作用区域调节核孔蛋白细胞质复合物的质量控制，从而避免嵌入核膜中的核孔复合物蛋白。在快速自噬抑制后，不完整的核孔蛋白复合物积累，并且细胞质核孔蛋白复合物不经历自噬降解，而是聚集在加工体（P体）中。使用 ASAP，我们证明了自噬的快速和特异性抑制，揭示核孔复合蛋白是严格调节的自噬底物。",
-      "translationSource": "f9607a76c2787dbe"
     },
     {
       "pmid": "43020070",
@@ -1503,28 +1612,6 @@
       "translationSource": "4b536596df4e3851"
     },
     {
-      "pmid": "43003885",
-      "title": "Full-length RNA sequencing profiles intracellular and extracellular RNAs in euploid and aneuploid human embryos.",
-      "titleZh": "全长 RNA 测序可分析整倍体和非整倍体人类胚胎的细胞内和细胞外 RNA。",
-      "journal": "Nature Cell Biology",
-      "year": 2026,
-      "published": "2026-11-09",
-      "doi": "10.1038/s41556-026-02123-3",
-      "doiUrl": "https://doi.org/10.1038/s41556-026-02123-3",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43003885/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosome",
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, autophagy。",
-      "abstractEn": "Cell-free RNA (cfRNA) in human embryo culture medium may provide molecular information about preimplantation development, but its origin and regulation remain unclear. Here we show, using full-length total RNA sequencing of individual human blastocysts and matched spent media, that extracellular cfRNA profiles differ according to embryonic chromosomal status. Euploid embryos showed relatively stable intracellular and extracellular transcriptomic programmes, whereas aneuploid embryos displayed disrupted transcriptional states with stress-associated signatures, including nonsense-mediated decay and TP53-mediated apoptosis. Analyses of stable non-differentially expressed genes and long non-coding RNA-mRNA co-expression modules linked cfRNA signatures to RNA processing, RNA export, vesicle trafficking, autophagy and RNA degradation pathways. Mouse perturbation experiments further supported a connection between autophagy-lysosome-vesicle pathway activity and embryo-derived cfRNA signatures. These data establish a transcriptomic resource for studying intracellular and extracellular RNA states in human embryos and support cfRNA as a biologically informative readout of embryonic state.",
-      "summaryZh": "人类胚胎培养基中的游离RNA（cfRNA）可能提供有关植入前发育的分子信息，但其起源和调控仍不清楚。在这里，我们使用单个人类囊胚和匹配的废培养基的全长总 RNA 测序表明，细胞外 cfRNA 图谱根据胚胎染色体状态而有所不同。整倍体胚胎表现出相对稳定的细胞内和细胞外转录组程序，而非整倍体胚胎则表现出具有应激相关特征的破坏的转录状态，包括无义介导的衰变和TP53介导的细胞凋亡。对稳定非差异表达基因和长非编码 RNA-mRNA 共表达模块的分析将 cfRNA 特征与 RNA 加工、RNA 输出、囊泡运输、自噬和 RNA 降解途径联系起来。小鼠扰动实验进一步支持自噬-溶酶体-囊泡途径活性与胚胎衍生的 cfRNA 特征之间的联系。这些数据建立了用于研究人类胚胎细胞内和细胞外 RNA 状态的转录组资源，并支持 cfRNA 作为胚胎状态的生物学信息读数。",
-      "translationSource": "83893facab493bba"
-    },
-    {
       "pmid": "42913633",
       "title": "Multiomic characterization of microsatellite-stable colorectal cancer reveals distinct biology and targetable vulnerabilities.",
       "titleZh": "微卫星稳定结直肠癌的多组学特征揭示了独特的生物学和可靶向的脆弱性。",
@@ -1740,6 +1827,27 @@
       "abstractEn": "Pluripotent stem cell-derived multicellular systems provide a promising platform for studying development and disease. However, they do not faithfully mirror their in vivo counterparts due to the presence of aberrant cells. Similarly, aberrant cell types emerge during tissue development in multicellular organisms but are effectively removed via proofreading mechanisms that often exploit apoptosis. Yet, the design and engineering of such processes are notably absent from current approaches for building stem cell-derived multicellular systems. We address this gap by introducing a \"subtractive multicellular engineering\" approach, using genetic circuits that integrate logic-gated computing and synthetic apoptosis. Through this approach, we enhance tissue maturity in human pluripotent stem cell-derived liver organoids. Additionally, we demonstrate the versatility of this approach in a human post-implantation embryo model, where it improves pro-amniotic cavity development, a key morphogenetic feature. Our results establish a framework for building tissues in vitro via controlled elimination of aberrant cells during morphogenesis.",
       "summaryZh": "多能干细胞衍生的多细胞系统为研究发育和疾病提供了一个有前途的平台。然而，由于异常细胞的存在，它们并不能忠实地反映体内的对应物。类似地，异常细胞类型在多细胞生物的组织发育过程中出现，但通过经常利用细胞凋亡的校对机制被有效去除。然而，目前构建干细胞衍生的多细胞系统的方法中明显缺乏此类过程的设计和工程。我们通过引入“减法多细胞工程”方法来解决这一差距，该方法使用集成了逻辑门控计算和合成细胞凋亡的遗传电路。通过这种方法，我们增强了人类多能干细胞衍生的肝脏类器官的组织成熟度。此外，我们在人类植入后胚胎模型中证明了这种方法的多功能性，它可以改善羊膜腔发育，这是一个关键的形态发生特征。我们的结果建立了一个通过在形态发生过程中控制消除异常细胞来构建体外组织的框架。",
       "translationSource": "a6edac0c6d8ccea5"
+    },
+    {
+      "pmid": "43167286",
+      "title": "Von Hippel-Lindau (VHL) prevents excessive protein aggregation and mediates aggrephagy by modulating the liquidity of p62 condensates.",
+      "titleZh": "Von Hippel-Lindau (VHL) 通过调节 p62 缩合物的流动性来防止蛋白质过度聚集并介导聚集吞噬。",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-11-04",
+      "doi": "10.1038/s41467-026-79256-4",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-79256-4",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167286/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteostasis"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
+      "abstractEn": "Loss of proteostasis can cause protein aggregation and trigger aggrephagy, yet how these biological processes are coordinated remains unclear. Here, we showed that p62 condensates transit from a gel-like to a more liquid-like state in response to proteotoxic stress. VHL was recruited to aggresomes and colocalizes with p62, which is crucial for p62 to perform its distinct functions in aggresome formation and autophagic degradation. Mechanistically, VHL binds to p62 through its IDR1 region and increases the liquid-like properties via IDR2 region. VHL depletion or disease-associated IDR2 mutations impair p62 condensate dynamics, leading to excessive accumulation of aggregated proteins and concomitant KEAP1 sequestration/NRF2 stabilization. A chimeric peptide linking the p62 PB1 domain to VHL IDR2 recapitulates VHL's fluidity-promoting activity and suppresses tumorigenesis and protein aggregation. Overall, our findings reveal an HIF-independent tumor-suppressive role of VHL in regulating proteostasis and suggest a new treatment for cancer through the targeting of condensate dynamics.",
+      "summaryZh": "蛋白质稳态的丧失会导致蛋白质聚集并引发吞噬，但这些生物过程如何协调仍不清楚。在这里，我们表明 p62 缩合物响应蛋白毒性应激从凝胶状转变为更像液体的状态。 VHL 被招募到聚集体并与 p62 共定位，这对于 p62 在聚集体形成和自噬降解中发挥其独特功能至关重要。从机制上讲，VHL 通过其 IDR1 区域与 p62 结合，并通过 IDR2 区域增加液体样特性。 VHL 耗竭或疾病相关的 IDR2 突变会损害 p62 凝聚体动力学，导致聚集蛋白过度积累以及伴随的 KEAP1 隔离/NRF2 稳定。将 p62 PB1 结构域与 VHL IDR2 连接的嵌合肽概括了 VHL 的流动性促进活性并抑制肿瘤发生和蛋白质聚集。总体而言，我们的研究结果揭示了 VHL 在调节蛋白质稳态中的不依赖于 HIF 的肿瘤抑制作用，并提出了通过靶向凝析动力学来治疗癌症的新方法。",
+      "translationSource": "6f1e3e6ab7156110"
     },
     {
       "pmid": "42982803",
