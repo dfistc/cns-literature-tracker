@@ -1,8 +1,54 @@
 {
-  "updatedAt": "2026-12-11T12:27:09+00:00",
+  "updatedAt": "2026-12-13T10:26:09+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43173258",
+      "title": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking.",
+      "titleZh": "",
+      "journal": "Nature Nanotechnology",
+      "year": 2026,
+      "published": "2026-12-11",
+      "doi": "10.1038/s41565-026-02355-2",
+      "doiUrl": "https://doi.org/10.1038/s41565-026-02355-2",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43173258/",
+      "categories": [
+        "靶向蛋白降解",
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "targeted protein degradation",
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, lysosomal。",
+      "abstractEn": "Targeted protein degradation offers a promising therapeutic strategy but remains largely confined to intracellular proteins. Extracellular proteins are central to immune regulation and disease progression, yet versatile platforms for their efficient degradation remain limited. Here we report a fluoropeptide-based targeted chimera (FEPTAC) that captures extracellular proteins or membrane-associated targets through adsorbed antibodies and promotes their degradation. FEPTAC is a self-assembling nanoparticle platform that acquires a vimentin-enriched protein corona through fluorine-mediated interactions. This corona promotes vimentin (VIM)-dependent autolysosomal trafficking, enhances lysosomal acidification and accelerates target degradation, resulting in sustained target depletion. Dual-targeting FEPTAC enables the simultaneous and cooperative degradation of multiple proteins, thereby overcoming drug resistance, restoring T cell cytotoxicity and inducing durable tumour regression in metastatic and poorly immunogenic tumour models. By unveiling a VIM-dependent autolysosomal pathway, this study establishes FEPTAC as a versatile platform for extracellular protein degradation with promising translational potential.",
+      "summaryZh": "",
+      "translationSource": "7a947267549575b1"
+    },
+    {
+      "pmid": "43173249",
+      "title": "A full life cycle-regulated PROTAC for reducing off-tissue toxicity through dual-stimuli regulation.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-12-11",
+      "doi": "10.1038/s41467-026-80286-1",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-80286-1",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43173249/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "targeted protein degradation",
+        "protac",
+        "proteolysis-targeting chimera"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, protac, proteolysis-targeting chimera。",
+      "abstractEn": "Advances in targeted protein degradation have driven the development of proteolysis-targeting chimera (PROTAC) prodrugs to improve tissue selectivity. However, the potential biological consequences of PROTAC molecules that are released from dying cells following treatment with conventional PROTACs, or their prodrugs remain largely unexplored. Herein, we demonstrate that the released PROTAC molecules can diffuse into neighboring healthy cells, eliciting a \"bystander effect\", analogous to that known for antibody-drug conjugates (ADCs), leading to off-tissue toxicity. To address potential safety concerns, we develop a class of PROTACs termed fully life cycle-regulated PROTACs (FLCR-PROTACs), which are precisely regulated by dual stimuli before and after tumor cells death, enabling control over their entire pharmacological life cycle-from activation, targeted action to cleavage deactivation-thereby achieving spatiotemporal precision in therapeutic action. The target compound P4-1, a VHL-recruiting BRD4 degrader incorporating a nitroreductase (NTR)-responsive moiety and a cathepsin B (CTB)-cleavable dipeptide sequence, is identified as a highly potent FLCR-PROTAC, exhibiting high tumor selectivity and minimal off-tissue toxicity. This work provides a potential approach for developing safer and more precisely controlled PROTACs.",
+      "summaryZh": "",
+      "translationSource": "278d6ad4356b6138"
+    },
     {
       "pmid": "43167382",
       "title": "A PDZD8-binding protein helps lysosomal Ca 2+ responses.",
@@ -23,27 +69,6 @@
       "abstractEn": "",
       "summaryZh": "PubMed 未提供可翻译的摘要。",
       "translationSource": "82edb4ae0e36a802"
-    },
-    {
-      "pmid": "43167379",
-      "title": "Engineering life and matter with synthetic biology.",
-      "titleZh": "用合成生物学工程生命和物质。",
-      "journal": "Nature Nanotechnology",
-      "year": 2026,
-      "published": "2026-12-10",
-      "doi": "10.1038/s41565-026-02368-x",
-      "doiUrl": "https://doi.org/10.1038/s41565-026-02368-x",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167379/",
-      "categories": [
-        "合成生物学"
-      ],
-      "matchedTerms": [
-        "synthetic biology"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
-      "abstractEn": "",
-      "summaryZh": "PubMed 未提供可翻译的摘要。",
-      "translationSource": "145f589d3f17f565"
     },
     {
       "pmid": "43167297",
@@ -391,6 +416,27 @@
       "abstractEn": "The AAA+ segregase VCP/Cdc48 extracts polyubiquitinated proteins from entrenched cellular environments to maintain proteostasis. However, its functional capacity is not uniform; extracting substrates from dense assemblies such as stress granules or membrane necessitates a fully potentiated state. Using chemically defined ubiquitinated substrates, we demonstrate that the Faf2/Ubx2 cofactor not only activates the activity of p97/Cdc48 but also reshapes its function, enabling it to process shorter ubiquitin chains and likely branched ubiquitin architectures. Cryo-electron microscopy analysis of the activated complex demonstrates that Faf2/Ubx2 potentiates p97/Cdc48 segregase activity by structurally remodeling the substrate-recognition module (K48-diUb Prox ) and priming its engagement with the AAA+ motor (p97/Cdc48-Npl4-Ufd1). These coordinated actions establish a scaffold architecture that drives efficient substrate processing. Our findings illustrate a conserved mechanism that unlocks the maximal capacity of p97/Cdc48 and provide a potential blueprint for therapeutically targeting its hyperactivated state in disease.",
       "summaryZh": "AAA+ 分离酶 VCP/Cdc48 从根深蒂固的细胞环境中提取多聚泛素化蛋白以维持蛋白质稳态。但其功能容量并不统一；从致密组件（例如应力颗粒或膜）中提取底物需要完全增强的状态。使用化学定义的泛素化底物，我们证明 Faf2/Ubx2 辅因子不仅激活 p97/Cdc48 的活性，而且重塑其功能，使其能够处理更短的泛素链和可能的分支泛素结构。对活化复合物的冷冻电镜分析表明，Faf2/Ubx2 通过结构重塑底物识别模块 (K48-diUb Prox ) 并启动其与 AAA+ 马达 (p97/Cdc48-Npl4-Ufd1) 的接合来增强 p97/Cdc48 分离酶活性。这些协调行动建立了一个支架架构，可驱动高效的基材处理。我们的研究结果说明了一种保守机制，可以释放 p97/Cdc48 的最大能力，并为治疗疾病中其过度激活状态提供潜在的蓝图。",
       "translationSource": "d338e2cf95801066"
+    },
+    {
+      "pmid": "43167379",
+      "title": "Engineering life and matter with synthetic biology.",
+      "titleZh": "用合成生物学工程生命和物质。",
+      "journal": "Nature Nanotechnology",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41565-026-02368-x",
+      "doiUrl": "https://doi.org/10.1038/s41565-026-02368-x",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167379/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "",
+      "summaryZh": "PubMed 未提供可翻译的摘要。",
+      "translationSource": "145f589d3f17f565"
     },
     {
       "pmid": "42749893",
