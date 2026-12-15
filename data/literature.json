@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-14T11:10:34+00:00",
+  "updatedAt": "2026-12-15T17:12:12+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43187732",
+      "title": "A multi-regional single-cell transcriptomic atlas of Parkinson's disease.",
+      "titleZh": "",
+      "journal": "Nature Genetics",
+      "year": 2026,
+      "published": "2026-12-14",
+      "doi": "10.1038/s41588-026-02834-1",
+      "doiUrl": "https://doi.org/10.1038/s41588-026-02834-1",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43187732/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Parkinson's disease is a progressive neurodegenerative disorder that affects multiple brain regions and cell types, but how molecular changes unfold across disease stages remains unclear. Here we present a single-nucleus gene expression atlas of five brain regions from 97 donors spanning the spectrum of Lewy body pathology, comprising more than 2 million nuclei and 64 cell subtypes. We identify widespread cell-type-specific changes in pathways involved in protein quality control, cellular stress, DNA repair and autophagy and link these changes to genetic risk for Parkinson's disease. A donor-level disease similarity score indicates that molecular alterations in vascular and myeloid cells emerge early on, followed by broader glial and neuronal involvement as the pathology advances. Microglia show distinct stage-dependent shifts from adaptive to stress-associated and proliferative states, accompanied by altered communication with neurons. Together, these data provide a resource for resolving the cellular and molecular progression of Parkinson's disease and prioritizing stage-specific mechanisms for further investigation.",
+      "summaryZh": "",
+      "translationSource": "f23b5b9a70d47e49"
+    },
     {
       "pmid": "43173258",
       "title": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking.",
@@ -1723,6 +1744,27 @@
       "abstractEn": "Precise spatial control over multienzyme cascade reactions is increasingly recognized as a design lever in synthetic biology for enhancing catalytic performance and directing metabolic flux. By emulating principles of cellular compartmentalization, synthetic scaffolds and engineered interfaces have emerged as powerful platforms to modulate intermediate channeling and reaction efficiency in complex biocatalytic systems. However, robust and spatially defined immobilization of multienzyme assemblies within physicochemically optimal compartments remains challenging because of the dynamic intracellular environment. Here, we reprogram the amphiphilic interface of yeast lipid droplets (LDs) as a programmable scaffold system to support regio- and chemoselective localization of enzymes. Guided by molecular dynamics simulations, we designed LD-anchoring motifs to direct the enzyme orientation at the LD monolayer interface, yielding cytosol-facing or LD inner-facing configurations. Using this designed LD-anchoring motif, we spatially reorganize a trienzyme cascade for prodeoxyviolacein (PDV) biosynthesis across the cytosol-LD interface, facilitating directional conversion of hydrophilic substrates into hydrophobic products. This spatial reorganization substantially improved PDV production by 1300%, achieving 46.25 milligrams per liter. Our approach offers a modular and tunable platform for engineering spatially organized and readily deployable enzyme cascades, opening avenues for biosynthetic catalysis at organellar interfaces.",
       "summaryZh": "对多酶级联反应的精确空间控制越来越被认为是合成生物学中增强催化性能和引导代谢通量的设计杠杆。通过模拟细胞区室化的原理，合成支架和工程界面已成为调节复杂生物催化系统中的中间通道和反应效率的强大平台。然而，由于动态的细胞内环境，在物理化学最佳隔室内多酶组装体的稳健且空间限定的固定仍然具有挑战性。在这里，我们将酵母脂滴（LD）的两亲界面重新编程为可编程支架系统，以支持酶的区域和化学选择性定位。在分子动力学模拟的指导下，我们设计了 LD 锚定基序来引导 LD 单层界面上的酶方向，产生面向细胞质或面向 LD 内部的配置。利用这种设计的 LD 锚定基序，我们在空间上重组了三酶级联，用于跨胞质-LD 界面的脱氧紫酸原 (PDV) 生物合成，促进亲水性底物定向转化为疏水性产物。这种空间重组将 PDV 产量大幅提高了 1300%，达到 46.25 毫克/升。我们的方法提供了一个模块化和可调的平台，用于工程空间组织和易于部署的酶级联，为细胞器界面的生物合成催化开辟了途径。",
       "translationSource": "2a6612802504a40a"
+    },
+    {
+      "pmid": "43187602",
+      "title": "Resident cardiac macrophage-like cells induced by an ILC2 cytokine cocktail confer cardioprotection through enhanced efferocytosis in a mouse model of myocardial infarction.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-11-05",
+      "doi": "10.1038/s41467-026-79157-6",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-79157-6",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43187602/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "Resident cardiac macrophages (RCM) are essential for myocardial repair following acute myocardial infarction (AMI); however, their therapeutic application is hindered by limited availability. Here, we show that RCM transplantation from healthy mice markedly attenuates cardiac injury in mice. Importantly, we identify a pro-reparative CD301b⁺ RCM population profoundly depleted after AMI and show that adoptive transfer of this subset alone mitigates cardiac injury following myocardial infarction. To overcome the scarcity of native RCMs and favour their replenishment, we expand ex vivo a CD301b + macrophage-like population (RCML) by polarizing bone marrow-derived macrophages with an ILC2-derived cytokine cocktail, and show that RCML transplantation confers robust post-AMI cardioprotection. Mechanistically, CD301b promotes efferocytosis by enhancing TFEB-mediated lysosomal function via a GATM-AMPK-mTOR axis, a pathway conserved in human macrophages. Thus, our findings identify a key pro-reparative macrophage subset and establish a feasible cell-based strategy for cardiac repair.",
+      "summaryZh": "",
+      "translationSource": "cae18b3d9c541192"
     },
     {
       "pmid": "43078838",
