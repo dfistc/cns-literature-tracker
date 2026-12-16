@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-15T17:12:12+00:00",
+  "updatedAt": "2026-12-16T10:24:51+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
     {
       "pmid": "43187732",
       "title": "A multi-regional single-cell transcriptomic atlas of Parkinson's disease.",
-      "titleZh": "",
+      "titleZh": "帕金森病的多区域单细胞转录组图谱。",
       "journal": "Nature Genetics",
       "year": 2026,
       "published": "2026-12-14",
@@ -21,13 +21,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
       "abstractEn": "Parkinson's disease is a progressive neurodegenerative disorder that affects multiple brain regions and cell types, but how molecular changes unfold across disease stages remains unclear. Here we present a single-nucleus gene expression atlas of five brain regions from 97 donors spanning the spectrum of Lewy body pathology, comprising more than 2 million nuclei and 64 cell subtypes. We identify widespread cell-type-specific changes in pathways involved in protein quality control, cellular stress, DNA repair and autophagy and link these changes to genetic risk for Parkinson's disease. A donor-level disease similarity score indicates that molecular alterations in vascular and myeloid cells emerge early on, followed by broader glial and neuronal involvement as the pathology advances. Microglia show distinct stage-dependent shifts from adaptive to stress-associated and proliferative states, accompanied by altered communication with neurons. Together, these data provide a resource for resolving the cellular and molecular progression of Parkinson's disease and prioritizing stage-specific mechanisms for further investigation.",
-      "summaryZh": "",
+      "summaryZh": "帕金森病是一种进行性神经退行性疾病，影响多个大脑区域和细胞类型，但分子变化如何在疾病阶段展开仍不清楚。在这里，我们展示了来自 97 名捐赠者的 5 个大脑区域的单核基因表达图谱，涵盖了路易体病理学的范围，包括超过 200 万个细胞核和 64 种细胞亚型。我们在涉及蛋白质质量控​​制、细胞应激、DNA 修复和自噬的通路中发现了广泛的细胞类型特异性变化，并将这些变化与帕金森病的遗传风险联系起来。供体水平的疾病相似性评分表明，血管和骨髓细胞的分子改变很早就出现，随着病理学的进展，随后出现更广泛的神经胶质和神经元受累。小胶质细胞表现出明显的阶段依赖性从适应状态向应激相关状态和增殖状态的转变，并伴随着与神经元沟通的改变。总之，这些数据为解决帕金森病的细胞和分子进展以及优先考虑阶段特异性机制以进行进一步研究提供了资源。",
       "translationSource": "f23b5b9a70d47e49"
     },
     {
       "pmid": "43173258",
       "title": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking.",
-      "titleZh": "",
+      "titleZh": "氟肽纳米颗粒通过波形蛋白介导的溶酶体运输实现细胞外蛋白质降解。",
       "journal": "Nature Nanotechnology",
       "year": 2026,
       "published": "2026-12-11",
@@ -44,13 +44,13 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, lysosomal。",
       "abstractEn": "Targeted protein degradation offers a promising therapeutic strategy but remains largely confined to intracellular proteins. Extracellular proteins are central to immune regulation and disease progression, yet versatile platforms for their efficient degradation remain limited. Here we report a fluoropeptide-based targeted chimera (FEPTAC) that captures extracellular proteins or membrane-associated targets through adsorbed antibodies and promotes their degradation. FEPTAC is a self-assembling nanoparticle platform that acquires a vimentin-enriched protein corona through fluorine-mediated interactions. This corona promotes vimentin (VIM)-dependent autolysosomal trafficking, enhances lysosomal acidification and accelerates target degradation, resulting in sustained target depletion. Dual-targeting FEPTAC enables the simultaneous and cooperative degradation of multiple proteins, thereby overcoming drug resistance, restoring T cell cytotoxicity and inducing durable tumour regression in metastatic and poorly immunogenic tumour models. By unveiling a VIM-dependent autolysosomal pathway, this study establishes FEPTAC as a versatile platform for extracellular protein degradation with promising translational potential.",
-      "summaryZh": "",
+      "summaryZh": "靶向蛋白质降解提供了一种有前途的治疗策略，但仍然主要局限于细胞内蛋白质。细胞外蛋白对于免疫调节和疾病进展至关重要，但其有效降解的通用平台仍然有限。在这里，我们报告了一种基于氟肽的靶向嵌合体（FEPTAC），它通过吸附的抗体捕获细胞外蛋白或膜相关靶标并促进其降解。 FEPTAC 是一种自组装纳米颗粒平台，通过氟介导的相互作用获得富含波形蛋白的蛋白冠。这种电晕促进波形蛋白 (VIM) 依赖性自体溶酶体运输，增强溶酶体酸化并加速靶标降解，从而导致靶标持续耗竭。双靶向 FEPTAC 能够同时协同降解多种蛋白质，从而克服耐药性，恢复 T 细胞的细胞毒性，并在转移性和免疫原性差的肿瘤模型中诱导持久的肿瘤消退。通过揭示 VIM 依赖性自溶酶体途径，本研究将 FEPTAC 确立为细胞外蛋白质降解的多功能平台，具有良好的转化潜力。",
       "translationSource": "7a947267549575b1"
     },
     {
       "pmid": "43173249",
       "title": "A full life cycle-regulated PROTAC for reducing off-tissue toxicity through dual-stimuli regulation.",
-      "titleZh": "",
+      "titleZh": "全生命周期调节的 PROTAC，通过双刺激调节减少组织外毒性。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-12-11",
@@ -67,29 +67,8 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, protac, proteolysis-targeting chimera。",
       "abstractEn": "Advances in targeted protein degradation have driven the development of proteolysis-targeting chimera (PROTAC) prodrugs to improve tissue selectivity. However, the potential biological consequences of PROTAC molecules that are released from dying cells following treatment with conventional PROTACs, or their prodrugs remain largely unexplored. Herein, we demonstrate that the released PROTAC molecules can diffuse into neighboring healthy cells, eliciting a \"bystander effect\", analogous to that known for antibody-drug conjugates (ADCs), leading to off-tissue toxicity. To address potential safety concerns, we develop a class of PROTACs termed fully life cycle-regulated PROTACs (FLCR-PROTACs), which are precisely regulated by dual stimuli before and after tumor cells death, enabling control over their entire pharmacological life cycle-from activation, targeted action to cleavage deactivation-thereby achieving spatiotemporal precision in therapeutic action. The target compound P4-1, a VHL-recruiting BRD4 degrader incorporating a nitroreductase (NTR)-responsive moiety and a cathepsin B (CTB)-cleavable dipeptide sequence, is identified as a highly potent FLCR-PROTAC, exhibiting high tumor selectivity and minimal off-tissue toxicity. This work provides a potential approach for developing safer and more precisely controlled PROTACs.",
-      "summaryZh": "",
+      "summaryZh": "靶向蛋白质降解的进展推动了蛋白水解靶向嵌合体（PROTAC）前药的开发，以提高组织选择性。然而，在用传统 PROTAC 或其前药处理后从垂死细胞中释放的 PROTAC 分子的潜在生物学后果在很大程度上仍未被探索。在此，我们证明释放的 PROTAC 分子可以扩散到邻近的健康细胞中，引发“旁观者效应”，类似于已知的抗体药物偶联物（ADC），导致组织外毒性。为了解决潜在的安全问题，我们开发了一类被称为完全生命周期调节的PROTAC（FLCR-PROTAC）的PROTAC，它们在肿瘤细胞死亡前后受到双重刺激的精确调节，从而能够控制其整个药理学生命周期——从激活、靶向作用到裂解失活——从而实现治疗作用的时空精确性。目标化合物 P4-1 是一种 VHL 招募 BRD4 降解剂，包含硝基还原酶 (NTR) 响应部分和组织蛋白酶 B (CTB) 可裂解二肽序列，被鉴定为高效 FLCR-PROTAC，具有高肿瘤选择性和最小的组织外毒性。这项工作为开发更安全、更精确控制的 PROTAC 提供了一种潜在的方法。",
       "translationSource": "278d6ad4356b6138"
-    },
-    {
-      "pmid": "43167382",
-      "title": "A PDZD8-binding protein helps lysosomal Ca 2+ responses.",
-      "titleZh": "PDZD8 结合蛋白有助于溶酶体 Ca 2+ 反应。",
-      "journal": "Nature Structural & Molecular Biology",
-      "year": 2026,
-      "published": "2026-12-10",
-      "doi": "10.1038/s41594-026-01955-9",
-      "doiUrl": "https://doi.org/10.1038/s41594-026-01955-9",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167382/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
-      "abstractEn": "",
-      "summaryZh": "PubMed 未提供可翻译的摘要。",
-      "translationSource": "82edb4ae0e36a802"
     },
     {
       "pmid": "43167297",
@@ -416,6 +395,27 @@
       "abstractEn": "Cell-type-specific changes in gene expression and RNA localization are hallmarks of Alzheimer's disease (AD) and other neurodegenerative disorders, yet spatial dysregulation in early disease stages remains poorly defined. Here, we applied expansion sequencing (ExSeq) to map the spatial distribution of 101 genes at super-resolution in the hippocampus of 4-week-old 5xFAD and wild-type (WT) mice, prior to overt pathology. We find early alterations in RNA spatial organization and gene expression, including 27 genes showing altered spatial organization without corresponding abundance changes in specific hippocampal regions. We further show that cell-type- and region-specific molecular programs associated with synaptic communication, glial remodeling, and endolysosomal homeostasis differ between 5xFAD and WT mice. Spatial RNA velocity indicates state differences influenced by local cell-cell interactions. Together, these results suggest that RNA positioning and transcriptional programs are perturbed early in disease. Finally, we provide the complete super-resolution ExSeq dataset as an open resource for early AD research.",
       "summaryZh": "基因表达和 RNA 定位的细胞类型特异性变化是阿尔茨海默病 (AD) 和其他神经退行性疾病的标志，但疾病早期阶段的空间失调仍不清楚。在这里，我们应用扩展测序 (ExSeq) 在明显病理学之前以超分辨率绘制 4 周龄 5xFAD 和野生型 (WT) 小鼠海马体中 101 个基因的空间分布图。我们发现 RNA 空间组织和基因表达的早期改变，包括 27 个显示空间组织改变的基因，但在特定海马区域没有相应的丰度变化。我们进一步表明，与突触通讯、神经胶质重塑和内溶酶体稳态相关的细胞类型和区域特异性分子程序在 5xFAD 和 WT 小鼠之间存在差异。空间 RNA 速度表明受局部细胞间相互作用影响的状态差异。总之，这些结果表明 RNA 定位和转录程序在疾病早期受到干扰。最后，我们提供完整的超分辨率 ExSeq 数据集作为早期 AD 研究的开放资源。",
       "translationSource": "2dc19dac98154355"
+    },
+    {
+      "pmid": "43167382",
+      "title": "A PDZD8-binding protein helps lysosomal Ca 2+ responses.",
+      "titleZh": "PDZD8 结合蛋白有助于溶酶体 Ca 2+ 反应。",
+      "journal": "Nature Structural & Molecular Biology",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41594-026-01955-9",
+      "doiUrl": "https://doi.org/10.1038/s41594-026-01955-9",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43167382/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "",
+      "summaryZh": "PubMed 未提供可翻译的摘要。",
+      "translationSource": "82edb4ae0e36a802"
     },
     {
       "pmid": "43120076",
@@ -1247,9 +1247,9 @@
         "lysosomal"
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
-      "abstractEn": "Biomedical research is constrained by the time and domain expertise required to analyze increasingly large and complex datasets. Here we present OpenScientist, an open-source agentic AI co-scientist designed to address this gap by investigating scientist-defined queries and generating verifiable, data-grounded analyses. OpenScientist was evaluated by domain experts across five biomedical case studies, completing analyses in minutes that otherwise would take months of human time and expertise. It accurately quantified Alzheimer's blood biomarker performance, generated a plasma proteomic survival model that predicted survival in a hidden-evaluation cohort, proposed a reproducible mechanism linking tau pathology to altered lysosomal acidification, generated multiple myeloma hypotheses validated in an external cohort with attenuated signal in randomized controls, and demonstrated concordance with an independent human analysis in a blinded, prespecified proteomic comparison. These results support the use of OpenScientist to assist biomedical data analysis in concert with human experts. To support research involving sensitive clinical datasets, OpenScientist can operate in a fully air-gapped environment using open-source models for inference. OpenScientist demonstrates that open, auditable, agentic AI can support real-world clinical research by researching the literature, generating hypotheses, executing analyses, and generating insights from complex datasets.",
-      "summaryZh": "生物医学研究受到分析日益庞大和复杂的数据集所需的时间和领域专业知识的限制。在这里，我们介绍 OpenScientist，这是一位开源代理 AI 联合科学家，旨在通过调查科学家定义的查询并生成可验证的、基于数据的分析来解决这一差距。 OpenScientist 由领域专家针对五个生物医学案例研究进行了评估，在几分钟内完成分析，否则需要花费数月的时间和专业知识。它准确量化了阿尔茨海默病的血液生物标志物表现，生成了一个血浆蛋白质组生存模型，预测隐藏评估队列中的生存，提出了一种将 tau 病理学与溶酶体酸化改变联系起来的可重复机制，生成了在随机对照中信号减弱的外部队列中验证的多发性骨髓瘤假设，并在盲法、预先指定的蛋白质组比较中证明了与独立人体分析的一致性。这些结果支持使用 OpenScientist 与人类专家一起协助生物医学数据分析。为了支持涉及敏感临床数据集的研究，OpenScientist 可以使用开源模型进行推理，在完全隔离的环境中运行。 OpenScientist 证明，开放、可审核、代理的人工智能可以通过研究文献、生成假设、执行分析以及从复杂数据集中生成见解来支持现实世界的临床研究。",
-      "translationSource": "4d60fd0d0623e3f6"
+      "abstractEn": "Biomedical research is constrained by the time and domain expertise required to analyze increasingly large and complex datasets. Here we present OpenScientist, an open-source agentic AI co-scientist designed to address this gap by investigating scientist-defined queries and generating verifiable, data-grounded analyses. OpenScientist was evaluated by domain experts across five biomedical case studies, completing analyses in minutes that otherwise would take months of human time and expertise. It accurately quantified Alzheimer blood biomarker performance, generated a plasma proteomic survival model that predicted survival in a hidden evaluation cohort, proposed a reproducible mechanism linking tau pathology to altered lysosomal acidification, generated multiple myeloma hypotheses validated in an external cohort with attenuated signal in randomized controls, and demonstrated concordance with an independent human analysis in a blinded, prespecified proteomic comparison. These results support the use of OpenScientist to assist biomedical data analysis in concert with human experts. To support research involving sensitive clinical datasets, OpenScientist can operate in a fully air-gapped environment using open-source models for inference. OpenScientist demonstrates that open, auditable, agentic AI can support real-world clinical research by researching the literature, generating hypotheses, executing analyses and generating insights from complex datasets.",
+      "summaryZh": "生物医学研究受到分析日益庞大和复杂的数据集所需的时间和领域专业知识的限制。在这里，我们介绍 OpenScientist，这是一位开源代理 AI 联合科学家，旨在通过调查科学家定义的查询并生成可验证的、基于数据的分析来解决这一差距。 OpenScientist 由领域专家针对五个生物医学案例研究进行了评估，在几分钟内完成分析，否则需要花费数月的时间和专业知识。它准确量化了阿尔茨海默病血液生物标志物的表现，生成了一个血浆蛋白质组生存模型，预测隐藏评估队列中的生存，提出了一种将 tau 病理学与溶酶体酸化改变联系起来的可重复机制，生成了在随机对照中信号减弱的外部队列中验证的多发性骨髓瘤假设，并在盲法、预先指定的蛋白质组比较中证明了与独立人体分析的一致性。这些结果支持使用 OpenScientist 与人类专家一起协助生物医学数据分析。为了支持涉及敏感临床数据集的研究，OpenScientist 可以使用开源模型进行推理，在完全隔离的环境中运行。 OpenScientist 证明，开放、可审计、代理的人工智能可以通过研究文献、生成假设、执行分析以及从复杂的数据集中生成见解来支持现实世界的临床研究。",
+      "translationSource": "979d69c0a74ed88e"
     },
     {
       "pmid": "43024714",
@@ -1748,7 +1748,7 @@
     {
       "pmid": "43187602",
       "title": "Resident cardiac macrophage-like cells induced by an ILC2 cytokine cocktail confer cardioprotection through enhanced efferocytosis in a mouse model of myocardial infarction.",
-      "titleZh": "",
+      "titleZh": "在心肌梗塞小鼠模型中，由 ILC2 细胞因子混合物诱导的常驻心脏巨噬细胞样细胞通过增强胞吞作用赋予心脏保护作用。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-11-05",
@@ -1763,7 +1763,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
       "abstractEn": "Resident cardiac macrophages (RCM) are essential for myocardial repair following acute myocardial infarction (AMI); however, their therapeutic application is hindered by limited availability. Here, we show that RCM transplantation from healthy mice markedly attenuates cardiac injury in mice. Importantly, we identify a pro-reparative CD301b⁺ RCM population profoundly depleted after AMI and show that adoptive transfer of this subset alone mitigates cardiac injury following myocardial infarction. To overcome the scarcity of native RCMs and favour their replenishment, we expand ex vivo a CD301b + macrophage-like population (RCML) by polarizing bone marrow-derived macrophages with an ILC2-derived cytokine cocktail, and show that RCML transplantation confers robust post-AMI cardioprotection. Mechanistically, CD301b promotes efferocytosis by enhancing TFEB-mediated lysosomal function via a GATM-AMPK-mTOR axis, a pathway conserved in human macrophages. Thus, our findings identify a key pro-reparative macrophage subset and establish a feasible cell-based strategy for cardiac repair.",
-      "summaryZh": "",
+      "summaryZh": "常驻心脏巨噬细胞 (RCM) 对于急性心肌梗死 (AMI) 后的心肌修复至关重要；然而，它们的治疗应用因可用性有限而受到阻碍。在这里，我们发现健康小鼠的 RCM 移植可显着减轻小鼠的心脏损伤。重要的是，我们确定了 AMI 后严重耗尽的促修复 CD301b⁺ RCM 群体，并表明仅过继转移该子集即可减轻心肌梗死后的心脏损伤。为了克服天然 RCM 的稀缺性并有利于它们的补充，我们通过用 ILC2 衍生的细胞因子混合物极化骨髓源性巨噬细胞来体外扩增 CD301b + 巨噬细胞样群 (RCML)，并表明 RCML 移植可赋予 AMI 后强大的心脏保护作用。从机制上讲，CD301b 通过 GATM-AMPK-mTOR 轴（人类巨噬细胞中保守的途径）增强 TFEB 介导的溶酶体功能，从而促进胞吞作用。因此，我们的研究结果确定了一个关键的促修复巨噬细胞亚群，并建立了一种可行的基于细胞的心脏修复策略。",
       "translationSource": "cae18b3d9c541192"
     },
     {
