@@ -1,8 +1,116 @@
 {
-  "updatedAt": "2026-12-17T03:39:08+00:00",
+  "updatedAt": "2026-12-18T02:54:19+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43204691",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense.",
+      "titleZh": "RNA 引导的 III-E 型 CRISPR-Cas 蛋白酶可激活成孔抗噬菌体防御。",
+      "journal": "Science",
+      "year": 2026,
+      "published": "2026-12-17",
+      "doi": "10.1126/science.aej0732",
+      "doiUrl": "https://doi.org/10.1126/science.aej0732",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43204691/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "programmable cell"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：programmable cell。",
+      "abstractEn": "Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. In this study, we identify a previously uncharacterized type III-E pathway in which the Cas7-11:Csx29 complex from a Desulfobacteraceae bacterium cleaves the CRISPR-associated hemolysin-like protein CahL in a target-RNA-dependent manner. Cryo-electron microscopy structures and biochemical reconstitution show that cleaved CahL oligomerizes into a large membrane-permeabilizing pore termed Craspore. In heterologously reconstituted bacteria, Craspore formation induces host-cell death and reduces phage propagation. We further engineered this RNA-guided protease-pore pathway into a programmable cell-killing system that can be redirected toward defined transcripts. These findings define a type III-E defense pathway that converts RNA-guided proteolysis into pore-forming abortive infection, highlighting the functional diversity of type III-E CRISPR proteases.",
+      "summaryZh": "III-E型CRISPR-Cas系统将靶RNA识别与Csx29介导的蛋白水解结合起来，但这种活性如何触发抗噬菌体防御仍不清楚。在这项研究中，我们发现了一条先前未表征的 III-E 型途径，其中脱硫杆菌科细菌的 Cas7-11:Csx29 复合物以靶标 RNA 依赖性方式裂解 CRISPR 相关溶血素样蛋白 CahL。冷冻电镜结构和生化重建表明，裂解的 CahL 寡聚成一个大的膜渗透孔，称为 Craspore。在异源重组细菌中，克拉孢子的形成诱导宿主细胞死亡并减少噬菌体繁殖。我们进一步将这种 RNA 引导的蛋白酶孔通路设计成一个可编程的细胞杀伤系统，该系统可以重定向到定义的转录本。这些发现定义了一种 III-E 型防御途径，该途径将 RNA 引导的蛋白水解转化为孔形成的流产感染，突出了 III-E 型 CRISPR 蛋白酶的功能多样性。",
+      "translationSource": "f45ee263298914f2"
+    },
+    {
+      "pmid": "43204214",
+      "title": "ER-associated degradation initiates by retrotranslocation from the ER-derived quality control compartment.",
+      "titleZh": "内质网相关的降解是通过内质网衍生的质量控制区室的逆转位启动的。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-17",
+      "doi": "10.1016/j.celrep.2026.118511",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118511",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43204214/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteasome",
+        "ER-associated degradation"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome, ER-associated degradation。",
+      "abstractEn": "Misfolded proteins are eliminated from the endoplasmic reticulum (ER) by ER-associated degradation (ERAD), requiring ER exit and delivery to cytosolic proteasomes via the key retrotranslocation step. Conventional assays detect fully extracted substrates, overlooking early initiation events. Here, we use an Escherichia coli-derived biotin acceptor peptide (BAP)-biotin ligase BirA system to detect ERAD substrates upon cytosolic exposure. Using the model ERAD substrate H2a, we show that cytosolic BirA selectively biotinylates luminal BAP tags during early cytosolic exposure, enabling detection of substrates during initial mammalian retrotranslocation independently of subsequent extraction. Combined with high-resolution expansion fluorescence microscopy, this approach reveals preferential localization of retrotranslocating substrates at the specialized ER-derived quality control compartment (ERQC). Substrates undergo transient cytosolic exposure while remaining membrane-associated, with subsequent transmembrane segment extraction and deglycosylation closely followed by degradation. Functional perturbations indicate that mannose trimming, Derlin1, and HRD1 contribute to retrotranslocation initiation, whereas p97 and HRD1 support later extraction and ubiquitination.",
+      "summaryZh": "错误折叠的蛋白质通过 ER 相关降解 (ERAD) 从内质网 (ER) 中消除，需要 ER 退出并通过关键的逆转录转位步骤递送至胞质蛋白酶体。传统的检测方法检测完全提取的底物，忽略了早期起始事件。在这里，我们使用大肠杆菌衍生的生物素受体肽 (BAP)-生物素连接酶 BirA 系统来检测胞质暴露后的 ERAD 底物。使用模型 ERAD 底物 H2a，我们发现胞质 BirA 在早期胞质暴露期间选择性生物素化管腔 BAP 标签，从而能够在初始哺乳动物逆转位期间检测底物，而与后续提取无关。与高分辨率扩展荧光显微镜相结合，该方法揭示了逆转位底物在专门的 ER 衍生质量控制室 (ERQC) 中的优先定位。底物经历短暂的胞质暴露，同时保持膜相关性，随后进行跨膜片段提取和去糖基化，紧接着降解。功能扰动表明甘露糖修剪、Derlin1 和 HRD1 有助于逆转位起始，而 p97 和 HRD1 支持后期提取和泛素化。",
+      "translationSource": "9dc38b86f93185da"
+    },
+    {
+      "pmid": "43199587",
+      "title": "Computational design of a zero-radius proximity labelling enzyme.",
+      "titleZh": "零半径邻近标记酶的计算设计。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-16",
+      "doi": "10.1038/s41586-026-11398-3",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11398-3",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43199587/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "molecular glue"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：molecular glue。",
+      "abstractEn": "Accurate mapping of interactomes and organelle proteomes is foundational for achieving a molecular understanding of living cells 1 . Proximity labelling provides a powerful strategy, but existing enzymes 2-4 and photocatalysts 5,6 are limited by their spatial resolution, reliance on biotin and/or in vivo compatibility. Here we report FlexID, an engineered promiscuous ligase that catalyses the rapid attachment of diverse small-molecule probes to proximal endogenous proteins in living cells. Critically, FlexID operates through a zero-radius, direct-contact mechanism, offering superior spatial specificity compared with other proximity labelling methods. We engineered FlexID by combining sequence- and structure-trained computational models 7-9 to increase the promiscuous activity and structural stability of our starting template, lipoic acid ligase. FlexID was used for in vivo proximity labelling, organelle proteome mapping, molecular glue target identification, and a high-throughput, fluorescence-based screen for drug-modulated protein-protein interactions. Our study shows that computational protein design methods can be harnessed to create mechanistically distinct proximity labelling enzymes and establishes FlexID as a flexible, high-resolution tool for mapping protein interactions and organelle proteomes in living cells.",
+      "summaryZh": "相互作用组和细胞器蛋白质组的准确作图是实现对活细胞的分子理解的基础 1 。邻近标记提供了一种强大的策略，但现有的酶 2-4 和光催化剂 5,6 受到其空间分辨率、对生物素的依赖和/或体内相容性的限制。在此，我们报道了 FlexID，一种工程化的混杂连接酶，可催化多种小分子探针快速附着到活细胞中的近端内源蛋白上。重要的是，FlexID 通过零半径、直接接触机制进行操作，与其他邻近标记方法相比，可提供卓越的空间特异性。我们通过结合序列和结构训练的计算模型 7-9 来设计 FlexID，以提高我们的起始模板硫辛酸连接酶的混杂活性和结构稳定性。 FlexID 用于体内邻近标记、细胞器蛋白质组图谱、分子胶靶标识别以及药物调节的蛋白质-蛋白质相互作用的高通量、基于荧光的筛选。我们的研究表明，计算蛋白质设计方法可用于创建机械上不同的邻近标记酶，并将 FlexID 确立为灵活、高分辨率的工具，用于绘制活细胞中的蛋白质相互作用和细胞器蛋白质组。",
+      "translationSource": "3fc3641382c622cc"
+    },
+    {
+      "pmid": "43199573",
+      "title": "TREX1 mislocalization enables PROTAC therapy for a genetic disease.",
+      "titleZh": "TREX1 错误定位使得 PROTAC 疗法能够用于遗传性疾病。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-16",
+      "doi": "10.1038/s41586-026-11373-y",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11373-y",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43199573/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "protein degrader",
+        "protac",
+        "proteolysis-targeting chimera"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：protein degrader, protac, proteolysis-targeting chimera。",
+      "abstractEn": "Proteolysis-targeting chimeras (PROTACs) have been developed primarily for cancer, and their application to genetic disease remains largely unexplored. In contrast to gene editing, which requires a bespoke intervention for each patient's mutation, a protein degrader could address many mutations at once, provided that they share a common, druggable feature. We examined whether protein mislocalization could be used as that feature. We tested this in retinal vasculopathy with cerebral leukoencephalopathy (RVCL), a universally fatal condition caused by gain-of-function mutations in TREX1 1,2 , a key negative regulator of cGAS- and STING-mediated interferon responses 3 . Many different mislocalized TREX1 mutants cause RVCL, producing the same multiorgan disease 4-6 . Here we show that a single PROTAC eliminates all of the common RVCL-causing variants while sparing membrane-anchored wild-type TREX1. Selectivity is associated with loss of membrane anchoring, which renders the mutant accessible to degradation, thereby preventing death in a model of RVCL while preserving the essential activity of wild-type TREX1. Thus, a single small molecule targets diverse mislocalized mutants, establishing altered protein localization as a druggable path for PROTAC therapy.",
+      "summaryZh": "蛋白水解靶向嵌合体（PROTAC）主要针对癌症而开发，其在遗传疾病中的应用在很大程度上仍未得到探索。基因编辑需要针对每个患者的突变进行定制干预，与之相反，蛋白质降解剂可以同时解决许多突变，只要它们具有共同的、可药物化的特征。我们研究了蛋白质错误定位是否可以用作该特征。我们在伴有脑白质脑病 (RVCL) 的视网膜血管病中对此进行了测试，这是一种由 TREX1 功能获得性突变引起的普遍致命性疾病 1,2 ，TREX1 是 cGAS 和 STING 介导的干扰素反应的关键负调节因子 3 。许多不同的错误定位 TREX1 突变体会​​导致 RVCL，产生相同的多器官疾病 4-6 。在这里，我们展示了单个 PROTAC 消除了所有常见的 RVCL 致病变异，同时保留了膜锚定的野生型 TREX1。选择性与膜锚定的丧失相关，这使得突变体易于降解，从而防止 RVCL 模型中的死亡，同时保留野生型 TREX1 的基本活性。因此，单个小分子靶向不同的错误定位突变体，建立改变的蛋白质定位作为 PROTAC 治疗的药物途径。",
+      "translationSource": "025953787acfde83"
+    },
+    {
+      "pmid": "43020068",
+      "title": "ULK1 knockout increases recombinant transcript abundance and improves recombinant membrane protein expression.",
+      "titleZh": "ULK1 敲除增加了重组转录物丰度并改善了重组膜蛋白表达。",
+      "journal": "Cell Systems",
+      "year": 2026,
+      "published": "2026-12-16",
+      "doi": "10.1016/j.cels.2026.101779",
+      "doiUrl": "https://doi.org/10.1016/j.cels.2026.101779",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43020068/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Cell homeostasis depends on pathways balancing degradation and synthesis, including autophagy. Following a previous small-molecule screen, suggesting unc-51-like kinase 1 (ULK1) as a target affecting recombinant protein expression, we generated an ULK1 knockout (KO) Expi293 cell line. The KO cell line increased the expression of a secreted model protein by up to 1.7-fold, and transcriptomic analysis suggested downregulation of key macroautophagy-associated genes despite upregulated productivity-associated stress genes. Transcriptional upregulation of membrane organization and protein localization processes indicated a potential for membrane protein production. Production of three model membrane proteins in the KO cell line yielded up to a 2-fold increase, with the highest increase in the soluble fraction. Transcriptomic analyses suggested an increased recombinant transcript abundance, broader downregulation of autophagy, and weaker stress responses. These findings indicate that autophagy-associated pathways modulate cellular responses to recombinant protein production and point to ULK1-associated pathways for host-cell engineering, especially for enhanced membrane protein production.",
+      "summaryZh": "细胞稳态取决于平衡降解和合成的途径，包括自噬。之前的小分子筛选表明 unc-51 样激酶 1 (ULK1) 作为影响重组蛋白表达的靶标，我们生成了 ULK1 敲除 (KO) Expi293 细胞系。 KO 细胞系将​​分泌模型蛋白的表达提高了 1.7 倍，转录组分析表明，尽管与生产力相关的应激基因上调，但关键的巨自噬相关基因下调。膜组织和蛋白质定位过程的转录上调表明了膜蛋白生产的潜力。 KO 细胞系中三种模型膜蛋白的产量增加了 2 倍，其中可溶性部分的增加最高。转录组分析表明重组转录丰度增加，自噬下调范围更广，应激反应更弱。这些发现表明，自噬相关途径可调节细胞对重组蛋白产生的反应，并指出 ULK1 相关途径可用于宿主细胞工程，特别是增强膜蛋白的产生。",
+      "translationSource": "0ee006ce3ff05fa9"
+    },
     {
       "pmid": "43187732",
       "title": "A multi-regional single-cell transcriptomic atlas of Parkinson's disease.",
@@ -566,6 +674,27 @@
       "abstractEn": "Cell-free RNA (cfRNA) in human embryo culture medium may provide molecular information about preimplantation development, but its origin and regulation remain unclear. Here we show, using full-length total RNA sequencing of individual human blastocysts and matched spent media, that extracellular cfRNA profiles differ according to embryonic chromosomal status. Euploid embryos showed relatively stable intracellular and extracellular transcriptomic programmes, whereas aneuploid embryos displayed disrupted transcriptional states with stress-associated signatures, including nonsense-mediated decay and TP53-mediated apoptosis. Analyses of stable non-differentially expressed genes and long non-coding RNA-mRNA co-expression modules linked cfRNA signatures to RNA processing, RNA export, vesicle trafficking, autophagy and RNA degradation pathways. Mouse perturbation experiments further supported a connection between autophagy-lysosome-vesicle pathway activity and embryo-derived cfRNA signatures. These data establish a transcriptomic resource for studying intracellular and extracellular RNA states in human embryos and support cfRNA as a biologically informative readout of embryonic state.",
       "summaryZh": "人类胚胎培养基中的游离RNA（cfRNA）可能提供有关植入前发育的分子信息，但其起源和调控仍不清楚。在这里，我们使用单个人类囊胚和匹配的废培养基的全长总 RNA 测序表明，细胞外 cfRNA 图谱根据胚胎染色体状态而有所不同。整倍体胚胎表现出相对稳定的细胞内和细胞外转录组程序，而非整倍体胚胎则表现出具有应激相关特征的破坏的转录状态，包括无义介导的衰变和TP53介导的细胞凋亡。对稳定非差异表达基因和长非编码 RNA-mRNA 共表达模块的分析将 cfRNA 特征与 RNA 加工、RNA 输出、囊泡运输、自噬和 RNA 降解途径联系起来。小鼠扰动实验进一步支持自噬-溶酶体-囊泡途径活性与胚胎衍生的 cfRNA 特征之间的联系。这些数据建立了用于研究人类胚胎细胞内和细胞外 RNA 状态的转录组资源，并支持 cfRNA 作为胚胎状态的生物学信息读数。",
       "translationSource": "83893facab493bba"
+    },
+    {
+      "pmid": "43015476",
+      "title": "Transient nuclear softening for zygotic gene activation in mice.",
+      "titleZh": "小鼠合子基因激活的瞬时核软化。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-01",
+      "doi": "10.1038/s41586-026-11240-w",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11240-w",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43015476/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Nuclei in early mammalian embryos undergo epigenetic reprogramming that enables the zygote to develop into a complete organism. Whereas changes in chromatin state during this critical transition period have been extensively studied 1-3 , changes in the nucleus that houses chromatin remain poorly understood. Here, using direct organelle capture and biophysical manipulation methods, we find that nuclei attain profound softness and plasticity during the two-cell embryonic stage in mice, facilitating major zygotic gene activation. The prominent nuclear deformability is attributable to the rapid clearance of lamin B1 from the nuclear envelope by the autophagy factor LC3. Nuclear stiffening by lamin B1 retention or its overloading results in incomplete activation of zygotic genes and impaired development. However, embryos that maintain nuclear deformability escape from this transcriptional interference. High-resolution microscopy and sequential three-dimensional fluorescence in situ hybridization analyses revealed an accumulation of active RNA polymerase II and coordinated positioning of key genomic loci near the deformable nuclear envelope. An engineered molecular tether that stiffens the nuclei restricts these nuclear activities and suppresses expression of key zygotic gene activation genes. Together, our study identifies a distinct physical nuclear state that embryos acquire at the beginning of life that supports the initiation of the zygotic transcription program.",
+      "summaryZh": "早期哺乳动物胚胎中的细胞核经历表观遗传重编程，使受精卵发育成完整的有机体。虽然这一关键过渡时期染色质状态的变化已被广泛研究 1-3 ，但对容纳染色质的细胞核的变化仍知之甚少。在这里，利用直接细胞器捕获和生物物理操作方法，我们发现细胞核在小鼠的双细胞胚胎阶段获得了深刻的柔软性和可塑性，促进了主要合子基因的激活。显着的核变形性归因于自噬因子 LC3 从核膜中快速清除核纤层蛋白 B1。核纤层蛋白 B1 保留或其超载导致核硬化，导致合子基因不完全激活和发育受损。然而，保持核变形能力的胚胎可以逃避这种转录干扰。高分辨率显微镜和连续三维荧光原位杂交分析揭示了活性RNA聚合酶II的积累以及可变形核膜附近关键基因组位点的协调定位。一种使细胞核变硬的工程分子链限制了这些核活动并抑制了关键合子基因激活基因的表达。总之，我们的研究确定了胚胎在生命之初获得的独特的物理核状态，该状态支持合子转录程序的启动。",
+      "translationSource": "aec6f7ca542a4095"
     },
     {
       "pmid": "42875493",
@@ -1425,27 +1554,6 @@
       "translationSource": "2800f794ae324266"
     },
     {
-      "pmid": "43020068",
-      "title": "ULK1 knockout increases recombinant transcript abundance and improves recombinant membrane protein expression.",
-      "titleZh": "ULK1 敲除增加了重组转录物丰度并改善了重组膜蛋白表达。",
-      "journal": "Cell Systems",
-      "year": 2026,
-      "published": "2026-11-12",
-      "doi": "10.1016/j.cels.2026.101779",
-      "doiUrl": "https://doi.org/10.1016/j.cels.2026.101779",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43020068/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Cell homeostasis depends on pathways balancing degradation and synthesis, including autophagy. Following a previous small-molecule screen, suggesting unc-51-like kinase 1 (ULK1) as a target affecting recombinant protein expression, we generated an ULK1 knockout (KO) Expi293 cell line. The KO cell line increased the expression of a secreted model protein by up to 1.7-fold, and transcriptomic analysis suggested downregulation of key macroautophagy-associated genes despite upregulated productivity-associated stress genes. Transcriptional upregulation of membrane organization and protein localization processes indicated a potential for membrane protein production. Production of three model membrane proteins in the KO cell line yielded up to a 2-fold increase, with the highest increase in the soluble fraction. Transcriptomic analyses suggested an increased recombinant transcript abundance, broader downregulation of autophagy, and weaker stress responses. These findings indicate that autophagy-associated pathways modulate cellular responses to recombinant protein production and point to ULK1-associated pathways for host-cell engineering, especially for enhanced membrane protein production.",
-      "summaryZh": "细胞稳态取决于平衡降解和合成的途径，包括自噬。之前的小分子筛选表明 unc-51 样激酶 1 (ULK1) 作为影响重组蛋白表达的靶标，我们生成了 ULK1 敲除 (KO) Expi293 细胞系。 KO 细胞系将​​分泌模型蛋白的表达提高了 1.7 倍，转录组分析表明，尽管与生产力相关的应激基因上调，但关键的巨自噬相关基因下调。膜组织和蛋白质定位过程的转录上调表明了膜蛋白生产的潜力。 KO 细胞系中三种模型膜蛋白的产量增加了 2 倍，其中可溶性部分的增加最高。转录组分析表明重组转录丰度增加，自噬下调范围更广，应激反应更弱。这些发现表明，自噬相关途径可调节细胞对重组蛋白产生的反应，并指出 ULK1 相关途径可用于宿主细胞工程，特别是增强膜蛋白的产生。",
-      "translationSource": "0ee006ce3ff05fa9"
-    },
-    {
       "pmid": "43013683",
       "title": "Dual inhibition of TNF-α and IL-1β signaling through BIG2 ameliorates osteoarthritis in mouse and primate models.",
       "titleZh": "通过 BIG2 双重抑制 TNF-α 和 IL-1β 信号可改善小鼠和灵长类动物模型中的骨关节炎。",
@@ -1487,27 +1595,6 @@
       "abstractEn": "This phase Ib/II investigator-initiated, open label trial aims to show the safety and efficacy of Cystadane (betaine) in aspartylglucosaminuria, a lysosomal storage disorder characterized by progressive cognitive decline, in Finnish patients homozygous for the Finnish major mutation, aged between 3 and 17 years at study begin (recruited: 25, analyzed: 21). Oral Cystadane efficacy and safety were studied over 48 months. The primary endpoint of the study, reduction of glycoasparagines in the urine, was quantitatively determined using liquid chromatography/mass spectrometry and normalized to urine creatinine. Urine glycoasparagines are significantly reduced upon Cystadane treatment (by 68.6% ±10.8%; p = 0.000), and the study thus meets its primary endpoint. Our data show that Cystadane/betaine efficiently improves the main disease biomarker, and it is safe to use in aspartylglucosaminuria. Further studies should be carried out in a larger patient population over a longer time to demonstrate the effects on disease progression. EudraCT registration number 2017-000645-48.",
       "summaryZh": "这项 Ib/II 期研究者发起的开放标签试验旨在证明 Cystadane（甜菜碱）治疗天冬氨葡萄糖胺尿症（一种以进行性认知能力下降为特征的溶酶体贮积症）的安全性和有效性，受试者为芬兰主要突变纯合子，研究开始时年龄在 3 至 17 岁之间（招募：25 名，分析：21 名）。对口服 Cystadane 的功效和安全性进行了超过 48 个月的研究。该研究的主要终点是尿液中糖天冬酰胺的减少，使用液相色谱/质谱法定量测定并标准化为尿肌酐。经 Cystadane 治疗后，尿糖天冬酰胺显着减少（减少 68.6% ±10.8%；p = 0.000），因此该研究达到了其主要终点。我们的数据表明，Cystadane/甜菜碱可有效改善主要疾病生物标志物，并且可安全用于天冬氨葡萄糖胺尿症。应该在更长的时间内在更大的患者群体中进行进一步的研究，以证明对疾病进展的影响。 EudraCT 注册号 2017-000645-48。",
       "translationSource": "7dde004fa3910115"
-    },
-    {
-      "pmid": "43015476",
-      "title": "Transient nuclear softening for zygotic gene activation in mice.",
-      "titleZh": "小鼠合子基因激活的瞬时核软化。",
-      "journal": "Nature",
-      "year": 2026,
-      "published": "2026-11-11",
-      "doi": "10.1038/s41586-026-11240-w",
-      "doiUrl": "https://doi.org/10.1038/s41586-026-11240-w",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43015476/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Nuclei in early mammalian embryos undergo epigenetic reprogramming that enables the zygote to develop into a complete organism. Whereas changes in chromatin state during this critical transition period have been extensively studied 1-3 , changes in the nucleus that houses chromatin remain poorly understood. Here, using direct organelle capture and biophysical manipulation methods, we find that nuclei attain profound softness and plasticity during the two-cell embryonic stage in mice, facilitating major zygotic gene activation. The prominent nuclear deformability is attributable to the rapid clearance of lamin B1 from the nuclear envelope by the autophagy factor LC3. Nuclear stiffening by lamin B1 retention or its overloading results in incomplete activation of zygotic genes and impaired development. However, embryos that maintain nuclear deformability escape from this transcriptional interference. High-resolution microscopy and sequential three-dimensional fluorescence in situ hybridization analyses revealed an accumulation of active RNA polymerase II and coordinated positioning of key genomic loci near the deformable nuclear envelope. An engineered molecular tether that stiffens the nuclei restricts these nuclear activities and suppresses expression of key zygotic gene activation genes. Together, our study identifies a distinct physical nuclear state that embryos acquire at the beginning of life that supports the initiation of the zygotic transcription program.",
-      "summaryZh": "早期哺乳动物胚胎中的细胞核经历表观遗传重编程，使受精卵发育成完整的有机体。虽然这一关键过渡时期染色质状态的变化已被广泛研究 1-3 ，但对容纳染色质的细胞核的变化仍知之甚少。在这里，利用直接细胞器捕获和生物物理操作方法，我们发现细胞核在小鼠的双细胞胚胎阶段获得了深刻的柔软性和可塑性，促进了主要合子基因的激活。显着的核变形性归因于自噬因子 LC3 从核膜中快速清除核纤层蛋白 B1。核纤层蛋白 B1 保留或其超载导致核硬化，导致合子基因不完全激活和发育受损。然而，保持核变形能力的胚胎可以逃避这种转录干扰。高分辨率显微镜和连续三维荧光原位杂交分析揭示了活性RNA聚合酶II的积累以及可变形核膜附近关键基因组位点的协调定位。一种使细胞核变硬的工程分子链限制了这些核活动并抑制了关键合子基因激活基因的表达。总之，我们的研究确定了胚胎在生命之初获得的独特的物理核状态，该状态支持合子转录程序的启动。",
-      "translationSource": "aec6f7ca542a4095"
     },
     {
       "pmid": "43015469",
@@ -1698,6 +1785,28 @@
       "abstractEn": "Microsatellite-stable (MSS) colorectal cancer (CRC) is a molecularly complex and clinically challenging disease subtype, lacking effective targeted therapies. Leveraging multiomic data from ∼2,000 tumor samples (including 316MSS CRCs not previously profiled) representing ∼4,500 molecular profiles and 195,246 single cells/nuclei, we uncover complex biology and therapeutic vulnerabilities. Application of a multiomic-phenomic integrative framework, including iPhenMap (a machine-learning tool), reveals complex molecular programs, including replication stress, right-sided biology, glutaminolysis-driven metabolic reprogramming, and MYC-E2F transcriptional networks governing epigenetic remodeling and perineural invasion. Focusing on RAS-mutant MSS CRC, functional validation in state-of-the-art patient-derived tumoroid and matched xenograft models confirms focal adhesion kinase (FAK), phosphoinositide-dependent kinase (PDK)1/2, and proteasome inhibition as potential therapeutic strategies when combined with mitogen-activated protein kinase (MEK) blockade. This work underscores the power of integrated multiomic profiling and functional modeling to refine potential treatment approaches in MSS CRC patient populations.",
       "summaryZh": "微卫星稳定（MSS）结直肠癌（CRC）是一种分子复杂且具有临床挑战性的疾病亚型，缺乏有效的靶向治疗。利用代表约 4,500 个分子谱和 195,246 个单细胞/细胞核的约 2,000 个肿瘤样本（包括先前未分析的 316MSS CRC）的多组学数据，我们揭示了复杂的生物学和治疗漏洞。应用多组学-表型组整合框架，包括 iPhenMap（一种机器学习工具），揭示了复杂的分子程序，包括复制应激、右侧生物学、谷氨酰胺分解驱动的代谢重编程以及控制表观遗传重塑和神经周围侵袭的 MYC-E2F 转录网络。专注于 RAS 突变 MSS CRC，在最先进的患者源性肿瘤和匹配的异种移植模型中进行的功能验证证实，粘着斑激酶 (FAK)、磷酸肌醇依赖性激酶 (PDK)1/2 和蛋白酶体抑制与丝裂原激活蛋白激酶 (MEK) 阻断相结合时是潜在的治疗策略。这项工作强调了综合多组学分析和功能建模的力量，以完善 MSS CRC 患者群体的潜在治疗方法。",
       "translationSource": "5b7d049eff591005"
+    },
+    {
+      "pmid": "43199440",
+      "title": "WASH orchestrates phagosomal maturation and bacterial killing in neutrophils through syntaxin 19-mediated lysosomal fusion.",
+      "titleZh": "WASH 通过突触融合蛋白 19 介导的溶酶体融合协调中性粒细胞中的吞噬体成熟和细菌杀灭。",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-11-07",
+      "doi": "10.1038/s41467-026-79065-9",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-79065-9",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43199440/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome",
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal。",
+      "abstractEn": "Neutrophil phagocytosis is crucial for combating infections, yet the actin-mediated regulation of vesicular trafficking during late phagosomal maturation remains obscure. Using neutrophils lacking the actin nucleation regulator Wiskott-Aldrich Syndrome Protein and Scar Homolog (WASH), we identify a mechanism linking actin remodeling, lysosomal fusion, and bacterial killing. Although WASH is dispensable for particle internalization, WASH deficiency impairs lysosome-phagosome fusion and intracellular bacterial killing. Lysosomes from WASH-deficient neutrophils show decreased association with actin comets and impaired dynamics. Rac1 activation rescues lysosomal trafficking but not phagosomal maturation. Mass spectrometry of phagolysosomes and TR-FRET identify atypical syntaxin 19 (STX19) as a WASH binding partner, and WASH recruits STX19 to phagosomes. Reconstituting WASH in primary neutrophils rescues phagocytosis, STX19 interference impairs phagosomal maturation, while STX19 overexpression enhances it. WASH is thus a central mediator of phagosomal maturation through STX19-mediated membrane fusion and actin-driven lysosomal dynamics, revealing how dysregulated trafficking contributes to immunodeficiency.",
+      "summaryZh": "中性粒细胞吞噬作用对于对抗感染至关重要，但吞噬体成熟后期肌动蛋白介导的囊泡运输调节仍然不清楚。利用缺乏肌动蛋白成核调节剂 Wiskott-Aldrich 综合征蛋白和疤痕同源物 (WASH) 的中性粒细胞，我们确定了一种将肌动蛋白重塑、溶酶体融合和细菌杀灭联系起来的机制。尽管 WASH 对于颗粒内化而言是可有可无的，但 WASH 缺陷会损害溶酶体-吞噬体融合和细胞内细菌杀灭。 WASH 缺陷的中性粒细胞的溶酶体与肌动蛋白彗星的关联性降低，动力学受损。 Rac1 激活可以挽救溶酶体运输，但不能挽救吞噬体成熟。吞噬溶酶体的质谱分析和 TR-FRET 将非典型突触蛋白 19 (STX19) 识别为 WASH 结合伴侣，并且 WASH 将 STX19 募集至吞噬体。在原代中性粒细胞中重建 WASH 可挽救吞噬作用，STX19 干扰会损害吞噬体成熟，而 STX19 过度表达会增强吞噬作用。因此，WASH 通过 STX19 介导的膜融合和肌动蛋白驱动的溶酶体动力学成为吞噬体成熟的核心介质，揭示了运输失调如何导致免疫缺陷。",
+      "translationSource": "afc17d5597c9b1a1"
     },
     {
       "pmid": "42993847",
