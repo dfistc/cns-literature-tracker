@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:54:19+00:00",
+  "updatedAt": "2026-12-19T02:49:45+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -23,6 +23,49 @@
       "abstractEn": "Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. In this study, we identify a previously uncharacterized type III-E pathway in which the Cas7-11:Csx29 complex from a Desulfobacteraceae bacterium cleaves the CRISPR-associated hemolysin-like protein CahL in a target-RNA-dependent manner. Cryo-electron microscopy structures and biochemical reconstitution show that cleaved CahL oligomerizes into a large membrane-permeabilizing pore termed Craspore. In heterologously reconstituted bacteria, Craspore formation induces host-cell death and reduces phage propagation. We further engineered this RNA-guided protease-pore pathway into a programmable cell-killing system that can be redirected toward defined transcripts. These findings define a type III-E defense pathway that converts RNA-guided proteolysis into pore-forming abortive infection, highlighting the functional diversity of type III-E CRISPR proteases.",
       "summaryZh": "III-E型CRISPR-Cas系统将靶RNA识别与Csx29介导的蛋白水解结合起来，但这种活性如何触发抗噬菌体防御仍不清楚。在这项研究中，我们发现了一条先前未表征的 III-E 型途径，其中脱硫杆菌科细菌的 Cas7-11:Csx29 复合物以靶标 RNA 依赖性方式裂解 CRISPR 相关溶血素样蛋白 CahL。冷冻电镜结构和生化重建表明，裂解的 CahL 寡聚成一个大的膜渗透孔，称为 Craspore。在异源重组细菌中，克拉孢子的形成诱导宿主细胞死亡并减少噬菌体繁殖。我们进一步将这种 RNA 引导的蛋白酶孔通路设计成一个可编程的细胞杀伤系统，该系统可以重定向到定义的转录本。这些发现定义了一种 III-E 型防御途径，该途径将 RNA 引导的蛋白水解转化为孔形成的流产感染，突出了 III-E 型 CRISPR 蛋白酶的功能多样性。",
       "translationSource": "f45ee263298914f2"
+    },
+    {
+      "pmid": "43206424",
+      "title": "SorCS2 controls Wnt signaling homeostasis during neurodevelopment by regulating Ror2 activity and trafficking.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-12-17",
+      "doi": "10.1038/s41467-026-79938-z",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-79938-z",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43206424/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "Wnt signaling orchestrates key developmental processes, yet mechanisms restricting its spatial and temporal activity remain incompletely understood. Here we identify SorCS2, a VPS10p-domain sorting receptor, as a conserved regulator of Wnt signaling homeostasis. Integrating proteomics, cell biology, embryology, and vertebrate models, we show that SorCS2 interacts with the noncanonical Wnt receptor Ror2 and controls its trafficking, Wnt5a-induced internalization, and lysosomal degradation. In mouse dopaminergic progenitors, SorCS2 deficiency enhances responsiveness to canonical and noncanonical Wnt ligands, increases Ror2 phosphorylation, and amplifies downstream signaling of both Wnt signaling cascades. Loss of SorCS2 further disrupts the ligand-receptor feedback loop, leading to elevated Ror2, Wnt5a, and Wnt1 expression, accelerated proliferation and neurogenesis, and increased expression of Tcf4, a gene implicated in neuropsychiatric disorders. Across vertebrate systems, SorCS2-dependent control of Ror2 signaling is required for anterior-posterior axis elongation, convergent extension, somitogenesis, and brain morphogenesis. These findings define a SorCS2-dependent sorting mechanism that fine-tunes morphogen receptor signaling during vertebrate neurodevelopment.",
+      "summaryZh": "",
+      "translationSource": "d07e945c7680d92f"
+    },
+    {
+      "pmid": "43020070",
+      "title": "A lysosomal DRAM1-GLUT1-NADPH axis coordinates glucose sensing with metabolic reprogramming.",
+      "titleZh": "溶酶体 DRAM1-GLUT1-NADPH 轴协调葡萄糖传感与代谢重编程。",
+      "journal": "Molecular Cell",
+      "year": 2026,
+      "published": "2026-12-17",
+      "doi": "10.1016/j.molcel.2026.10.022",
+      "doiUrl": "https://doi.org/10.1016/j.molcel.2026.10.022",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43020070/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome",
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal。",
+      "abstractEn": "Perturbed glucose homeostasis is a hallmark of metabolic disease and cancer, and cellular responses to excess glucose are tightly controlled. We report here a lysosomal glucose sensing axis linking the transporter GLUT1 with the lysosomal protein DRAM1. Pathophysiological glucose induces DRAM1 via the MLX/ChREBP transcriptional complex. DRAM1 then binds newly synthesized GLUT1 and promotes its traffic to lysosomes without degradation, reducing surface GLUT1 and acting as a reversible brake on glucose entry. Hexokinase or glucose-6-phosphate (G6P) dehydrogenase disruption weakens DRAM1-GLUT1 complex formation, whereas nicotinamide adenine dinucleotide phosphate(NADPH) oxidase (NOX) inhibition enhances assembly, implicating NADPH as a key metabolic signal downstream of elevated glucose. Sequestration of GLUT1 suppresses glucose uptake and glycolysis and rewires metabolism toward glutamine anaplerosis, creating vulnerability to glutaminase (GLS) inhibition. In vivo, Dram1 -/- tumors display a glycolytic metabolite profile, consistent with loss of this brake. Together, these data define an mTORC1- and AMPK-independent lysosomal mechanism that protects metabolic homeostasis under hyperglycemic conditions.",
+      "summaryZh": "葡萄糖稳态紊乱是代谢疾病和癌症的标志，细胞对过量葡萄糖的反应受到严格控制。我们在这里报告了一个连接转运蛋白 GLUT1 和溶酶体蛋白 DRAM1 的溶酶体葡萄糖传感轴。病理生理葡萄糖通过 MLX/ChREBP 转录复合物诱导 DRAM1。然后，DRAM1 结合新合成的 GLUT1 并促进其在不降解的情况下流向溶酶体，从而减少表面 GLUT1 并充当葡萄糖进入的可逆制动器。己糖激酶或葡萄糖-6-磷酸 (G6P) 脱氢酶破坏会削弱 DRAM1-GLUT1 复合物的形成，而烟酰胺腺嘌呤二核苷酸磷酸 (NADPH) 氧化酶 (NOX) 抑制会增强组装，这表明 NADPH 是葡萄糖升高下游的关键代谢信号。 GLUT1 的隔离会抑制葡萄糖摄取和糖酵解，并将代谢重新连接至谷氨酰胺回补，从而导致谷氨酰胺酶 (GLS) 抑制的脆弱性。在体内，Dram1 -/- 肿瘤表现出糖酵解代谢物谱，与这种制动的丧失一致。这些数据共同定义了一种独立于 mTORC1 和 AMPK 的溶酶体机制，可在高血糖条件下保护代谢稳态。",
+      "translationSource": "2800f794ae324266"
     },
     {
       "pmid": "43204214",
@@ -1532,28 +1575,6 @@
       "translationSource": "123e7358f82c66ab"
     },
     {
-      "pmid": "43020070",
-      "title": "A lysosomal DRAM1-GLUT1-NADPH axis coordinates glucose sensing with metabolic reprogramming.",
-      "titleZh": "溶酶体 DRAM1-GLUT1-NADPH 轴协调葡萄糖传感与代谢重编程。",
-      "journal": "Molecular Cell",
-      "year": 2026,
-      "published": "2026-11-12",
-      "doi": "10.1016/j.molcel.2026.10.022",
-      "doiUrl": "https://doi.org/10.1016/j.molcel.2026.10.022",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43020070/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosome",
-        "lysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, lysosomal。",
-      "abstractEn": "Perturbed glucose homeostasis is a hallmark of metabolic disease and cancer, and cellular responses to excess glucose are tightly controlled. We report here a lysosomal glucose sensing axis linking the transporter GLUT1 with the lysosomal protein DRAM1. Pathophysiological glucose induces DRAM1 via the MLX/ChREBP transcriptional complex. DRAM1 then binds newly synthesized GLUT1 and promotes its traffic to lysosomes without degradation, reducing surface GLUT1 and acting as a reversible brake on glucose entry. Hexokinase or glucose-6-phosphate (G6P) dehydrogenase disruption weakens DRAM1-GLUT1 complex formation, whereas nicotinamide adenine dinucleotide phosphate(NADPH) oxidase (NOX) inhibition enhances assembly, implicating NADPH as a key metabolic signal downstream of elevated glucose. Sequestration of GLUT1 suppresses glucose uptake and glycolysis and rewires metabolism toward glutamine anaplerosis, creating vulnerability to glutaminase (GLS) inhibition. In vivo, Dram1 -/- tumors display a glycolytic metabolite profile, consistent with loss of this brake. Together, these data define an mTORC1- and AMPK-independent lysosomal mechanism that protects metabolic homeostasis under hyperglycemic conditions.",
-      "summaryZh": "葡萄糖稳态紊乱是代谢疾病和癌症的标志，细胞对过量葡萄糖的反应受到严格控制。我们在这里报告了一个连接转运蛋白 GLUT1 和溶酶体蛋白 DRAM1 的溶酶体葡萄糖传感轴。病理生理葡萄糖通过 MLX/ChREBP 转录复合物诱导 DRAM1。然后，DRAM1 结合新合成的 GLUT1 并促进其在不降解的情况下流向溶酶体，从而减少表面 GLUT1 并充当葡萄糖进入的可逆制动器。己糖激酶或葡萄糖-6-磷酸 (G6P) 脱氢酶破坏会削弱 DRAM1-GLUT1 复合物的形成，而烟酰胺腺嘌呤二核苷酸磷酸 (NADPH) 氧化酶 (NOX) 抑制会增强组装，这表明 NADPH 是葡萄糖升高下游的关键代谢信号。 GLUT1 的隔离会抑制葡萄糖摄取和糖酵解，并将代谢重新连接至谷氨酰胺回补，从而导致谷氨酰胺酶 (GLS) 抑制的脆弱性。在体内，Dram1 -/- 肿瘤表现出糖酵解代谢物谱，与这种制动的丧失一致。这些数据共同定义了一种独立于 mTORC1 和 AMPK 的溶酶体机制，可在高血糖条件下保护代谢稳态。",
-      "translationSource": "2800f794ae324266"
-    },
-    {
       "pmid": "43013683",
       "title": "Dual inhibition of TNF-α and IL-1β signaling through BIG2 ameliorates osteoarthritis in mouse and primate models.",
       "titleZh": "通过 BIG2 双重抑制 TNF-α 和 IL-1β 信号可改善小鼠和灵长类动物模型中的骨关节炎。",
@@ -1785,6 +1806,30 @@
       "abstractEn": "Microsatellite-stable (MSS) colorectal cancer (CRC) is a molecularly complex and clinically challenging disease subtype, lacking effective targeted therapies. Leveraging multiomic data from ∼2,000 tumor samples (including 316MSS CRCs not previously profiled) representing ∼4,500 molecular profiles and 195,246 single cells/nuclei, we uncover complex biology and therapeutic vulnerabilities. Application of a multiomic-phenomic integrative framework, including iPhenMap (a machine-learning tool), reveals complex molecular programs, including replication stress, right-sided biology, glutaminolysis-driven metabolic reprogramming, and MYC-E2F transcriptional networks governing epigenetic remodeling and perineural invasion. Focusing on RAS-mutant MSS CRC, functional validation in state-of-the-art patient-derived tumoroid and matched xenograft models confirms focal adhesion kinase (FAK), phosphoinositide-dependent kinase (PDK)1/2, and proteasome inhibition as potential therapeutic strategies when combined with mitogen-activated protein kinase (MEK) blockade. This work underscores the power of integrated multiomic profiling and functional modeling to refine potential treatment approaches in MSS CRC patient populations.",
       "summaryZh": "微卫星稳定（MSS）结直肠癌（CRC）是一种分子复杂且具有临床挑战性的疾病亚型，缺乏有效的靶向治疗。利用代表约 4,500 个分子谱和 195,246 个单细胞/细胞核的约 2,000 个肿瘤样本（包括先前未分析的 316MSS CRC）的多组学数据，我们揭示了复杂的生物学和治疗漏洞。应用多组学-表型组整合框架，包括 iPhenMap（一种机器学习工具），揭示了复杂的分子程序，包括复制应激、右侧生物学、谷氨酰胺分解驱动的代谢重编程以及控制表观遗传重塑和神经周围侵袭的 MYC-E2F 转录网络。专注于 RAS 突变 MSS CRC，在最先进的患者源性肿瘤和匹配的异种移植模型中进行的功能验证证实，粘着斑激酶 (FAK)、磷酸肌醇依赖性激酶 (PDK)1/2 和蛋白酶体抑制与丝裂原激活蛋白激酶 (MEK) 阻断相结合时是潜在的治疗策略。这项工作强调了综合多组学分析和功能建模的力量，以完善 MSS CRC 患者群体的潜在治疗方法。",
       "translationSource": "5b7d049eff591005"
+    },
+    {
+      "pmid": "43206425",
+      "title": "Phosphorylation-driven targeted protein degradation of oncogenic β-catenin.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-11-07",
+      "doi": "10.1038/s41467-026-79309-8",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-79309-8",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43206425/",
+      "categories": [
+        "靶向蛋白降解",
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "targeted protein degradation",
+        "degron",
+        "proteasome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, degron, proteasome。",
+      "abstractEn": "Therapeutic strategies to inhibit the Wnt signaling pathway for cancer treatment have, so far, failed to advance to the clinic. Induced-proximity drugs are revolutionizing our ability to tackle targets previously considered undruggable. Here, we use an unbiased genome-scale approach to identify induced-proximity protein candidates that inhibit the central Wnt signaling effector β-catenin in colorectal cancer cells. While the identification of several E3 ubiquitin ligases validates our approach, we uncover that inducing proximity to members of the Casein kinase I (CSNK1) family leads to β-catenin degradation and inhibits the growth of colorectal cancer cells harboring Wnt pathway mutations. We show that β-catenin degradation induced by CSNK1 proximity is kinase activity- and proteasome-dependent. We propose that the formation of a neo-degron, through kinase recruitment, can expand induced-proximity drug targeting strategies.",
+      "summaryZh": "",
+      "translationSource": "ed18cd9b990cf1a2"
     },
     {
       "pmid": "43199440",
