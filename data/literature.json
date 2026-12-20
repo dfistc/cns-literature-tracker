@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:49:45+00:00",
+  "updatedAt": "2026-12-20T02:32:47+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -27,7 +27,7 @@
     {
       "pmid": "43206424",
       "title": "SorCS2 controls Wnt signaling homeostasis during neurodevelopment by regulating Ror2 activity and trafficking.",
-      "titleZh": "",
+      "titleZh": "SorCS2 通过调节 Ror2 活性和运输来控制神经发育过程中 Wnt 信号稳态。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-12-17",
@@ -42,7 +42,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
       "abstractEn": "Wnt signaling orchestrates key developmental processes, yet mechanisms restricting its spatial and temporal activity remain incompletely understood. Here we identify SorCS2, a VPS10p-domain sorting receptor, as a conserved regulator of Wnt signaling homeostasis. Integrating proteomics, cell biology, embryology, and vertebrate models, we show that SorCS2 interacts with the noncanonical Wnt receptor Ror2 and controls its trafficking, Wnt5a-induced internalization, and lysosomal degradation. In mouse dopaminergic progenitors, SorCS2 deficiency enhances responsiveness to canonical and noncanonical Wnt ligands, increases Ror2 phosphorylation, and amplifies downstream signaling of both Wnt signaling cascades. Loss of SorCS2 further disrupts the ligand-receptor feedback loop, leading to elevated Ror2, Wnt5a, and Wnt1 expression, accelerated proliferation and neurogenesis, and increased expression of Tcf4, a gene implicated in neuropsychiatric disorders. Across vertebrate systems, SorCS2-dependent control of Ror2 signaling is required for anterior-posterior axis elongation, convergent extension, somitogenesis, and brain morphogenesis. These findings define a SorCS2-dependent sorting mechanism that fine-tunes morphogen receptor signaling during vertebrate neurodevelopment.",
-      "summaryZh": "",
+      "summaryZh": "Wnt 信号传导协调关键的发育过程，但限制其空间和时间活动的机制仍不完全清楚。在这里，我们鉴定出 SorCS2（一种 VPS10p 结构域分选受体）作为 Wnt 信号稳态的保守调节因子。综合蛋白质组学、细胞生物学、胚胎学和脊椎动物模型，我们发现 SorCS2 与非经典 Wnt 受体 Ror2 相互作用，并控制其运输、Wnt5a 诱导的内化和溶酶体降解。在小鼠多巴胺能祖细胞中，SorCS2 缺陷增强了对经典和非经典 Wnt 配体的反应性，增加了 Ror2 磷酸化，并放大了两个 Wnt 信号级联的下游信号传导。 SorCS2的缺失进一步破坏了配体-受体反馈环路，导致Ror2、Wnt5a和Wnt1表达升高，加速增殖和神经发生，以及Tcf4（一种与神经精神疾病有关的基因）表达增加。在脊椎动物系统中，前后轴伸长、会聚延伸、体节发生和大脑形态发生都需要依赖于 SorCS2 的 Ror2 信号控制。这些发现定义了一种依赖于 SorCS2 的分选机制，可在脊椎动物神经发育过程中微调形态发生素受体信号传导。",
       "translationSource": "d07e945c7680d92f"
     },
     {
@@ -1810,7 +1810,7 @@
     {
       "pmid": "43206425",
       "title": "Phosphorylation-driven targeted protein degradation of oncogenic β-catenin.",
-      "titleZh": "",
+      "titleZh": "磷酸化驱动的致癌β-连环蛋白的靶向蛋白质降解。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-11-07",
@@ -1828,7 +1828,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：targeted protein degradation, degron, proteasome。",
       "abstractEn": "Therapeutic strategies to inhibit the Wnt signaling pathway for cancer treatment have, so far, failed to advance to the clinic. Induced-proximity drugs are revolutionizing our ability to tackle targets previously considered undruggable. Here, we use an unbiased genome-scale approach to identify induced-proximity protein candidates that inhibit the central Wnt signaling effector β-catenin in colorectal cancer cells. While the identification of several E3 ubiquitin ligases validates our approach, we uncover that inducing proximity to members of the Casein kinase I (CSNK1) family leads to β-catenin degradation and inhibits the growth of colorectal cancer cells harboring Wnt pathway mutations. We show that β-catenin degradation induced by CSNK1 proximity is kinase activity- and proteasome-dependent. We propose that the formation of a neo-degron, through kinase recruitment, can expand induced-proximity drug targeting strategies.",
-      "summaryZh": "",
+      "summaryZh": "迄今为止，抑制 Wnt 信号通路的癌症治疗策略尚未进入临床。诱导邻近药物正在彻底改变我们处理以前认为无法成药的目标的能力。在这里，我们使用无偏见的基因组规模方法来鉴定抑制结直肠癌细胞中中央 Wnt 信号传导效应器 β-连环蛋白的诱导邻近蛋白候选物。虽然几种 E3 泛素连接酶的鉴定验证了我们的方法，但我们发现诱导酪蛋白激酶 I (CSNK1) 家族成员的接近会导致 β-连环蛋白降解并抑制携带 Wnt 通路突变的结直肠癌细胞的生长。我们发现 CSNK1 邻近诱导的 β-连环蛋白降解是激酶活性和蛋白酶体依赖性的。我们提出，通过激酶募集形成新降解决定子可以扩大诱导邻近药物靶向策略。",
       "translationSource": "ed18cd9b990cf1a2"
     },
     {
