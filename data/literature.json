@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:32:47+00:00",
+  "updatedAt": "2026-12-21T02:49:58+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -88,6 +88,27 @@
       "abstractEn": "Misfolded proteins are eliminated from the endoplasmic reticulum (ER) by ER-associated degradation (ERAD), requiring ER exit and delivery to cytosolic proteasomes via the key retrotranslocation step. Conventional assays detect fully extracted substrates, overlooking early initiation events. Here, we use an Escherichia coli-derived biotin acceptor peptide (BAP)-biotin ligase BirA system to detect ERAD substrates upon cytosolic exposure. Using the model ERAD substrate H2a, we show that cytosolic BirA selectively biotinylates luminal BAP tags during early cytosolic exposure, enabling detection of substrates during initial mammalian retrotranslocation independently of subsequent extraction. Combined with high-resolution expansion fluorescence microscopy, this approach reveals preferential localization of retrotranslocating substrates at the specialized ER-derived quality control compartment (ERQC). Substrates undergo transient cytosolic exposure while remaining membrane-associated, with subsequent transmembrane segment extraction and deglycosylation closely followed by degradation. Functional perturbations indicate that mannose trimming, Derlin1, and HRD1 contribute to retrotranslocation initiation, whereas p97 and HRD1 support later extraction and ubiquitination.",
       "summaryZh": "错误折叠的蛋白质通过 ER 相关降解 (ERAD) 从内质网 (ER) 中消除，需要 ER 退出并通过关键的逆转录转位步骤递送至胞质蛋白酶体。传统的检测方法检测完全提取的底物，忽略了早期起始事件。在这里，我们使用大肠杆菌衍生的生物素受体肽 (BAP)-生物素连接酶 BirA 系统来检测胞质暴露后的 ERAD 底物。使用模型 ERAD 底物 H2a，我们发现胞质 BirA 在早期胞质暴露期间选择性生物素化管腔 BAP 标签，从而能够在初始哺乳动物逆转位期间检测底物，而与后续提取无关。与高分辨率扩展荧光显微镜相结合，该方法揭示了逆转位底物在专门的 ER 衍生质量控制室 (ERQC) 中的优先定位。底物经历短暂的胞质暴露，同时保持膜相关性，随后进行跨膜片段提取和去糖基化，紧接着降解。功能扰动表明甘露糖修剪、Derlin1 和 HRD1 有助于逆转位起始，而 p97 和 HRD1 支持后期提取和泛素化。",
       "translationSource": "9dc38b86f93185da"
+    },
+    {
+      "pmid": "43216901",
+      "title": "Three compartment protein quality control surveillance for mitochondrial β-barrel membrane protein biogenesis.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-12-16",
+      "doi": "10.1038/s41467-026-81177-1",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-81177-1",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43216901/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteasome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
+      "abstractEn": "Mitochondria are crucial for respiration and Fe-S cluster biogenesis. Mitochondrial β-barrel outer membrane proteins are required for the import of ~1000 nuclear encoded mitochondrial proteins and metabolite exchange with the cytosol. Therefore, β-barrel protein insertion by the sorting and assembly machinery (SAM) is essential for cell viability. Expression of a clogging β-barrel construct blocked SAM and β-barrel protein biogenesis. We identify three protein quality control (PQC) systems to govern β-barrel biogenesis: the inner membrane i-AAA protease Yme1 (I), the outer membrane protein dislocase Msp1/ATAD1 (II) and Ubx2 (III), an adaptor for the proteasome-dependent mitochondria-associated degradation pathway. Genetic and physical interactions between the PQC factors, β-barrel proteins and SAM as well as accumulation of β-barrel proteins in PQC mutants confirm their relevance. Our work reveals how three PQC systems cooperate to promote efficient β-barrel biogenesis by monitoring all SAM-surrounding compartments: the intermembrane space, the outer membrane and its cytosolic face.",
+      "summaryZh": "",
+      "translationSource": "a2b630acff6ff8e3"
     },
     {
       "pmid": "43199587",
