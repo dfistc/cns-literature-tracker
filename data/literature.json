@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:49:58+00:00",
+  "updatedAt": "2026-12-22T04:31:28+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -92,7 +92,7 @@
     {
       "pmid": "43216901",
       "title": "Three compartment protein quality control surveillance for mitochondrial β-barrel membrane protein biogenesis.",
-      "titleZh": "",
+      "titleZh": "线粒体 β-桶膜蛋白生物发生的三室蛋白质量控制监测。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-12-16",
@@ -107,7 +107,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
       "abstractEn": "Mitochondria are crucial for respiration and Fe-S cluster biogenesis. Mitochondrial β-barrel outer membrane proteins are required for the import of ~1000 nuclear encoded mitochondrial proteins and metabolite exchange with the cytosol. Therefore, β-barrel protein insertion by the sorting and assembly machinery (SAM) is essential for cell viability. Expression of a clogging β-barrel construct blocked SAM and β-barrel protein biogenesis. We identify three protein quality control (PQC) systems to govern β-barrel biogenesis: the inner membrane i-AAA protease Yme1 (I), the outer membrane protein dislocase Msp1/ATAD1 (II) and Ubx2 (III), an adaptor for the proteasome-dependent mitochondria-associated degradation pathway. Genetic and physical interactions between the PQC factors, β-barrel proteins and SAM as well as accumulation of β-barrel proteins in PQC mutants confirm their relevance. Our work reveals how three PQC systems cooperate to promote efficient β-barrel biogenesis by monitoring all SAM-surrounding compartments: the intermembrane space, the outer membrane and its cytosolic face.",
-      "summaryZh": "",
+      "summaryZh": "线粒体对于呼吸和 Fe-S 簇生物发生至关重要。线粒体 β-桶外膜蛋白是约 1000 个核编码线粒体蛋白的输入以及与细胞质的代谢物交换所必需的。因此，通过分选和组装机器 (SAM) 插入 β-桶蛋白对于细胞活力至关重要。阻塞性 β-桶构建体的表达阻断了 SAM 和 β-桶蛋白的生物发生。我们确定了三个控制 β-桶生物发生的蛋白质质量控​​制 (PQC) 系统：内膜 i-AAA 蛋白酶 Yme1 (I)、外膜蛋白脱位酶 Msp1/ATAD1 (II) 和 Ubx2 (III)，后者是蛋白酶体依赖性线粒体相关降解途径的接头。 PQC 因子、β-桶蛋白和 SAM 之间的遗传和物理相互作用以及 PQC 突变体中 β-桶蛋白的积累证实了它们的相关性。我们的工作揭示了三个 PQC 系统如何通过监测所有 SAM 周围的区室（膜间空间、外膜及其胞质面）来合作促进有效的 β-桶生物发生。",
       "translationSource": "a2b630acff6ff8e3"
     },
     {
