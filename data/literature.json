@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-22T04:31:28+00:00",
+  "updatedAt": "2026-12-23T03:46:23+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43223945",
+      "title": "Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration.",
+      "titleZh": "",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80518-4",
+      "doiUrl": "https://doi.org/10.1038/s41467-026-80518-4",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43223945/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "Loss-of-function mutations in the GRN gene locus are a major cause of frontotemporal lobar degeneration (FTLD) with TDP-43-positive inclusions. Progranulin (PGRN) loss leads to lysosomal dysfunction, microglial hyperactivation, and TDP-43 deposition, yet the underlying pathomechanisms remain elusive. Here, we demonstrate that PGRN slows the maturation and limits the proteolytic activity of the lysosomal protease legumain (LGMN). Accordingly, LGMN activity is strongly elevated in Grn knockout (ko) mice, in human induced pluripotent stem cell-derived GRN ko microglia (hiMGL), and in brain tissue of FTLD-GRN patients. Cell culture studies reveal enhanced cytoplasmic mature LGMN and TDP-43 processing. In line with these findings, AAV-mediated overexpression of LGMN in mouse brain promotes TDP-43 processing, aggregation of phosphorylated TDP-43, microglia activation, and motor deficits. As a result, plasma neurofilament light chain (NfL), a marker for neuronal loss, is elevated. Our findings identify LGMN as a link between PGRN deficiency and TDP-43 pathology in FTLD-GRN and suggest LGMN as a therapeutic target.",
+      "summaryZh": "",
+      "translationSource": "9bd038d6f0b0ee31"
+    },
     {
       "pmid": "43204691",
       "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense.",
