@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-12-23T03:46:23+00:00",
+  "updatedAt": "2026-12-24T03:49:35+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
     {
+      "pmid": "43233283",
+      "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
+      "titleZh": "重新利用人类线粒体翻译组件可以通过非规范氨基酸口服控制基因和细胞疗法。",
+      "journal": "Science Translational Medicine",
+      "year": 2026,
+      "published": "2026-12-23",
+      "doi": "10.1126/scitranslmed.aeb6273",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aeb6273",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43233283/",
+      "categories": [
+        "合成生物学"
+      ],
+      "matchedTerms": [
+        "synthetic biology"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：synthetic biology。",
+      "abstractEn": "Orthogonal, externally controllable gene and cell therapy systems based on human-derived components are desired to enable precise and safe regulation. Here, we developed a human-derived genetic code expansion (hGCE) system for oral control of gene and cell therapies using a noncanonical amino acid (ncAA). Exploiting the evolutionary differences between mitochondrial and cytosolic translation, we repurposed human mitochondrial translation components to function in the cytosol without disrupting endogenous protein synthesis. The system combines an engineered mitochondrial aminoacyl-transfer RNA (tRNA) synthetase with a suppressor tRNA to read through an introduced stop codon and enable full-length protein synthesis in response to the ncAA. The hGCE components exhibited minimal immunogenicity in assays using human peripheral blood mononuclear cells and primary T cells. In mammalian cells, the hGCE system induced dose-dependent protein expression upon addition of ncAA that was reversed by ncAA withdrawal. After intraperitoneal delivery of adeno-associated virus serotype 2/DJ vectors encoding hGCE and a luciferase reporter in mice, oral administration of the ncAA 2-aminocaprylic acid (AMOA) enabled dose-dependent and inducible control of transgene expression. As proof of concept, oral AMOA administration induced insulin production in mice with streptozotocin-induced type 1 diabetes, reducing fasting blood glucose in a 12-week study and improving glucose tolerance, and it controlled chimeric antigen receptor T cell activity to reduce tumor burden in a systemic xenograft mouse model of human B cell acute lymphoblastic leukemia. In conclusion, these experiments provide proof of concept for a human-compatible synthetic biology platform that may have broad applications for oral control of gene and cell therapies.",
+      "summaryZh": "需要基于人源成分的正交、外部可控基因和细胞治疗系统，以实现精确和安全的调节。在这里，我们开发了一种人源遗传密码扩展（hGCE）系统，用于使用非规范氨基酸（ncAA）口服控制基因和细胞疗法。利用线粒体和细胞质翻译之间的进化差异，我们重新调整人类线粒体翻译组件的用途，使其在细胞质中发挥作用，而不会破坏内源蛋白质的合成。该系统将工程化线粒体氨酰基转移 RNA (tRNA) 合成酶与抑制 tRNA 相结合，以读取引入的终止密码子，并响应 ncAA 实现全长蛋白质合成。在使用人外周血单核细胞和原代 T 细胞的测定中，hGCE 成分表现出最小的免疫原性。在哺乳动物细胞中，hGCE 系统在添加 ncAA 后诱导剂量依赖性蛋白表达，而 ncAA 撤除则可逆转这种表达。在小鼠腹腔内递送编码 hGCE 和荧光素酶报告基因的腺相关病毒血清型 2/DJ 载体后，口服 ncAA 2-氨基辛酸 (AMOA) 能够对转基因表达进行剂量依赖性和诱导性控制。作为概念证明，口服 AMOA 可以诱导链脲佐菌素诱导的 1 型糖尿病小鼠产生胰岛素，在 12 周研究中降低空腹血糖并改善葡萄糖耐量，并且在人 B 细胞急性淋巴细胞白血病全身异种移植小鼠模型中控制嵌合抗原受体 T 细胞活性以减轻肿瘤负荷。 总之，这些实验为人类兼容的合成生物学平台提供了概念证明，该平台可能在基因和细胞疗法的口服控制方面具有广泛的应用。",
+      "translationSource": "b9a0f9e185f30003"
+    },
+    {
       "pmid": "43223945",
       "title": "Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration.",
-      "titleZh": "",
+      "titleZh": "增强的legumain活性将颗粒体蛋白前体缺乏与额颞叶变性中的TDP-43病理联系起来。",
       "journal": "Nature Communications",
       "year": 2026,
       "published": "2026-12-21",
@@ -21,7 +42,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
       "abstractEn": "Loss-of-function mutations in the GRN gene locus are a major cause of frontotemporal lobar degeneration (FTLD) with TDP-43-positive inclusions. Progranulin (PGRN) loss leads to lysosomal dysfunction, microglial hyperactivation, and TDP-43 deposition, yet the underlying pathomechanisms remain elusive. Here, we demonstrate that PGRN slows the maturation and limits the proteolytic activity of the lysosomal protease legumain (LGMN). Accordingly, LGMN activity is strongly elevated in Grn knockout (ko) mice, in human induced pluripotent stem cell-derived GRN ko microglia (hiMGL), and in brain tissue of FTLD-GRN patients. Cell culture studies reveal enhanced cytoplasmic mature LGMN and TDP-43 processing. In line with these findings, AAV-mediated overexpression of LGMN in mouse brain promotes TDP-43 processing, aggregation of phosphorylated TDP-43, microglia activation, and motor deficits. As a result, plasma neurofilament light chain (NfL), a marker for neuronal loss, is elevated. Our findings identify LGMN as a link between PGRN deficiency and TDP-43 pathology in FTLD-GRN and suggest LGMN as a therapeutic target.",
-      "summaryZh": "",
+      "summaryZh": "GRN 基因位点的功能丧失突变是导致 TDP-43 阳性包涵体的额颞叶变性 (FTLD) 的主要原因。颗粒体蛋白前体 (PGRN) 丢失会导致溶酶体功能障碍、小胶质细胞过度激活和 TDP-43 沉积，但潜在的病理机制仍然难以捉摸。在这里，我们证明 PGRN 会减缓溶酶体蛋白酶 Legumain (LGMN) 的成熟并限制其蛋白水解活性。因此，在 Grn 敲除 (ko) 小鼠、人诱导多能干细胞衍生的 GRN ko 小胶质细胞 (hiMGL) 以及 FTLD-GRN 患者的脑组织中，LGMN 活性显着升高。细胞培养研究揭示了细胞质成熟 LGMN 和 TDP-43 加工的增强。与这些发现一致，小鼠大脑中 AAV 介导的 LGMN 过度表达可促进 TDP-43 加工、磷酸化 TDP-43 聚集、小胶质细胞激活和运动缺陷。结果，血浆神经丝轻链（NfL）（神经元损失的标志物）升高。我们的研究结果确定 LGMN 是 FTLD-GRN 中 PGRN 缺乏和 TDP-43 病理之间的联系，并建议 LGMN 作为治疗靶点。",
       "translationSource": "9bd038d6f0b0ee31"
     },
     {
