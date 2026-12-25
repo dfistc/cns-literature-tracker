@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-24T03:49:35+00:00",
+  "updatedAt": "2026-12-25T03:33:45+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "42209806",
+      "title": "Pharmacological targeting of IRF4 as a therapeutic strategy for multiple myeloma.",
+      "titleZh": "IRF4 的药理学靶向作为多发性骨髓瘤的治疗策略。",
+      "journal": "Nature Chemical Biology",
+      "year": 2027,
+      "published": "2027-01-01",
+      "doi": "10.1038/s41589-026-02228-8",
+      "doiUrl": "https://doi.org/10.1038/s41589-026-02228-8",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42209806/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "proteolysis-targeting chimera"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteolysis-targeting chimera。",
+      "abstractEn": "Interferon regulatory factor 4 (IRF4) is an oncogenic transcription factor (TF) in several hematological malignancies. To date, no pharmacological agents have been developed specifically for IRF4 due to the challenging nature of targeting TFs. Here we first identified (S)-H1, a binder of IRF4, by targeting the SPI1-IRF4 interaction on IRF4's interferon association domain via high-throughput screening. Next, we successfully turned our binder into dIRF4-2, a first-in-class proteolysis-targeting chimera of IRF4, by linking (S)-H1 to E3 ligase ligands of cereblon. dIRF4-2 can induce highly selective proteasomal degradation of IRF4 and has strong cytotoxic effects in all multiple myeloma lines evaluated in vitro. Our study showcases methodology to effectively target the IRF family of TFs and illustrates how to convert an inert binder into a powerful chemical probe for studying the functions of important oncoproteins that are structurally difficult to target.",
+      "summaryZh": "干扰素调节因子 4 (IRF4) 是多种血液恶性肿瘤中的致癌转录因子 (TF)。迄今为止，由于靶向 TF 的挑战性，尚未开发出专门针对 IRF4 的药物。在这里，我们首先通过高通量筛选靶向 IRF4 干扰素关联结构域上的 SPI1-IRF4 相互作用，鉴定了 (S)-H1，IRF4 的结合物。接下来，我们通过将 (S)-H1 连接到 cereblon 的 E3 连接酶配体，成功地将我们的结合物转化为 dIRF4-2，这是一种一流的 IRF4 蛋白水解靶向嵌合体。 dIRF4-2 可诱导 IRF4 的高度选择性蛋白酶体降解，并且在体外评估的所有多发性骨髓瘤系中具有强细胞毒性作用。我们的研究展示了有效靶向 IRF 转录因子家族的方法，并说明了如何将惰性结合剂转化为强大的化学探针，以研究结构上难以靶向的重要癌蛋白的功能。",
+      "translationSource": "41b63e140acfb36a"
+    },
     {
       "pmid": "43233283",
       "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
@@ -23,6 +44,177 @@
       "abstractEn": "Orthogonal, externally controllable gene and cell therapy systems based on human-derived components are desired to enable precise and safe regulation. Here, we developed a human-derived genetic code expansion (hGCE) system for oral control of gene and cell therapies using a noncanonical amino acid (ncAA). Exploiting the evolutionary differences between mitochondrial and cytosolic translation, we repurposed human mitochondrial translation components to function in the cytosol without disrupting endogenous protein synthesis. The system combines an engineered mitochondrial aminoacyl-transfer RNA (tRNA) synthetase with a suppressor tRNA to read through an introduced stop codon and enable full-length protein synthesis in response to the ncAA. The hGCE components exhibited minimal immunogenicity in assays using human peripheral blood mononuclear cells and primary T cells. In mammalian cells, the hGCE system induced dose-dependent protein expression upon addition of ncAA that was reversed by ncAA withdrawal. After intraperitoneal delivery of adeno-associated virus serotype 2/DJ vectors encoding hGCE and a luciferase reporter in mice, oral administration of the ncAA 2-aminocaprylic acid (AMOA) enabled dose-dependent and inducible control of transgene expression. As proof of concept, oral AMOA administration induced insulin production in mice with streptozotocin-induced type 1 diabetes, reducing fasting blood glucose in a 12-week study and improving glucose tolerance, and it controlled chimeric antigen receptor T cell activity to reduce tumor burden in a systemic xenograft mouse model of human B cell acute lymphoblastic leukemia. In conclusion, these experiments provide proof of concept for a human-compatible synthetic biology platform that may have broad applications for oral control of gene and cell therapies.",
       "summaryZh": "需要基于人源成分的正交、外部可控基因和细胞治疗系统，以实现精确和安全的调节。在这里，我们开发了一种人源遗传密码扩展（hGCE）系统，用于使用非规范氨基酸（ncAA）口服控制基因和细胞疗法。利用线粒体和细胞质翻译之间的进化差异，我们重新调整人类线粒体翻译组件的用途，使其在细胞质中发挥作用，而不会破坏内源蛋白质的合成。该系统将工程化线粒体氨酰基转移 RNA (tRNA) 合成酶与抑制 tRNA 相结合，以读取引入的终止密码子，并响应 ncAA 实现全长蛋白质合成。在使用人外周血单核细胞和原代 T 细胞的测定中，hGCE 成分表现出最小的免疫原性。在哺乳动物细胞中，hGCE 系统在添加 ncAA 后诱导剂量依赖性蛋白表达，而 ncAA 撤除则可逆转这种表达。在小鼠腹腔内递送编码 hGCE 和荧光素酶报告基因的腺相关病毒血清型 2/DJ 载体后，口服 ncAA 2-氨基辛酸 (AMOA) 能够对转基因表达进行剂量依赖性和诱导性控制。作为概念证明，口服 AMOA 可以诱导链脲佐菌素诱导的 1 型糖尿病小鼠产生胰岛素，在 12 周研究中降低空腹血糖并改善葡萄糖耐量，并且在人 B 细胞急性淋巴细胞白血病全身异种移植小鼠模型中控制嵌合抗原受体 T 细胞活性以减轻肿瘤负荷。 总之，这些实验为人类兼容的合成生物学平台提供了概念证明，该平台可能在基因和细胞疗法的口服控制方面具有广泛的应用。",
       "translationSource": "b9a0f9e185f30003"
+    },
+    {
+      "pmid": "43234970",
+      "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis.",
+      "titleZh": "ZIP-3 将内体回收与 ATFS-1 驱动的细胞外蛋白质稳态联系起来。",
+      "journal": "Nature",
+      "year": 2026,
+      "published": "2026-12-23",
+      "doi": "10.1038/s41586-026-11451-1",
+      "doiUrl": "https://doi.org/10.1038/s41586-026-11451-1",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43234970/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosome",
+        "proteostasis"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosome, proteostasis。",
+      "abstractEn": "Mitochondrial dysfunction and extracellular protein aggregation occur in neurodegenerative diseases such as Alzheimer's disease 1 . However, it remains unclear whether these processes are functionally linked. Here we identify a signalling pathway that is activated by perturbation of endosomal trafficking, a pathology associated with Alzheimer's disease. We find that the transcription factor ATFS-1, which regulates the mitochondrial unfolded protein response, also regulates genes required for endosomal recycling, plasma membrane-localized signalling receptors, and secreted proteins that bind aggregation-prone proteins in the extracellular space and promote their degradation. We further show that the ATF4- and ATF5-dependent mammalian mitochondrial unfolded protein response regulates endosomal genes and extracellular chaperones and is induced by VPS34 inhibition. Notably, aggregation of the amyloid-β peptide Aβ(1-42) induces atfs-1-dependent transcription by promoting degradation of the bZIP protein ZIP-3, which antagonizes ATFS-1. ZIP-3 accumulates in the cytosol when phosphorylated by kinases downstream of plasma membrane-localized signalling receptors, including WNT and glutamate receptors. Ligand binding activates these receptors and their cognate kinases, many of which we found phosphorylate ZIP-3, impeding its degradation and allowing it to antagonize atfs-1-dependent transcription. However, aggregation-prone proteins such as Aβ(1-42) cause endosomal swelling, impairing recycling and diverting signalling receptors to lysosomes for degradation. Receptor depletion reduces ZIP-3 phosphorylation, promoting its degradation and activating atfs-1-dependent transcription, which enhances extracellular proteostasis. Our findings uncover a coupling between endocytic quality control and mitochondrial signalling, revealing a conserved regulatory connection that preserves extracellular proteostasis and promotes organismal resilience.",
+      "summaryZh": "线粒体功能障碍和细胞外蛋白质聚集发生在阿尔茨海默病等神经退行性疾病中 1 。然而，目前尚不清楚这些过程是否在功能上相关。在这里，我们确定了一条由内体运输扰动激活的信号通路，内体运输是一种与阿尔茨海默病相关的病理学。我们发现，调节线粒体未折叠蛋白反应的转录因子 ATFS-1 还调节内体循环所需的基因、质膜定位信号受体以及与细胞外空间中易于聚集的蛋白结合并促进其降解的分泌蛋白。我们进一步表明，ATF4 和 ATF5 依赖性哺乳动物线粒体未折叠蛋白反应调节内体基因和细胞外伴侣，并由 VPS34 抑制诱导。值得注意的是，淀粉样蛋白-β 肽 Aβ(1-42) 的聚集通过促进 bZIP 蛋白 ZIP-3 的降解（拮抗 ATFS-1）来诱导 atfs-1 依赖性转录。当 ZIP-3 被质膜定位信号受体（包括 WNT 和谷氨酸受体）下游的激酶磷酸化时，ZIP-3 会在细胞质中积聚。配体结合激活这些受体及其同源激酶，我们发现其中许多激酶磷酸化 ZIP-3，阻止其降解并使其能够拮抗 atfs-1 依赖性转录。然而，Aβ(1-42) 等易于聚集的蛋白质会导致内体肿胀，损害循环并将信号受体转移到溶酶体进行降解。受体耗竭会降低 ZIP-3 磷酸化，促进其降解并激活 atfs-1 依赖性转录，从而增强细胞外蛋白质稳态。 我们的研究结果揭示了内吞质量控制和线粒体信号传导之间的耦合，揭示了一种保守的调节连接，可以保持细胞外蛋白质稳态并促进有机体的弹性。",
+      "translationSource": "1de1f9b733a22ed3"
+    },
+    {
+      "pmid": "43233972",
+      "title": "Leveraging autophagy and pyrimidine metabolism to target pancreatic cancer.",
+      "titleZh": "利用自噬和嘧啶代谢来靶向胰腺癌。",
+      "journal": "Molecular Cell",
+      "year": 2026,
+      "published": "2026-12-23",
+      "doi": "10.1016/j.molcel.2026.12.003",
+      "doiUrl": "https://doi.org/10.1016/j.molcel.2026.12.003",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43233972/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Autophagy inhibitors are promising compounds to treat pancreatic ductal adenocarcinoma (PDA), but their efficacy in patients is unclear, highlighting a need for new treatment strategies. Using PDA cells with acquired resistance to different autophagy inhibitors, we find that sustained autophagy depletion causes a robust increase in sensitivity to pyrimidine analogs. We uncover metabolic adaptations underlying these effects showing that chronic autophagy depletion induces metabolic rewiring to sustain nucleotide pools. Cells adapting to autophagy inhibition also alter pyruvate metabolism. Critical rate limiting enzymes within the de novo pyrimidine synthesis pathway are decreased following chronic autophagy inhibition and mitochondria impairment, forcing cells to increase pyrimidine salvage instead, resulting in increased uptake of pyrimidine analogs. Based on this mechanistic understanding, we identify effective combinations with pyrimidine analogs and autophagy inhibitors including robust autophagy inhibitors that target the Unc-51 like autophagy activating kinases 1 and 2 (ULK1/2) kinases. These studies define how autophagy inhibition can be leveraged to treat PDA.",
+      "summaryZh": "自噬抑制剂是治疗胰腺导管腺癌（PDA）的有前景的化合物，但其对患者的疗效尚不清楚，这凸显了对新治疗策略的需求。使用对不同自噬抑制剂具有获得性耐药性的 PDA 细胞，我们发现持续的自噬耗竭会导致对嘧啶类似物的敏感性大幅增加。我们揭示了这些效应背后的代谢适应，表明慢性自噬耗竭会诱导代谢重新布线以维持核苷酸池。适应自噬抑制的细胞也会改变丙酮酸代谢。慢性自噬抑制和线粒体损伤后，嘧啶从头合成途径中的关键限速酶减少，迫使细胞增加嘧啶回收，导致嘧啶类似物的摄取增加。基于这种机制理解，我们确定了嘧啶类似物和自噬抑制剂的有效组合，包括针对 Unc-51 的强大自噬抑制剂，如自噬激活激酶 1 和 2 (ULK1/2) 激酶。这些研究定义了如何利用自噬抑制来治疗 PDA。",
+      "translationSource": "a7ef662b038d57f2"
+    },
+    {
+      "pmid": "43153387",
+      "title": "TOR regulates Arabidopsis nuclear lamina dynamics under energy deficiency via S6K2-mediated CRWN1 phosphorylation and degradation.",
+      "titleZh": "TOR 通过 S6K2 介导的 CRWN1 磷酸化和降解来调节能量缺乏下的拟南芥核纤层动力学。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-22",
+      "doi": "10.1016/j.celrep.2026.118433",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118433",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43153387/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteasome"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
+      "abstractEn": "Energy and nutrients are central to all life processes. The target of rapamycin (TOR) kinase is important to nutrient and energy signaling pathways. Although downstream signaling of the plant TOR complex has been extensively characterized, how TOR regulates nuclear morphology under energy-deficient conditions remains elusive. Here, we show that the lamina protein CROWDED NUCLEI 1 (CRWN1) is a direct phosphorylation target of the ribosomal protein S6 kinase 2 (S6K2), a conserved TOR kinase substrate in Arabidopsis. Under energy-limited conditions, S6K2 exhibits enhanced interaction with CRWN1, accompanied by increased CRWN1 phosphorylation. This phosphorylation is associated with enhanced CRWN1 turnover via the 26S proteasome, while reduced nuclear expansion and altered growth are also observed. Collectively, our findings identify the TOR-S6K2-CRWN1 module as a regulatory link between cellular energy status and nuclear lamina dynamics, suggesting its potential association with plant responses to limited energy availability.",
+      "summaryZh": "能量和营养素是所有生命过程的核心。雷帕霉素 (TOR) 激酶的靶标对于营养和能量信号通路非常重要。尽管植物 TOR 复合物的下游信号传导已被广泛表征，但 TOR 在能量缺乏条件下如何调节核形态仍然难以捉摸。在这里，我们证明核纤层蛋白 CROWDED NUCLEI 1 (CRWN1) 是核糖体蛋白 S6 激酶 2 (S6K2) 的直接磷酸化靶标，核糖体蛋白 S6 激酶 2 (S6K2) 是拟南芥中保守的 TOR 激酶底物。在能量限制条件下，S6K2 与 CRWN1 的相互作用增强，同时 CRWN1 磷酸化增强。这种磷酸化与通过 26S 蛋白酶体增强的 CRWN1 周转有关，同时还观察到核扩张减少和生长改变。总的来说，我们的研究结果确定 TOR-S6K2-CRWN1 模块是细胞能量状态和核层动力学之间的调节联系，表明它与植物对有限能量可用性的反应存在潜在关联。",
+      "translationSource": "6aa7e5d610a815d3"
+    },
+    {
+      "pmid": "43147730",
+      "title": "The autophagy receptor Ncoa4 controls adipogenesis and PPARγ target gene expression.",
+      "titleZh": "自噬受体 Ncoa4 控制脂肪生成和 PPARγ 靶基因表达。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-22",
+      "doi": "10.1016/j.celrep.2026.118378",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118378",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43147730/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "De novo lipogenesis (DNL) in white adipose tissue (WAT) is required for normal autophagic flux, which in turn regulates adipocyte thermogenesis. However, the molecular link between autophagy and thermogenesis is unknown. Here, we report the crosstalk between these pathways is mediated by PPARγ modulation. Screening for PPARγ coactivators regulated by autophagy revealed nuclear receptor coactivator 4 (Ncoa4), known to mediate ferritinophagy and coregulate nuclear receptors. Indeed, Ncoa4 is elevated upon autophagy inhibition in adipocytes and promotes activation of PPARγ target genes in WAT of the autophagy-impaired DNL knockout mouse. In vitro, Ncoa4 is necessary for maximal Ucp1 expression, and Ncoa4 knockout reduces thermogenesis and Ucp1 in brown fat in vivo. Similarly, Ncoa4 is required for adipogenesis in vitro and supports PPARγ target gene expression in obese WAT. These findings reveal Ncoa4 regulates adipocyte biology and PPARγ activity and establish that autophagy flux modulates PPARγ activity and adipocyte functions via Ncoa4.",
+      "summaryZh": "白色脂肪组织 (WAT) 中的从头脂肪生成 (DNL) 是正常自噬通量所必需的，而自噬通量反过来又调节脂肪细胞生热作用。然而，自噬和产热之间的分子联系尚不清楚。在这里，我们报告这些通路之间的串扰是由 PPARγ 调节介导的。筛选受自噬调节的 PPARγ 共激活剂发现了核受体共激活剂 4 (Ncoa4)，已知它可以介导铁蛋白自噬并共同调节核受体。事实上，Ncoa4 在脂肪细胞自噬抑制后升高，并促进自噬受损的 DNL 敲除小鼠 WAT 中 PPARγ 靶基因的激活。在体外，Ncoa4 对于最大 Ucp1 表达是必需的，并且 Ncoa4 敲除会减少体内棕色脂肪中的生热作用和 Ucp1。同样，Ncoa4 是体外脂肪生成所必需的，并支持肥胖 WAT 中 PPARγ 靶基因的表达。这些发现揭示了 Ncoa4 调节脂肪细胞生物学和 PPARγ 活性，并确定自噬流通过 Ncoa4 调节 PPARγ 活性和脂肪细胞功能。",
+      "translationSource": "b3a1aaa411d1bbf0"
+    },
+    {
+      "pmid": "43147727",
+      "title": "MRG15 orchestrates glycolysis and the pentose phosphate pathway to facilitate heart regeneration following myocardial infarction.",
+      "titleZh": "MRG15 协调糖酵解和磷酸戊糖途径，以促进心肌梗塞后的心脏再生。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-22",
+      "doi": "10.1016/j.celrep.2026.118400",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118400",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43147727/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Metabolic reprogramming is crucial for adult heart regeneration after myocardial infarction (MI). Here, we identify the MORF4-related gene on chromosome 15 (MRG15) as a key orchestrator of cardiomyocyte metabolism to drive cardiomyocyte proliferation. MRG15 expression is upregulated in both hypoxic cardiomyocytes and infarcted human and mouse hearts. Cardiomyocyte-specific Mrg15 overexpression enhances glycolysis and the pentose phosphate pathway (PPP), promoting cardiomyocyte proliferation and cardiac function restoration following MI in adult mice, whereas Mrg15 deficiency impairs heart regeneration. Mechanistically, cytoplasmic MRG15 interacts with hexokinase 2 (HK2) and enhances its protein stability by preventing its chaperone-mediated autophagy (CMA)-dependent degradation, which requires MRG15 residues 141-145. MRG15-mediated stabilization of HK2 orchestrates glycolysis and PPP, thereby facilitating cardiomyocyte proliferation and heart regeneration in adult mice post-MI. Our results underscore the importance of MRG15-mediated metabolic reprogramming in heart regeneration. By fine-tuning glycolysis and PPP, MRG15 represents a compelling therapeutic target for regenerative interventions following ischemic injury.",
+      "summaryZh": "代谢重编程对于心肌梗死（MI）后成人心脏再生至关重要。在这里，我们确定 15 号染色体上的 MORF4 相关基因 (MRG15) 是心肌细胞代谢的关键协调者，可驱动心肌细胞增殖。 MRG15 表达在缺氧心肌细胞以及梗死的人和小鼠心脏中均上调。心肌细胞特异性 Mrg15 过度表达可增强糖酵解和磷酸戊糖途径 (PPP)，促进成年小鼠 MI 后心肌细胞增殖和心脏功能恢复，而 Mrg15 缺乏会损害心脏再生。从机制上讲，细胞质 MRG15 与己糖激酶 2 (HK2) 相互作用，并通过防止其伴侣介导的自噬 (CMA) 依赖性降解来增强其蛋白质稳定性，这需要 MRG15 残基 141-145。 MRG15 介导的 HK2 稳定可协调糖酵解和 PPP，从而促进成年小鼠 MI 后的心肌细胞增殖和心脏再生。我们的结果强调了 MRG15 介导的代谢重编程在心脏再生中的重要性。通过微调糖酵解和 PPP，MRG15 代表了缺血性损伤后再生干预的一个引人注目的治疗靶点。",
+      "translationSource": "77bfab9c7cdda5f8"
+    },
+    {
+      "pmid": "43123672",
+      "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease.",
+      "titleZh": "超分辨空间转录组学揭示了阿尔茨海默病小鼠模型中早期海马 RNA 定位的变化。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-22",
+      "doi": "10.1016/j.celrep.2026.118418",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118418",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43123672/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal",
+        "endolysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal, endolysosomal。",
+      "abstractEn": "Cell-type-specific changes in gene expression and RNA localization are hallmarks of Alzheimer's disease (AD) and other neurodegenerative disorders, yet spatial dysregulation in early disease stages remains poorly defined. Here, we applied expansion sequencing (ExSeq) to map the spatial distribution of 101 genes at super-resolution in the hippocampus of 4-week-old 5xFAD and wild-type (WT) mice, prior to overt pathology. We find early alterations in RNA spatial organization and gene expression, including 27 genes showing altered spatial organization without corresponding abundance changes in specific hippocampal regions. We further show that cell-type- and region-specific molecular programs associated with synaptic communication, glial remodeling, and endolysosomal homeostasis differ between 5xFAD and WT mice. Spatial RNA velocity indicates state differences influenced by local cell-cell interactions. Together, these results suggest that RNA positioning and transcriptional programs are perturbed early in disease. Finally, we provide the complete super-resolution ExSeq dataset as an open resource for early AD research.",
+      "summaryZh": "基因表达和 RNA 定位的细胞类型特异性变化是阿尔茨海默病 (AD) 和其他神经退行性疾病的标志，但疾病早期阶段的空间失调仍不清楚。在这里，我们应用扩展测序 (ExSeq) 在明显病理学之前以超分辨率绘制 4 周龄 5xFAD 和野生型 (WT) 小鼠海马体中 101 个基因的空间分布图。我们发现 RNA 空间组织和基因表达的早期改变，包括 27 个显示空间组织改变的基因，但在特定海马区域没有相应的丰度变化。我们进一步表明，与突触通讯、神经胶质重塑和内溶酶体稳态相关的细胞类型和区域特异性分子程序在 5xFAD 和 WT 小鼠之间存在差异。空间 RNA 速度表明受局部细胞间相互作用影响的状态差异。总之，这些结果表明 RNA 定位和转录程序在疾病早期受到干扰。最后，我们提供完整的超分辨率 ExSeq 数据集作为早期 AD 研究的开放资源。",
+      "translationSource": "2dc19dac98154355"
+    },
+    {
+      "pmid": "43109554",
+      "title": "Maternal obesity programs offspring MASLD Susceptibility through palmitic Acid-Induced FABP1 signaling.",
+      "titleZh": "母亲肥胖通过棕榈酸诱导的 FABP1 信号传导来影响后代 MASLD 的易感性。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-22",
+      "doi": "10.1016/j.celrep.2026.118413",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118413",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43109554/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "The perinatal period is a critical window for programming lifelong metabolic disease risk. Maternal obesity increases offspring susceptibility to hepatic steatosis and metabolic dysfunction-associated steatotic liver disease (MASLD) but the mechanisms are largely unknown. Here, we identify palmitic acid as a crucial nutritional mediator linking maternal obesity to offspring MASLD. Mechanistically, palmitic acid increases the production and secretion of fatty acid-binding protein 1 (FABP1) and promotes hepatic lipogenesis via histone H3K4me3 modification. This H3K4me3 modification is required for palmitic acid-induced FABP1 expression and hepatic steatosis. FABP1 signals palmitic acid sufficiency to activate mTORC1 and lipogenesis by enhancing GATOR2 interactions and lysosomal recruitment. FABP1 deficiency protects offspring from maternal obesity-induced lipogenesis and MASLD. In humans, neonatal serum levels of FABP1 are elevated and positively correlate with maternal obesity. Collectively, the H3K4me3-FABP1-GATOR2 pathway responds to palmitic acid and transduces maternal obesity stress across generations, ultimately driving MASLD and systemic metabolic disorders.",
+      "summaryZh": "围产期是规划终生代谢疾病风险的关键窗口。母亲肥胖会增加后代对肝脂肪变性和代谢功能障碍相关脂肪肝病（MASLD）的易感性，但其机制在很大程度上尚不清楚。在这里，我们将棕榈酸确定为将母亲肥胖与后代 MASLD 联系起来的关键营养介质。从机制上讲，棕榈酸可增加脂肪酸结合蛋白 1 (FABP1) 的产生和分泌，并通过组蛋白 H3K4me3 修饰促进肝脏脂肪生成。这种 H3K4me3 修饰是棕榈酸诱导 FABP1 表达和肝脂肪变性所必需的。 FABP1 发出棕榈酸充足信号，通过增强 GATOR2 相互作用和溶酶体募集来激活 mTORC1 和脂肪生成。 FABP1 缺陷可保护后代免受母体肥胖诱导的脂肪生成和 MASLD 的影响。在人类中，新生儿血清中 FABP1 水平升高，并且与母亲肥胖呈正相关。总的来说，H3K4me3-FABP1-GATOR2 通路对棕榈酸做出反应，并在几代人之间传递母体肥胖压力，最终导致 MASLD 和全身代谢紊乱。",
+      "translationSource": "0edf2cfd52cc9eef"
+    },
+    {
+      "pmid": "43062995",
+      "title": "Modulating BCL11A levels and DNA binding to control fetal hemoglobin production in adult-like HUDEP-2 cells.",
+      "titleZh": "调节 BCL11A 水平和 DNA 结合以控制成人样 HUDEP-2 细胞中胎儿血红蛋白的产生。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-22",
+      "doi": "10.1016/j.celrep.2026.118340",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118340",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43062995/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "molecular glue degrader",
+        "molecular glue"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：molecular glue degrader, molecular glue。",
+      "abstractEn": "BCL11A is a pleiotropic transcription factor required for neurodevelopment, hematopoiesis, and the fetal-to-adult hemoglobin switch. Its erythroid-specific activity is a major therapeutic target for sickle cell disease and β-thalassemia. We investigate BCL11A function and regulation through three complementary approaches. First, we show that BCL11A ZF2-3 and ZF4-6 zinc-finger arrays recognize related 6-bp TGnCCA motifs through distinct strand-specific interactions, supporting a model in which BCL11A oligomers engage multiple DNA motifs. Second, we demonstrate that small-molecule inhibitors targeting DNA methylation, H3K9 methylation, or H3K27 methylation increase fetal hemoglobin (HbF) expression in HUDEP-2 cells, with low-dose combinations producing synergistic effects. The H3K27 methylation inhibitor FTX6058 also reduces BCL11A expression, potentially through LIN28B activation. Third, screening 213 molecular glue degraders identifies compounds that promote degradation of the zinc-finger proteins IKZF1 and ZFP91 and induce HbF expression. Together, these findings define multiple regulatory mechanisms and complementary pharmacological strategies for HbF reactivation.",
+      "summaryZh": "BCL11A 是神经发育、造血和胎儿到成人血红蛋白转换所需的多效性转录因子。其红细胞特异性活性是镰状细胞病和β地中海贫血的主要治疗靶点。我们通过三种互补的方法研究 BCL11A 的功能和调节。首先，我们证明 BCL11A ZF2-3 和 ZF4-6 锌指阵列通过不同的链特异性相互作用识别相关的 6 bp TGnCCA 基序，支持 BCL11A 寡聚物接合多个 DNA 基序的模型。其次，我们证明针对 DNA 甲基化、H3K9 甲基化或 H3K27 甲基化的小分子抑制剂可增加 HUDEP-2 细胞中胎儿血红蛋白 (HbF) 的表达，低剂量组合可产生协同效应。 H3K27 甲基化抑制剂 FTX6058 还可能通过 LIN28B 激活降低 BCL11A 表达。第三，筛选 213 种分子胶降解剂，鉴定出促进锌指蛋白 IKZF1 和 ZFP91 降解并诱导 HbF 表达的化合物。这些发现共同定义了 HbF 重新激活的多种调节机制和补充药理学策略。",
+      "translationSource": "cd6261aa2d462c58"
     },
     {
       "pmid": "43223945",
@@ -417,27 +609,6 @@
       "translationSource": "e933154a8212b084"
     },
     {
-      "pmid": "43153387",
-      "title": "TOR regulates Arabidopsis nuclear lamina dynamics under energy deficiency via S6K2-mediated CRWN1 phosphorylation and degradation.",
-      "titleZh": "TOR 通过 S6K2 介导的 CRWN1 磷酸化和降解来调节能量缺乏下的拟南芥核纤层动力学。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-12-08",
-      "doi": "10.1016/j.celrep.2026.118433",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118433",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43153387/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "proteasome"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteasome。",
-      "abstractEn": "Energy and nutrients are central to all life processes. The target of rapamycin (TOR) kinase is important to nutrient and energy signaling pathways. Although downstream signaling of the plant TOR complex has been extensively characterized, how TOR regulates nuclear morphology under energy-deficient conditions remains elusive. Here, we show that the lamina protein CROWDED NUCLEI 1 (CRWN1) is a direct phosphorylation target of the ribosomal protein S6 kinase 2 (S6K2), a conserved TOR kinase substrate in Arabidopsis. Under energy-limited conditions, S6K2 exhibits enhanced interaction with CRWN1, accompanied by increased CRWN1 phosphorylation. This phosphorylation is associated with enhanced CRWN1 turnover via the 26S proteasome, while reduced nuclear expansion and altered growth are also observed. Collectively, our findings identify the TOR-S6K2-CRWN1 module as a regulatory link between cellular energy status and nuclear lamina dynamics, suggesting its potential association with plant responses to limited energy availability.",
-      "summaryZh": "能量和营养素是所有生命过程的核心。雷帕霉素 (TOR) 激酶的靶标对于营养和能量信号通路非常重要。尽管植物 TOR 复合物的下游信号传导已被广泛表征，但 TOR 在能量缺乏条件下如何调节核形态仍然难以捉摸。在这里，我们证明核纤层蛋白 CROWDED NUCLEI 1 (CRWN1) 是核糖体蛋白 S6 激酶 2 (S6K2) 的直接磷酸化靶标，核糖体蛋白 S6 激酶 2 (S6K2) 是拟南芥中保守的 TOR 激酶底物。在能量限制条件下，S6K2 与 CRWN1 的相互作用增强，同时 CRWN1 磷酸化增强。这种磷酸化与通过 26S 蛋白酶体增强的 CRWN1 周转有关，同时还观察到核扩张减少和生长改变。总的来说，我们的研究结果确定 TOR-S6K2-CRWN1 模块是细胞能量状态和核层动力学之间的调节联系，表明它与植物对有限能量可用性的反应存在潜在关联。",
-      "translationSource": "6aa7e5d610a815d3"
-    },
-    {
       "pmid": "43149748",
       "title": "Site-resolved mapping of endogenous lipid modifications reveals an extensive S-acylation landscape of ribosomes.",
       "titleZh": "内源脂质修饰的位点解析图谱揭示了核糖体广泛的 S-酰化景观。",
@@ -457,48 +628,6 @@
       "abstractEn": "Emerging evidence indicates that ribosomes are regulated by various post-translational modifications to maintain proteostasis. However, the landscape and functional impacts of lipid modification on ribosomes remain largely unexplored, owing to technical limitations. Here we present a simple, probe- and chemical-reaction-free workflow that enables global, site-resolved analysis of intact protein lipidation. Using this approach, we identify over 1,200 endogenous lipidation sites and simultaneously detect multiple lipid modifications, including myristoylation, palmitoylation and prenylation, revealing hundreds of previously unreported lipidation events on diverse proteins. Applying this method to human ribosomes reveals an extensive landscape of long-chain S-acylation, with approximately 75% of cysteine-containing ribosomal proteins modified. Functional analysis shows that palmitoylation at cysteine 66 of RPS5/uS7 influences nuclear export of pre-40S ribosomes. These findings suggest a regulatory role for S-acylation in ribosome biology, offering insights into the modulation of translation machinery through lipid modifications.",
       "summaryZh": "新的证据表明核糖体受到各种翻译后修饰的调节以维持蛋白质稳态。然而，由于技术限制，脂质修饰对核糖体的景观和功能影响在很大程度上仍未被探索。在这里，我们提出了一个简单的、无探针和化学反应的工作流程，可以对完整蛋白质脂化进行全局、位点解析分析。使用这种方法，我们识别了超过 1,200 个内源性脂化位点，并同时检测多种脂质修饰，包括肉豆蔻酰化、棕榈酰化和异戊二烯化，揭示了不同蛋白质上数百个先前未报告的脂化事件。将这种方法应用于人类核糖体，揭示了长链 S-酰化的广泛景观，大约 75% 的含半胱氨酸的核糖体蛋白被修饰。功能分析表明，RPS5/uS7 半胱氨酸 66 处的棕榈酰化影响前 40S 核糖体的核输出。这些发现表明 S-酰化在核糖体生物学中的调节作用，为通过脂质修饰调节翻译机制提供了见解。",
       "translationSource": "4a597e8a919f6f11"
-    },
-    {
-      "pmid": "43147730",
-      "title": "The autophagy receptor Ncoa4 controls adipogenesis and PPARγ target gene expression.",
-      "titleZh": "自噬受体 Ncoa4 控制脂肪生成和 PPARγ 靶基因表达。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-12-07",
-      "doi": "10.1016/j.celrep.2026.118378",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118378",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43147730/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "De novo lipogenesis (DNL) in white adipose tissue (WAT) is required for normal autophagic flux, which in turn regulates adipocyte thermogenesis. However, the molecular link between autophagy and thermogenesis is unknown. Here, we report the crosstalk between these pathways is mediated by PPARγ modulation. Screening for PPARγ coactivators regulated by autophagy revealed nuclear receptor coactivator 4 (Ncoa4), known to mediate ferritinophagy and coregulate nuclear receptors. Indeed, Ncoa4 is elevated upon autophagy inhibition in adipocytes and promotes activation of PPARγ target genes in WAT of the autophagy-impaired DNL knockout mouse. In vitro, Ncoa4 is necessary for maximal Ucp1 expression, and Ncoa4 knockout reduces thermogenesis and Ucp1 in brown fat in vivo. Similarly, Ncoa4 is required for adipogenesis in vitro and supports PPARγ target gene expression in obese WAT. These findings reveal Ncoa4 regulates adipocyte biology and PPARγ activity and establish that autophagy flux modulates PPARγ activity and adipocyte functions via Ncoa4.",
-      "summaryZh": "白色脂肪组织 (WAT) 中的从头脂肪生成 (DNL) 是正常自噬通量所必需的，而自噬通量反过来又调节脂肪细胞生热作用。然而，自噬和产热之间的分子联系尚不清楚。在这里，我们报告这些通路之间的串扰是由 PPARγ 调节介导的。筛选受自噬调节的 PPARγ 共激活剂发现了核受体共激活剂 4 (Ncoa4)，已知它可以介导铁蛋白自噬并共同调节核受体。事实上，Ncoa4 在脂肪细胞自噬抑制后升高，并促进自噬受损的 DNL 敲除小鼠 WAT 中 PPARγ 靶基因的激活。在体外，Ncoa4 对于最大 Ucp1 表达是必需的，并且 Ncoa4 敲除会减少体内棕色脂肪中的生热作用和 Ucp1。同样，Ncoa4 是体外脂肪生成所必需的，并支持肥胖 WAT 中 PPARγ 靶基因的表达。这些发现揭示了 Ncoa4 调节脂肪细胞生物学和 PPARγ 活性，并确定自噬流通过 Ncoa4 调节 PPARγ 活性和脂肪细胞功能。",
-      "translationSource": "b3a1aaa411d1bbf0"
-    },
-    {
-      "pmid": "43147727",
-      "title": "MRG15 orchestrates glycolysis and the pentose phosphate pathway to facilitate heart regeneration following myocardial infarction.",
-      "titleZh": "MRG15 协调糖酵解和磷酸戊糖途径，以促进心肌梗塞后的心脏再生。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-12-07",
-      "doi": "10.1016/j.celrep.2026.118400",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118400",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43147727/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Metabolic reprogramming is crucial for adult heart regeneration after myocardial infarction (MI). Here, we identify the MORF4-related gene on chromosome 15 (MRG15) as a key orchestrator of cardiomyocyte metabolism to drive cardiomyocyte proliferation. MRG15 expression is upregulated in both hypoxic cardiomyocytes and infarcted human and mouse hearts. Cardiomyocyte-specific Mrg15 overexpression enhances glycolysis and the pentose phosphate pathway (PPP), promoting cardiomyocyte proliferation and cardiac function restoration following MI in adult mice, whereas Mrg15 deficiency impairs heart regeneration. Mechanistically, cytoplasmic MRG15 interacts with hexokinase 2 (HK2) and enhances its protein stability by preventing its chaperone-mediated autophagy (CMA)-dependent degradation, which requires MRG15 residues 141-145. MRG15-mediated stabilization of HK2 orchestrates glycolysis and PPP, thereby facilitating cardiomyocyte proliferation and heart regeneration in adult mice post-MI. Our results underscore the importance of MRG15-mediated metabolic reprogramming in heart regeneration. By fine-tuning glycolysis and PPP, MRG15 represents a compelling therapeutic target for regenerative interventions following ischemic injury.",
-      "summaryZh": "代谢重编程对于心肌梗死（MI）后成人心脏再生至关重要。在这里，我们确定 15 号染色体上的 MORF4 相关基因 (MRG15) 是心肌细胞代谢的关键协调者，可驱动心肌细胞增殖。 MRG15 表达在缺氧心肌细胞以及梗死的人和小鼠心脏中均上调。心肌细胞特异性 Mrg15 过度表达可增强糖酵解和磷酸戊糖途径 (PPP)，促进成年小鼠 MI 后心肌细胞增殖和心脏功能恢复，而 Mrg15 缺乏会损害心脏再生。从机制上讲，细胞质 MRG15 与己糖激酶 2 (HK2) 相互作用，并通过防止其伴侣介导的自噬 (CMA) 依赖性降解来增强其蛋白质稳定性，这需要 MRG15 残基 141-145。 MRG15 介导的 HK2 稳定可协调糖酵解和 PPP，从而促进成年小鼠 MI 后的心肌细胞增殖和心脏再生。我们的结果强调了 MRG15 介导的代谢重编程在心脏再生中的重要性。通过微调糖酵解和 PPP，MRG15 代表了缺血性损伤后再生干预的一个引人注目的治疗靶点。",
-      "translationSource": "77bfab9c7cdda5f8"
     },
     {
       "pmid": "43145113",
@@ -587,28 +716,6 @@
       "abstractEn": "The chaperonin T-complex protein ring complex (TRiC) is an essential protein-folding machine in eukaryotic cells. Although its cytosolic role in folding newly synthesized proteins is well established, nuclear TRiC remains less well described. Here, we combined cryo-electron tomography (cryo-ET), cross-linking and affinity purification mass spectrometry with AlphaFold3 (AF3)-based structural modeling to examine nuclear TRiC in human cells. We detected intermediates of the TRiC duty cycle in the nucleus and identified several nuclear proteins that bind to TRiC. The respective AF3 models suggest interaction surfaces at the inside of the TRiC chamber. Our findings point toward compartment-specific roles of TRiC and a potential function in maintaining nuclear proteostasis. By data-mining very large datasets, our study establishes that rather low-abundant events can be analyzed by cryo-ET. It thus paves the way toward broader applications.",
       "summaryZh": "伴侣蛋白 T 复合物蛋白环复合物 (TRiC) 是真核细胞中重要的蛋白质折叠机器。尽管其在折叠新合成蛋白质中的胞质作用已得到充分证实，但核 TRiC 的描述仍较少。在这里，我们将冷冻电子断层扫描 (cryo-ET)、交联和亲和纯化质谱与基于 AlphaFold3 (AF3) 的结构模型相结合，以检查人类细胞中的核 TRiC。我们检测了细胞核中 TRiC 工作循环的中间体，并鉴定了几种与 TRiC 结合的核蛋白。各自的 AF3 模型表明了 TRiC 室内部的相互作用表面。我们的研究结果指出了 TRiC 的区室特异性作用以及维持核蛋白质稳态的潜在功能。通过对非常大的数据集进行数据挖掘，我们的研究表明，可以通过冷冻电子断层扫描来分析相当低丰度的事件。因此，它为更广泛的应用铺平了道路。",
       "translationSource": "e6d2aa5f3b282451"
-    },
-    {
-      "pmid": "43123672",
-      "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease.",
-      "titleZh": "超分辨空间转录组学揭示了阿尔茨海默病小鼠模型中早期海马 RNA 定位的变化。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-12-02",
-      "doi": "10.1016/j.celrep.2026.118418",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118418",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43123672/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosomal",
-        "endolysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal, endolysosomal。",
-      "abstractEn": "Cell-type-specific changes in gene expression and RNA localization are hallmarks of Alzheimer's disease (AD) and other neurodegenerative disorders, yet spatial dysregulation in early disease stages remains poorly defined. Here, we applied expansion sequencing (ExSeq) to map the spatial distribution of 101 genes at super-resolution in the hippocampus of 4-week-old 5xFAD and wild-type (WT) mice, prior to overt pathology. We find early alterations in RNA spatial organization and gene expression, including 27 genes showing altered spatial organization without corresponding abundance changes in specific hippocampal regions. We further show that cell-type- and region-specific molecular programs associated with synaptic communication, glial remodeling, and endolysosomal homeostasis differ between 5xFAD and WT mice. Spatial RNA velocity indicates state differences influenced by local cell-cell interactions. Together, these results suggest that RNA positioning and transcriptional programs are perturbed early in disease. Finally, we provide the complete super-resolution ExSeq dataset as an open resource for early AD research.",
-      "summaryZh": "基因表达和 RNA 定位的细胞类型特异性变化是阿尔茨海默病 (AD) 和其他神经退行性疾病的标志，但疾病早期阶段的空间失调仍不清楚。在这里，我们应用扩展测序 (ExSeq) 在明显病理学之前以超分辨率绘制 4 周龄 5xFAD 和野生型 (WT) 小鼠海马体中 101 个基因的空间分布图。我们发现 RNA 空间组织和基因表达的早期改变，包括 27 个显示空间组织改变的基因，但在特定海马区域没有相应的丰度变化。我们进一步表明，与突触通讯、神经胶质重塑和内溶酶体稳态相关的细胞类型和区域特异性分子程序在 5xFAD 和 WT 小鼠之间存在差异。空间 RNA 速度表明受局部细胞间相互作用影响的状态差异。总之，这些结果表明 RNA 定位和转录程序在疾病早期受到干扰。最后，我们提供完整的超分辨率 ExSeq 数据集作为早期 AD 研究的开放资源。",
-      "translationSource": "2dc19dac98154355"
     },
     {
       "pmid": "43167382",
@@ -864,27 +971,6 @@
       "abstractEn": "Quality control of biomolecules is vital for organismal health. Although DNA repair and protein quality control are well understood, how cells monitor other important biomolecules such as glycogen remains ill defined. Accumulation of aberrant, poorly branched glycogen into insoluble polyglucosan bodies causes severe disease 1,2 . Here we identify autophagy of ubiquitylated aberrant glycogen as a quality control mechanism safeguarding the brain from polyglucosan buildup. This mechanism depends on the E3 ubiquitin ligase RNF213. Mice lacking ligase activity in RNF213 accumulate polyglucosan in the cerebellum, pons and hippocampus. Using cells engineered to produce polyglucosan, we show that RNF213 selectively ubiquitylates abnormal glycogen. Cryo-electron microscopy analysis of RNF213 bound to glycogen-derived maltoheptaose showed that its CBM20 domain binds linear oligosaccharides. Disruption of carbohydrate binding results in gain of E3 ligase activity towards physiological glycogen, indicating that the CBM20 domain limits RNF213 activity towards physiological glycogen. Epistasis analysis places RNF213 upstream of LUBAC, suggesting a hierarchical network of multiple E3 ligases surveying glycogen quality. Ubiquitylated polyglucosan recruits autophagy receptors SQSTM1, TAX1BP1 and optineurin, thereby triggering uptake into autophagosomes. These findings identify RNF213 as a quality control factor preventing polyglucosan accumulation in astrocytes through direct ubiquitylation of polyglucosan, demonstrating an essential role for non-protein ubiquitylation in glycogen quality control.",
       "summaryZh": "生物分子的质量控制对于机体健康至关重要。尽管 DNA 修复和蛋白质质量控​​制已广为人知，但细胞如何监测糖原等其他重要生物分子仍不清楚。异常的、支化不良的糖原在不溶性聚葡聚糖体中积累会导致严重的疾病 1,2 。在这里，我们将泛素化异常糖原的自噬确定为一种质量控制机制，可保护大脑免受聚葡萄糖积聚的影响。该机制依赖于 E3 泛素连接酶 RNF213。 RNF213 缺乏连接酶活性的小鼠在小脑、脑桥和海马中积累聚葡聚糖。使用经过改造的细胞来生产聚葡聚糖，我们发现 RNF213 选择性地泛素化异常糖原。与糖原衍生的麦芽七糖结合的 RNF213 的冷冻电子显微镜分析表明，其 CBM20 结构域与线性寡糖结合。碳水化合物结合的破坏导致 E3 连接酶对生理糖原的活性增加，表明 CBM20 结构域限制 RNF213 对生理糖原的活性。上位性分析将 RNF213 置于 LUBAC 上游，表明多个 E3 连接酶的分层网络可测量糖原质量。泛素化聚葡聚糖招募自噬受体 SQSTM1、TAX1BP1 和 optineurin，从而触发自噬体的摄取。这些发现将RNF213确定为一种质量控制因子，通过聚葡聚糖的直接泛素化来防止星形胶质细胞中聚葡聚糖的积累，证明非蛋白质泛素化在糖原质量控制中的重要作用。",
       "translationSource": "92520a0e784cd5e8"
-    },
-    {
-      "pmid": "43109554",
-      "title": "Maternal obesity programs offspring MASLD Susceptibility through palmitic Acid-Induced FABP1 signaling.",
-      "titleZh": "母亲肥胖通过棕榈酸诱导的 FABP1 信号传导来影响后代 MASLD 的易感性。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-11-30",
-      "doi": "10.1016/j.celrep.2026.118413",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118413",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43109554/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "lysosomal"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
-      "abstractEn": "The perinatal period is a critical window for programming lifelong metabolic disease risk. Maternal obesity increases offspring susceptibility to hepatic steatosis and metabolic dysfunction-associated steatotic liver disease (MASLD) but the mechanisms are largely unknown. Here, we identify palmitic acid as a crucial nutritional mediator linking maternal obesity to offspring MASLD. Mechanistically, palmitic acid increases the production and secretion of fatty acid-binding protein 1 (FABP1) and promotes hepatic lipogenesis via histone H3K4me3 modification. This H3K4me3 modification is required for palmitic acid-induced FABP1 expression and hepatic steatosis. FABP1 signals palmitic acid sufficiency to activate mTORC1 and lipogenesis by enhancing GATOR2 interactions and lysosomal recruitment. FABP1 deficiency protects offspring from maternal obesity-induced lipogenesis and MASLD. In humans, neonatal serum levels of FABP1 are elevated and positively correlate with maternal obesity. Collectively, the H3K4me3-FABP1-GATOR2 pathway responds to palmitic acid and transduces maternal obesity stress across generations, ultimately driving MASLD and systemic metabolic disorders.",
-      "summaryZh": "围产期是规划终生代谢疾病风险的关键窗口。母亲肥胖会增加后代对肝脂肪变性和代谢功能障碍相关脂肪肝病（MASLD）的易感性，但其机制在很大程度上尚不清楚。在这里，我们将棕榈酸确定为将母亲肥胖与后代 MASLD 联系起来的关键营养介质。从机制上讲，棕榈酸可增加脂肪酸结合蛋白 1 (FABP1) 的产生和分泌，并通过组蛋白 H3K4me3 修饰促进肝脏脂肪生成。这种 H3K4me3 修饰是棕榈酸诱导 FABP1 表达和肝脂肪变性所必需的。 FABP1 发出棕榈酸充足信号，通过增强 GATOR2 相互作用和溶酶体募集来激活 mTORC1 和脂肪生成。 FABP1 缺陷可保护后代免受母体肥胖诱导的脂肪生成和 MASLD 的影响。在人类中，新生儿血清中 FABP1 水平升高，并且与母亲肥胖呈正相关。总的来说，H3K4me3-FABP1-GATOR2 通路对棕榈酸做出反应，并在几代人之间传递母体肥胖压力，最终导致 MASLD 和全身代谢紊乱。",
-      "translationSource": "0edf2cfd52cc9eef"
     },
     {
       "pmid": "43102954",
@@ -1376,28 +1462,6 @@
       "abstractEn": "Both intrinsic and acquired resistance to poly (ADP-ribose) polymerase inhibitors (PARPis) have emerged as a formidable challenge in clinical practice. Here, we report that the transcription factor E-twenty-six (Ets)-related gene ( ERG ) was highly expressed in PARPi-resistant prostate cancer and was correlated with PARPi resistance in castration-resistant prostate cancer (CRPC) cells. ERG was posttranslationally modified by tripartite motif-containing 28 (TRIM28) as SUMOylation at lysine 389 (K389), which promotes DNA homologous recombination repair (HRR), thereby weakening the efficacy of PARPis. Mechanistically, the SUMOylation of ERG (K389) inhibited protein degradation mediated by the SPOP-mediated ubiquitin-proteasome pathway, thereby stabilizing the protein. Concurrently, this posttranslational modification increased HRR capacity by inhibiting 53BP1 expression, which in turn reduced PARPi sensitivity. Blockade of ERG K389 SUMOylation can effectively impair DNA repair efficacy and overcome PARPi resistance. These findings suggest that TRIM28-mediated ERG SUMOylation conveys resistance to PARPis by inhibiting 53BP1 expression; combined TRIM28/ERG targeting and PARPi therapy may improve outcomes for ERG-positive CRPC patients.",
       "summaryZh": "对聚（ADP-核糖）聚合酶抑制剂（PARPis）的内在耐药性和获得性耐药性已成为临床实践中的巨大挑战。在这里，我们报道转录因子 E-26 (Ets) 相关基因 ( ERG ) 在 PARPi 耐药性前列腺癌中高表达，并且与去势抵抗性前列腺癌 (CRPC) 细胞中的 PARPi 耐药性相关。 ERG被含有三联基序的28（TRIM28）翻译后修饰为赖氨酸389（K389）处的SUMO化，促进DNA同源重组修复（HRR），从而削弱PARPis的功效。从机制上讲，ERG (K389) 的 SUMO 化抑制了 SPOP 介导的泛素蛋白酶体途径介导的蛋白质降解，从而稳定了蛋白质。同时，这种翻译后修饰通过抑制 53BP1 表达来增加 HRR 能力，从而降低 PARPi 敏感性。阻断 ERG K389 SUMOylation 可以有效削弱 DNA 修复功效并克服 PARPi 耐药性。这些发现表明 TRIM28 介导的 ERG SUMO 化通过抑制 53BP1 表达来传递对 PARPis 的抗性； TRIM28/ERG 靶向和 PARPi 联合治疗可能会改善 ERG 阳性 CRPC 患者的预后。",
       "translationSource": "cb9afdcb29811d1f"
-    },
-    {
-      "pmid": "43062995",
-      "title": "Modulating BCL11A levels and DNA binding to control fetal hemoglobin production in adult-like HUDEP-2 cells.",
-      "titleZh": "调节 BCL11A 水平和 DNA 结合以控制成人样 HUDEP-2 细胞中胎儿血红蛋白的产生。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-11-20",
-      "doi": "10.1016/j.celrep.2026.118340",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118340",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43062995/",
-      "categories": [
-        "靶向蛋白降解"
-      ],
-      "matchedTerms": [
-        "molecular glue degrader",
-        "molecular glue"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：molecular glue degrader, molecular glue。",
-      "abstractEn": "BCL11A is a pleiotropic transcription factor required for neurodevelopment, hematopoiesis, and the fetal-to-adult hemoglobin switch. Its erythroid-specific activity is a major therapeutic target for sickle cell disease and β-thalassemia. We investigate BCL11A function and regulation through three complementary approaches. First, we show that BCL11A ZF2-3 and ZF4-6 zinc-finger arrays recognize related 6-bp TGnCCA motifs through distinct strand-specific interactions, supporting a model in which BCL11A oligomers engage multiple DNA motifs. Second, we demonstrate that small-molecule inhibitors targeting DNA methylation, H3K9 methylation, or H3K27 methylation increase fetal hemoglobin (HbF) expression in HUDEP-2 cells, with low-dose combinations producing synergistic effects. The H3K27 methylation inhibitor FTX6058 also reduces BCL11A expression, potentially through LIN28B activation. Third, screening 213 molecular glue degraders identifies compounds that promote degradation of the zinc-finger proteins IKZF1 and ZFP91 and induce HbF expression. Together, these findings define multiple regulatory mechanisms and complementary pharmacological strategies for HbF reactivation.",
-      "summaryZh": "BCL11A 是神经发育、造血和胎儿到成人血红蛋白转换所需的多效性转录因子。其红细胞特异性活性是镰状细胞病和β地中海贫血的主要治疗靶点。我们通过三种互补的方法研究 BCL11A 的功能和调节。首先，我们证明 BCL11A ZF2-3 和 ZF4-6 锌指阵列通过不同的链特异性相互作用识别相关的 6 bp TGnCCA 基序，支持 BCL11A 寡聚物接合多个 DNA 基序的模型。其次，我们证明针对 DNA 甲基化、H3K9 甲基化或 H3K27 甲基化的小分子抑制剂可增加 HUDEP-2 细胞中胎儿血红蛋白 (HbF) 的表达，低剂量组合可产生协同效应。 H3K27 甲基化抑制剂 FTX6058 还可能通过 LIN28B 激活降低 BCL11A 表达。第三，筛选 213 种分子胶降解剂，鉴定出促进锌指蛋白 IKZF1 和 ZFP91 降解并诱导 HbF 表达的化合物。这些发现共同定义了 HbF 重新激活的多种调节机制和补充药理学策略。",
-      "translationSource": "cd6261aa2d462c58"
     },
     {
       "pmid": "43058249",
@@ -10018,27 +10082,6 @@
       "abstractEn": "Pain-related conditions are the leading cause of disability worldwide. Existing GWAS for chronic pain have mainly focused on individual pain-related disorders, which may not optimally capture the phenotype. Here, we define chronic pain based on prescription analgesic use ( ≥ 90 days) in two large biobanks (UK Biobank and FinnGen). GWAS meta-analyses of 11 prescription-based pain phenotypes identify 140 associations with chronic pain, including 78 novel (e.g. ARPP21, CNTNAP2) and 62 previously reported (e.g. SLC39A8, DCC, TRPM8) associations. Integrating these genetic associations with functional data including transcriptome-wide association studies, cell-type and pathway enrichment, and gene enrichment in mouse phenotypes identifies potential mechanisms involved in chronic pain, implicating oligodendrocyte differentiation, neuronal guidance, endolysosomal function and post-synaptic endosome recycling. Our study showcases how the use of prescription data to identify and characterize pain can provide insights into pain genetics and its underlying biology.",
       "summaryZh": "疼痛相关疾病是全世界残疾的主要原因。现有针对慢性疼痛的 GWAS 主要关注个体疼痛相关疾病，可能无法最佳地捕捉表型。在这里，我们根据两个大型生物库（UK Biobank 和 FinnGen）中的处方镇痛使用（≥ 90 天）来定义慢性疼痛。对 11 种基于处方的疼痛表型的 GWAS 荟萃分析确定了 140 种与慢性疼痛的关联，其中包括 78 种新关联（例如 ARPP21、CNTNAP2）和 62 种先前报道的关联（例如 SLC39A8、DCC、TRPM8）。将这些遗传关联与功能数据（包括全转录组关联研究、细胞类型和通路富集以及小鼠表型中的基因富集）相结合，确定了参与慢性疼痛的潜在机制，涉及少突胶质细胞分化、神经元引导、内溶酶体功能和突触后内体再循环。我们的研究展示了如何使用处方数据来识别和表征疼痛，从而深入了解疼痛遗传学及其基础生物学。",
       "translationSource": "ea05d7af13df0555"
-    },
-    {
-      "pmid": "42209806",
-      "title": "Pharmacological targeting of IRF4 as a therapeutic strategy for multiple myeloma.",
-      "titleZh": "IRF4 的药理学靶向作为多发性骨髓瘤的治疗策略。",
-      "journal": "Nature Chemical Biology",
-      "year": 2026,
-      "published": "2026-05-28",
-      "doi": "10.1038/s41589-026-02228-8",
-      "doiUrl": "https://doi.org/10.1038/s41589-026-02228-8",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42209806/",
-      "categories": [
-        "靶向蛋白降解"
-      ],
-      "matchedTerms": [
-        "proteolysis-targeting chimera"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteolysis-targeting chimera。",
-      "abstractEn": "Interferon regulatory factor 4 (IRF4) is an oncogenic transcription factor (TF) in several hematological malignancies. To date, no pharmacological agents have been developed specifically for IRF4 due to the challenging nature of targeting TFs. Here we first identified (S)-H1, a binder of IRF4, by targeting the SPI1-IRF4 interaction on IRF4's interferon association domain via high-throughput screening. Next, we successfully turned our binder into dIRF4-2, a first-in-class proteolysis-targeting chimera of IRF4, by linking (S)-H1 to E3 ligase ligands of cereblon. dIRF4-2 can induce highly selective proteasomal degradation of IRF4 and has strong cytotoxic effects in all multiple myeloma lines evaluated in vitro. Our study showcases methodology to effectively target the IRF family of TFs and illustrates how to convert an inert binder into a powerful chemical probe for studying the functions of important oncoproteins that are structurally difficult to target.",
-      "summaryZh": "干扰素调节因子 4 (IRF4) 是多种血液恶性肿瘤中的致癌转录因子 (TF)。迄今为止，由于靶向 TF 的挑战性，尚未开发出专门针对 IRF4 的药物。在这里，我们首先通过高通量筛选靶向 IRF4 干扰素关联结构域上的 SPI1-IRF4 相互作用，鉴定了 (S)-H1，IRF4 的结合物。接下来，我们通过将 (S)-H1 连接到 cereblon 的 E3 连接酶配体，成功地将我们的结合物转化为 dIRF4-2，这是一种一流的 IRF4 蛋白水解靶向嵌合体。 dIRF4-2 可诱导 IRF4 的高度选择性蛋白酶体降解，并且在体外评估的所有多发性骨髓瘤系中具有强细胞毒性作用。我们的研究展示了有效靶向 IRF 转录因子家族的方法，并说明了如何将惰性结合剂转化为强大的化学探针，以研究结构上难以靶向的重要癌蛋白的功能。",
-      "translationSource": "41b63e140acfb36a"
     },
     {
       "pmid": "42203786",
