@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:33:45+00:00",
+  "updatedAt": "2026-12-26T03:31:35+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -23,6 +23,27 @@
       "abstractEn": "Interferon regulatory factor 4 (IRF4) is an oncogenic transcription factor (TF) in several hematological malignancies. To date, no pharmacological agents have been developed specifically for IRF4 due to the challenging nature of targeting TFs. Here we first identified (S)-H1, a binder of IRF4, by targeting the SPI1-IRF4 interaction on IRF4's interferon association domain via high-throughput screening. Next, we successfully turned our binder into dIRF4-2, a first-in-class proteolysis-targeting chimera of IRF4, by linking (S)-H1 to E3 ligase ligands of cereblon. dIRF4-2 can induce highly selective proteasomal degradation of IRF4 and has strong cytotoxic effects in all multiple myeloma lines evaluated in vitro. Our study showcases methodology to effectively target the IRF family of TFs and illustrates how to convert an inert binder into a powerful chemical probe for studying the functions of important oncoproteins that are structurally difficult to target.",
       "summaryZh": "干扰素调节因子 4 (IRF4) 是多种血液恶性肿瘤中的致癌转录因子 (TF)。迄今为止，由于靶向 TF 的挑战性，尚未开发出专门针对 IRF4 的药物。在这里，我们首先通过高通量筛选靶向 IRF4 干扰素关联结构域上的 SPI1-IRF4 相互作用，鉴定了 (S)-H1，IRF4 的结合物。接下来，我们通过将 (S)-H1 连接到 cereblon 的 E3 连接酶配体，成功地将我们的结合物转化为 dIRF4-2，这是一种一流的 IRF4 蛋白水解靶向嵌合体。 dIRF4-2 可诱导 IRF4 的高度选择性蛋白酶体降解，并且在体外评估的所有多发性骨髓瘤系中具有强细胞毒性作用。我们的研究展示了有效靶向 IRF 转录因子家族的方法，并说明了如何将惰性结合剂转化为强大的化学探针，以研究结构上难以靶向的重要癌蛋白的功能。",
       "translationSource": "41b63e140acfb36a"
+    },
+    {
+      "pmid": "42838047",
+      "title": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening.",
+      "titleZh": "SPARCS 能够对基于图像的复杂表型进行可扩展恢复，以进行基因筛查。",
+      "journal": "Cell",
+      "year": 2026,
+      "published": "2026-12-24",
+      "doi": "10.1016/j.cell.2026.09.021",
+      "doiUrl": "https://doi.org/10.1016/j.cell.2026.09.021",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42838047/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Forward genetic screening links genotype to phenotype by introducing random genetic perturbations and identifying phenotype-altering mutations. Although genome-scale screens are routine for simple phenotypes in cultured cells, extending them to complex image-based phenotypes remains challenging. Here, we present spatially resolved CRISPR screening (SPARCS), a microscopy-based platform for forward genetic screening on single-cell images. SPARCS physically isolates mutants in situ by automated laser microdissection, enabling image-based screening at unprecedented scale with multimodal hit phenotyping. We demonstrate SPARCS in genome-wide CRISPR knockout screens of autophagosome formation and activation of the immune sensor STING across 70 million cells. Via machine learning-based image analysis, SPARCS recovered most macroautophagy genes and identified GPHR as a pH-dependent regulator of STING. Mass spectrometry-based proteomics of isolated hit cells revealed endoplasmic reticulum (ER)/Golgi disruption and nominated additional STING regulators via in silico perturbation modeling. These results establish SPARCS as a scalable platform for genome-wide genetic screening of complex cellular phenotypes with a proteome-level readout.",
+      "summaryZh": "正向遗传筛选通过引入随机遗传扰动并识别改变表型的突变，将基因型与表型联系起来。尽管基因组规模的筛选是培养细胞中简单表型的常规方法，但将其扩展到基于图像的复杂表型仍然具有挑战性。在这里，我们提出了空间分辨 CRISPR 筛选 (SPARCS)，这是一种基于显微镜的平台，用于对单细胞图像进行正向遗传筛选。 SPARCS 通过自动激光显微切割在原位物理分离突变体，通过多模式命中表型分析实现前所未有的规模的基于图像的筛选。我们在 7000 万个细胞的自噬体形成和免疫传感器 STING 激活的全基因组 CRISPR 敲除筛选中展示了 SPARCS。通过基于机器学习的图像分析，SPARCS 恢复了大部分巨自噬基因，并确定 GPHR 是 STING 的 pH 依赖性调节剂。基于质谱的分离命中细胞蛋白质组学揭示了内质网 (ER)/高尔基体破坏，并通过计算机微扰模型指定了额外的 STING 调节剂。这些结果使 SPARCS 成为一个可扩展的平台，用于通过蛋白质组水平读数对复杂细胞表型进行全基因组遗传筛查。",
+      "translationSource": "dda9703ff370d1dd"
     },
     {
       "pmid": "43233283",
@@ -3392,27 +3413,6 @@
       "abstractEn": "The immune checkpoint CD155 is frequently upregulated across multiple malignancies and drives tumor progression and immune evasion, yet the posttranslational mechanisms regulating its stability and activity remain unclear. Here, we identify S-acylation as a key regulator of CD155 stability and immunosuppressive function. Using chemical reporters, we demonstrate that CD155 is S-acylated at three cytoplasmic cysteines by the acyltransferase ZDHHC15 and deacylated by the thioesterases PPT1/APT1. S-acylation protects CD155 from lysosomal degradation and promotes its interaction with Sprouty2 to sustain oncogenic ERK signaling. Genetic inhibition of ZDHHC15 disrupts CD155 S-acylation, triggering CD155 degradation, enhancing CD8 + T cell infiltration, and suppressing tumor growth in syngeneic models. We further show that the FDA-approved CDK4/6 inhibitor abemaciclib promotes CD155 degradation by upregulating PPT1 and enhancing lysosome biogenesis. Our work identifies reversible CD155 S-acylation as a druggable regulatory mechanism that links protein lipidation to immune checkpoint stability and reveals an unexpected immune-potentiating mechanism of abemaciclib.",
       "summaryZh": "免疫检查点 CD155 在多种恶性肿瘤中经常上调，并驱动肿瘤进展和免疫逃避，但调节其稳定性和活性的翻译后机制仍不清楚。在这里，我们确定 S-酰化是 CD155 稳定性和免疫抑制功能的关键调节因子。使用化学报告基因，我们证明 CD155 在三个细胞质半胱氨酸处被酰基转移酶 ZDHHC15 进行 S 酰化，并被硫酯酶 PPT1/APT1 脱酰化。 S-酰化可保护 CD155 免遭溶酶体降解，并促进其与 Sprouty2 相互作用以维持致癌 ERK 信号传导。 ZDHHC15 的基因抑制会破坏 CD155 S-酰化，引发 CD155 降解，增强 CD8 + T 细胞浸润，并抑制同基因模型中的肿瘤生长。我们进一步表明，FDA 批准的 CDK4/6 抑制剂 abemaciclib 通过上调 PPT1 和增强溶酶体生物发生来促进 CD155 降解。我们的工作将可逆 CD155 S-酰化确定为一种可药物调节机制，将蛋白质脂化与免疫检查点稳定性联系起来，并揭示了 abemaciclib 意想不到的免疫增强机制。",
       "translationSource": "90871d7e1792d8ee"
-    },
-    {
-      "pmid": "42838047",
-      "title": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening.",
-      "titleZh": "SPARCS 能够对基于图像的复杂表型进行可扩展恢复，以进行基因筛查。",
-      "journal": "Cell",
-      "year": 2026,
-      "published": "2026-10-06",
-      "doi": "10.1016/j.cell.2026.09.021",
-      "doiUrl": "https://doi.org/10.1016/j.cell.2026.09.021",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42838047/",
-      "categories": [
-        "溶酶体/蛋白酶体"
-      ],
-      "matchedTerms": [
-        "autophagy"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
-      "abstractEn": "Forward genetic screening links genotype to phenotype by introducing random genetic perturbations and identifying phenotype-altering mutations. Although genome-scale screens are routine for simple phenotypes in cultured cells, extending them to complex image-based phenotypes remains challenging. Here, we present spatially resolved CRISPR screening (SPARCS), a microscopy-based platform for forward genetic screening on single-cell images. SPARCS physically isolates mutants in situ by automated laser microdissection, enabling image-based screening at unprecedented scale with multimodal hit phenotyping. We demonstrate SPARCS in genome-wide CRISPR knockout screens of autophagosome formation and activation of the immune sensor STING across 70 million cells. Via machine learning-based image analysis, SPARCS recovered most macroautophagy genes and identified GPHR as a pH-dependent regulator of STING. Mass spectrometry-based proteomics of isolated hit cells revealed endoplasmic reticulum (ER)/Golgi disruption and nominated additional STING regulators via in silico perturbation modeling. These results establish SPARCS as a scalable platform for genome-wide genetic screening of complex cellular phenotypes with a proteome-level readout.",
-      "summaryZh": "正向遗传筛选通过引入随机遗传扰动并识别改变表型的突变，将基因型与表型联系起来。尽管基因组规模的筛选是培养细胞中简单表型的常规方法，但将其扩展到基于图像的复杂表型仍然具有挑战性。在这里，我们提出了空间分辨 CRISPR 筛选 (SPARCS)，这是一种基于显微镜的平台，用于对单细胞图像进行正向遗传筛选。 SPARCS 通过自动激光显微切割在原位物理分离突变体，通过多模式命中表型分析实现前所未有的规模的基于图像的筛选。我们在 7000 万个细胞的自噬体形成和免疫传感器 STING 激活的全基因组 CRISPR 敲除筛选中展示了 SPARCS。通过基于机器学习的图像分析，SPARCS 恢复了大部分巨自噬基因，并确定 GPHR 是 STING 的 pH 依赖性调节剂。基于质谱的分离命中细胞蛋白质组学揭示了内质网 (ER)/高尔基体破坏，并通过计算机微扰模型指定了额外的 STING 调节剂。这些结果使 SPARCS 成为一个可扩展的平台，用于通过蛋白质组水平读数对复杂细胞表型进行全基因组遗传筛查。",
-      "translationSource": "dda9703ff370d1dd"
     },
     {
       "pmid": "42826197",
