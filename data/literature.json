@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:03:17+00:00",
+  "updatedAt": "2026-12-30T03:52:41+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -44,6 +44,27 @@
       "abstractEn": "CD8 + T-cell effector differentiation requires coordinated metabolic and membrane remodeling, yet how glycosphingolipid catabolism tunes antigen responsiveness remains poorly defined. Here, we identify hexosylceramide (HexCer) as a physiologically induced lipid signature accumulating during effector differentiation and acute viral infection, coinciding with activation-induced repression of the non-lysosomal glucosylceramidase GBA2. GBA2 deficiency elevates HexCer in naive CD8 + T cells, establishing an effector-like lipid state associated with altered membrane nano-organization, enhanced proximal T-cell receptor signaling, and heightened antigen responsiveness. Under high viral burden, GBA2 deficiency amplifies virus-specific CD8 + T-cell responses and improves lymphocytic choriomeningitis virus (LCMV)-WE control. Competitive co-transfer reveals a cell-intrinsic advantage. By contrast, no comparable benefit is observed during low-dose LCMV-WE infection, whereas persistent LCMV-Docile infection fails to sustain GBA2-dependent HexCer amplification or enhanced antiviral activity. In the PD-1-refractory B16-F10 melanoma model, GBA2-deficient P14 cells display enhanced cytotoxic activity and antitumor function. Thus, GBA2-regulated HexCer metabolism constitutes a context-dependent lipid-metabolic checkpoint controlling CD8 + T-cell responsiveness.",
       "summaryZh": "CD8 + T 细胞效应细胞分化需要协调代谢和膜重塑，但鞘糖脂分解代谢如何调节抗原反应性仍不清楚。在这里，我们将己糖神经酰胺 (HexCer) 确定为一种生理诱导的脂质特征，在效应器分化和急性病毒感染过程中积累，与非溶酶体葡萄糖神经酰胺酶 GBA2 的激活诱导抑制相一致。 GBA2缺陷会提高初始CD8+T细胞中的HexCer，建立与膜纳米组织改变、近端T细胞受体信号传导增强和抗原反应性增强相关的效应样脂质状态。在高病毒负荷下，GBA2 缺陷会增强病毒特异性 CD8 + T 细胞反应，并改善对淋巴细胞脉络膜脑膜炎病毒 (LCMV)-WE 的控制。竞争性共转移揭示了细胞固有的优势。相比之下，在低剂量 LCMV-WE 感染期间没有观察到类似的益处，而持续的 LCMV-Docile 感染则无法维持 GBA2 依赖性 HexCer 扩增或增强的抗病毒活性。在 PD-1 难治性 B16-F10 黑色素瘤模型中，GBA2 缺陷的 P14 细胞表现出增强的细胞毒活性和抗肿瘤功能。因此，GBA2 调节的 HexCer 代谢构成了一个控制 CD8 + T 细胞反应性的背景依赖性脂质代谢检查点。",
       "translationSource": "994f5d69018cbf63"
+    },
+    {
+      "pmid": "43250685",
+      "title": "A natural molecular glue stabilizes GIPC1-TGFBR3 to suppress cardiac fibrosis.",
+      "titleZh": "天然分子胶可稳定 GIPC1-TGFBR3 以抑制心脏纤维化。",
+      "journal": "Cell Chemical Biology",
+      "year": 2026,
+      "published": "2026-12-28",
+      "doi": "10.1016/j.chembiol.2026.12.003",
+      "doiUrl": "https://doi.org/10.1016/j.chembiol.2026.12.003",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43250685/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "molecular glue"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：molecular glue。",
+      "abstractEn": "Pathological cardiac fibrosis following myocardial infarction contributes to heart failure, yet targeted antifibrotic therapies remain limited. Here, we identify 4,4'-di-O-methylellagic acid (4,4'-DiOMEA), a natural compound that suppresses fibrosis in human cardiac organoids and improves cardiac function in murine myocardial infarction models. Chemical proteomics and biophysical analyses identify GIPC1 as a direct target of 4,4'-DiOMEA, which stabilizes GIPC1 and protects it from proteasomal degradation. Acting as a molecular glue, 4,4'-DiOMEA enhances GIPC1-TGFBR3 complex formation through a noncanonical, PDZ-independent mechanism, suppressing downstream Smad2/3 and PI3K/AKT signaling. Single-nucleus RNA sequencing reveals reduced TGFBR3 expression in activated cardiac fibroblasts from failing human hearts, while patient-derived fibroblasts respond to 4,4'-DiOMEA treatment. These findings establish pharmacological stabilization of GIPC1-TGFBR3 as a potential strategy for limiting pathological cardiac fibrosis.",
+      "summaryZh": "心肌梗塞后的病理性心脏纤维化会导致心力衰竭，但靶向抗纤维化治疗仍然有限。在这里，我们鉴定了 4,4'-二-O-甲基鞣酸 (4,4'-DiOMEA)，这是一种天然化合物，可抑制人类心脏类器官的纤维化并改善小鼠心肌梗死模型的心脏功能。化学蛋白质组学和生物物理分析确定 GIPC1 是 4,4'-DiOMEA 的直接靶标，4,4'-DiOMEA 可以稳定 GIPC1 并保护其免受蛋白酶体降解。作为分子胶，4,4'-DiOMEA 通过非规范的、独立于 PDZ 的机制增强 GIPC1-TGFBR3 复合物的形成，抑制下游 Smad2/3 和 PI3K/AKT 信号传导。单核 RNA 测序显示，人类衰竭心脏的活化心脏成纤维细胞中 TGFBR3 表达降低，而患者来源的成纤维细胞对 4,4'-DiOMEA 治疗有反应。这些发现确立了 GIPC1-TGFBR3 的药理学稳定性作为限制病理性心脏纤维化的潜在策略。",
+      "translationSource": "2bc424bb0c9c160d"
     },
     {
       "pmid": "42838047",
