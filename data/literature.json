@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:52:41+00:00",
+  "updatedAt": "2026-12-31T03:59:15+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -23,6 +23,27 @@
       "abstractEn": "Interferon regulatory factor 4 (IRF4) is an oncogenic transcription factor (TF) in several hematological malignancies. To date, no pharmacological agents have been developed specifically for IRF4 due to the challenging nature of targeting TFs. Here we first identified (S)-H1, a binder of IRF4, by targeting the SPI1-IRF4 interaction on IRF4's interferon association domain via high-throughput screening. Next, we successfully turned our binder into dIRF4-2, a first-in-class proteolysis-targeting chimera of IRF4, by linking (S)-H1 to E3 ligase ligands of cereblon. dIRF4-2 can induce highly selective proteasomal degradation of IRF4 and has strong cytotoxic effects in all multiple myeloma lines evaluated in vitro. Our study showcases methodology to effectively target the IRF family of TFs and illustrates how to convert an inert binder into a powerful chemical probe for studying the functions of important oncoproteins that are structurally difficult to target.",
       "summaryZh": "干扰素调节因子 4 (IRF4) 是多种血液恶性肿瘤中的致癌转录因子 (TF)。迄今为止，由于靶向 TF 的挑战性，尚未开发出专门针对 IRF4 的药物。在这里，我们首先通过高通量筛选靶向 IRF4 干扰素关联结构域上的 SPI1-IRF4 相互作用，鉴定了 (S)-H1，IRF4 的结合物。接下来，我们通过将 (S)-H1 连接到 cereblon 的 E3 连接酶配体，成功地将我们的结合物转化为 dIRF4-2，这是一种一流的 IRF4 蛋白水解靶向嵌合体。 dIRF4-2 可诱导 IRF4 的高度选择性蛋白酶体降解，并且在体外评估的所有多发性骨髓瘤系中具有强细胞毒性作用。我们的研究展示了有效靶向 IRF 转录因子家族的方法，并说明了如何将惰性结合剂转化为强大的化学探针，以研究结构上难以靶向的重要癌蛋白的功能。",
       "translationSource": "41b63e140acfb36a"
+    },
+    {
+      "pmid": "43254020",
+      "title": "Proteostasis remodeling across development defines fetal, neonatal, and adult hematopoietic stem cell states.",
+      "titleZh": "",
+      "journal": "Developmental Cell",
+      "year": 2026,
+      "published": "2026-12-29",
+      "doi": "10.1016/j.devcel.2026.12.003",
+      "doiUrl": "https://doi.org/10.1016/j.devcel.2026.12.003",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43254020/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "proteostasis"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
+      "abstractEn": "Hematopoietic stem cells (HSCs) must preserve protein homeostasis (proteostasis) despite dramatic developmental changes in proliferative and biosynthetic demands, yet regulation of proteostasis control across development is poorly understood. Here, we show developing mouse HSCs operate through stage-specific proteostasis programs differing from those in adulthood. Using quantitative in vivo assays across development, we uncover an unanticipated decoupling between protein synthesis and quality control in embryonic stages. Fetal HSCs experience elevated protein synthesis and increased burden of unfolded/misfolded proteins with engagement of stress-buffering and protein degradation pathways that are largely dispensable in young adult HSCs. Fetal HSCs activate heat shock factor 1 (Hsf1), and loss of Hsf1 reduces HSC size, increases aggregate density, and triggers transcriptional remodeling of proteostasis pathways, while impairing regenerative fitness. Together, these findings define previously unrecognized mechanisms by which developing HSCs manage the proteome and reveal a developmental gradient in proteostasis control that shapes HSC maturation across ontogeny.",
+      "summaryZh": "",
+      "translationSource": "d1d0a9b41a05a260"
     },
     {
       "pmid": "43245352",
