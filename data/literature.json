@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:59:15+00:00",
+  "updatedAt": "2027-01-01T04:14:27+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
@@ -25,9 +25,72 @@
       "translationSource": "41b63e140acfb36a"
     },
     {
+      "pmid": "43262366",
+      "title": "Immune response to heterologous insulin requires MFSD12-dependent GILT catalytic activity.",
+      "titleZh": "对异源胰岛素的免疫反应需要 MFSD12 依赖性 GILT 催化活性。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-31",
+      "doi": "10.1016/j.celrep.2026.118573",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118573",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43262366/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "lysosomal"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：lysosomal。",
+      "abstractEn": "Gamma-interferon inducible lysosomal thiol-reductase (GILT) is a unique lysosomal thiol-reductase that can catalyze disulfide bond reduction in acidic environments and facilitate epitope generation from disulfide bond-containing protein antigens. We demonstrate that GILT function is essential for the murine CD4 + T cell, germinal center (GC), and antibody immune responses to heterologous insulin. In GILT-deficient mice, antigen-specific CD4 + T follicular helper cell and GC B cell proliferation are impaired due to a failure in presentation of the immunodominant insulin A1-14 epitope. This observation is used to investigate the previously unknown mechanism through which GILT reducing activity is regenerated after each catalytic cycle. Disruption of lysosomal cysteine import by knocking out the cysteine transporter MFSD12 completely disrupts processing and presentation of the GILT-dependent insulin A1-14 epitope. Our findings indicate that MFSD12 is essential for GILT activity and that cysteine imported from the cytoplasm is the primary driver of reducing activity in lysosomal compartments.",
+      "summaryZh": "γ-干扰素诱导型溶酶体硫醇还原酶（GILT）是一种独特的溶酶体硫醇还原酶，可以在酸性环境中催化二硫键还原，并促进含有二硫键的蛋白质抗原产生表位。我们证明 GILT 功能对于小鼠 CD4 + T 细胞、生发中心 (GC) 和对异源胰岛素的抗体免疫反应至关重要。在 GILT 缺陷小鼠中，由于免疫显性胰岛素 A1-14 表位的呈递失败，抗原特异性 CD4 + T 滤泡辅助细胞和 GC B 细胞增殖受到损害。这一观察结果用于研究以前未知的机制，通过该机制，GILT 还原活性在每个催化循环后再生。通过敲除半胱氨酸转运蛋白 MFSD12 来破坏溶酶体半胱氨酸的输入，从而完全破坏 GILT 依赖性胰岛素 A1-14 表位的加工和呈递。我们的研究结果表明，MFSD12 对于 GILT 活性至关重要，并且从细胞质输入的半胱氨酸是溶酶体区室活性降低的主要驱动力。",
+      "translationSource": "ac5efa8c127e1371"
+    },
+    {
+      "pmid": "43262362",
+      "title": "Enhancing autophagy-dependent cholesterol efflux in lung macrophages restrains neutrophilic T2-low airway inflammation.",
+      "titleZh": "增强肺巨噬细胞中自噬依赖性胆固醇流出可抑制中性粒细胞 T2 低气道炎症。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-12-31",
+      "doi": "10.1016/j.celrep.2026.118563",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.118563",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43262362/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Asthma is classified into two endotypes: type 2-high (T2-high) and type 2-low (T2-low). T2-high asthma is steroid sensitive, whereas T2-low asthma is resistant to corticosteroids and lacks effective treatments. The endotypes might be switchable while the molecular mechanisms orchestrating those conversions remain largely unknown. Here, we found lower autophagy-associated marker levels in pulmonary macrophages from T2-low asthmatic mice. Myeloid-specific knockout of autophagy-related gene 5 (Atg5) switched the house dust mite-induced conventional T2-high inflammation to the steroid-resistant T2-low endotype. Mechanistically, autophagy deficiency impaired cholesterol efflux in macrophages, enhancing M1-like while attenuating M2-like features. Enhancing cholesterol efflux by activation of the liver X receptor (LXR) inhibited M1-like features and attenuated T2-low airway inflammation in vivo, with increased T2-high features, thereby preserving steroid sensitivity. Autophagy-dependent cholesterol efflux in pulmonary macrophages contributes to the regulation of asthma endotypes and supports further investigation of early LXR activation.",
+      "summaryZh": "哮喘分为两种内型：2型高（T2-高）和2型低（T2-低）。 T2高哮喘对类固醇敏感，而T2低哮喘对皮质类固醇有抵抗力且缺乏有效的治疗方法。内型可能是可转换的，而协调这些转换的分子机制仍然很大程度上未知。在这里，我们发现 T2 低哮喘小鼠的肺巨噬细胞中自噬相关标志物水平较低。髓系特异性敲除自噬相关基因 5 (Atg5) 将屋尘螨诱导的传统 T2 高炎症转变为类固醇抗性 T2 低内型。从机制上讲，自噬缺陷会损害巨噬细胞中的胆固醇流出，增强 M1 样特征，同时减弱 M2 样特征。通过激活肝脏 X 受体 (LXR) 来增强胆固醇流出，可抑制 M1 样特征并减轻体内 T2-低气道炎症，同时增加 T2-高特征，从而保持类固醇敏感性。肺巨噬细胞中自噬依赖性胆固醇流出有助于哮喘内型的调节，并支持对早期 LXR 激活的进一步研究。",
+      "translationSource": "073bb1df51481cae"
+    },
+    {
+      "pmid": "43258557",
+      "title": "Chemical recruitment of LC3 to mitochondria promotes mitochondrial turnover and improves mitochondrial health.",
+      "titleZh": "LC3 向线粒体的化学募集可促进线粒体周转并改善线粒体健康。",
+      "journal": "Cell Chemical Biology",
+      "year": 2026,
+      "published": "2026-12-30",
+      "doi": "10.1016/j.chembiol.2026.12.006",
+      "doiUrl": "https://doi.org/10.1016/j.chembiol.2026.12.006",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43258557/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "Mitochondrial dysfunction drives aging and numerous human diseases. When mitophagy, the autophagic clearance of damaged mitochondria, fails, defective organelles accumulate and impair cellular health. Strategies that eliminate damaged mitochondria while promoting the regeneration of healthy mitochondria hold therapeutic promise but remain technically challenging. Here, we describe mitochondria-targeted autophagy catalysts (MiTACs), a rationally designed class of heterobifunctional small molecules that recruit the autophagy protein LC3 directly to mitochondria for degradation. The lead analog, MiTAC2, activates mitophagy independently of canonical PINK1/Parkin signaling and known mitophagy receptors, while concurrently driving compensatory mitochondrial biogenesis, thereby enhancing mitochondrial turnover and improving mitochondrial quality and metabolic function. In senescent myoblasts, a model of mitochondrial damage and aging, MiTAC2 enhances mitochondrial membrane potential, mass, network integrity, and cellular metabolism. These findings establish MiTACs as a chemical strategy to restore mitochondrial homeostasis and provide a foundation for therapeutic development for diseases characterized by the accumulation of defective mitochondria.",
+      "summaryZh": "线粒体功能障碍会导致衰老和许多人类疾病。当线粒体自噬（受损线粒体的自噬清除）失败时，有缺陷的细胞器就会积聚并损害细胞健康。消除受损线粒体同时促进健康线粒体再生的策略具有治疗前景，但在技术上仍然具有挑战性。在这里，我们描述了线粒体靶向自噬催化剂（MiTAC），这是一类合理设计的异双功能小分子，可将自噬蛋白 LC3 直接招募到线粒体进行降解。主要类似物 MiTAC2 独立于典型的 PINK1/Parkin 信号传导和已知的线粒体自噬受体激活线粒体自噬，同时驱动补偿性线粒体生物发生，从而增强线粒体周转并改善线粒体质量和代谢功能。在衰老成肌细胞（线粒体损伤和衰老的模型）中，MiTAC2 增强线粒体膜电位、质量、网络完整性和细胞代谢。这些发现确立了 MiTAC 作为恢复线粒体稳态的化学策略，并为以缺陷线粒体积累为特征的疾病的治疗开发奠定了基础。",
+      "translationSource": "d4725042f1b60e2a"
+    },
+    {
       "pmid": "43254020",
       "title": "Proteostasis remodeling across development defines fetal, neonatal, and adult hematopoietic stem cell states.",
-      "titleZh": "",
+      "titleZh": "整个发育过程中的蛋白质稳态重塑定义了胎儿、新生儿和成人造血干细胞状态。",
       "journal": "Developmental Cell",
       "year": 2026,
       "published": "2026-12-29",
@@ -42,7 +105,7 @@
       ],
       "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：proteostasis。",
       "abstractEn": "Hematopoietic stem cells (HSCs) must preserve protein homeostasis (proteostasis) despite dramatic developmental changes in proliferative and biosynthetic demands, yet regulation of proteostasis control across development is poorly understood. Here, we show developing mouse HSCs operate through stage-specific proteostasis programs differing from those in adulthood. Using quantitative in vivo assays across development, we uncover an unanticipated decoupling between protein synthesis and quality control in embryonic stages. Fetal HSCs experience elevated protein synthesis and increased burden of unfolded/misfolded proteins with engagement of stress-buffering and protein degradation pathways that are largely dispensable in young adult HSCs. Fetal HSCs activate heat shock factor 1 (Hsf1), and loss of Hsf1 reduces HSC size, increases aggregate density, and triggers transcriptional remodeling of proteostasis pathways, while impairing regenerative fitness. Together, these findings define previously unrecognized mechanisms by which developing HSCs manage the proteome and reveal a developmental gradient in proteostasis control that shapes HSC maturation across ontogeny.",
-      "summaryZh": "",
+      "summaryZh": "尽管增殖和生物合成需求发生了巨大的发育变化，造血干细胞（HSC）必须保持蛋白质稳态（蛋白质稳态），但对整个发育过程中蛋白质稳态控制的调节却知之甚少。在这里，我们展示了发育中的小鼠 HSC 通过与成年期不同的阶段特异性蛋白质稳态程序进行运作。使用整个发育过程中的定量体内测定，我们发现了胚胎阶段蛋白质合成和质量控制之间意想不到的脱钩。胎儿 HSC 的蛋白质合成增加，未折叠/错误折叠蛋白质的负担增加，并参与了应激缓冲和蛋白质降解途径，而这些途径在年轻的成年 HSC 中基本上是可有可无的。胎儿 HSC 激活热休克因子 1 (Hsf1)，Hsf1 的缺失会减少 HSC 大小，增加聚集密度，并触发蛋白质稳态途径的转录重塑，同时损害再生适应性。总之，这些发现定义了以前未被认识的机制，通过这些机制，发育中的 HSC 管理蛋白质组，并揭示了蛋白质稳态控制的发育梯度，该梯度塑造了个体发育中 HSC 的成熟。",
       "translationSource": "d1d0a9b41a05a260"
     },
     {
