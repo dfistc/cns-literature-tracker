@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2027-01-01T04:14:27+00:00",
+  "updatedAt": "2027-01-02T03:49:07+00:00",
   "source": "PubMed E-utilities / NCBI",
   "scope": "2020 年以来；CNS 正刊及 Cell/Nature/Science 系列子刊；合成生物学、靶向蛋白降解、溶酶体或蛋白酶体相关关键词。",
   "items": [
+    {
+      "pmid": "43265449",
+      "title": "Functional diversification of LC3B and LC3C depends on distinct cellular and biophysical properties.",
+      "titleZh": "LC3B 和 LC3C 的功能多样化取决于不同的细胞和生物物理特性。",
+      "journal": "Science Advances",
+      "year": 2027,
+      "published": "2027-01-01",
+      "doi": "10.1126/sciadv.aek3753",
+      "doiUrl": "https://doi.org/10.1126/sciadv.aek3753",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43265449/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：autophagy。",
+      "abstractEn": "ATG8 family proteins are essential regulators of autophagy, yet how individual paralogs acquire specialized functions remains poorly understood. Here, we combined cellular, biochemical, and biophysical approaches to compare the closely related paralogs LC3B and LC3C. We found that these proteins respond differently to autophagic stimuli: LC3B responds more strongly to starvation, whereas LC3C is more strongly associated with selective autophagy cargo, including p62-positive protein aggregates and intracellular Salmonella . Moreover, residual LC3C lipidation in ATG16L1-deficient cells depends in part on TECPR1, a component of a noncanonical E3-like ligase complex engaged upon membrane damage. In vitro reconstitution further revealed distinct membrane-associated properties of LC3B- and LC3C-decorated membranes. Last, we identified a proline-rich region unique to LC3C that promotes its association with p62-selective autophagy cargo. Together, these findings reveal differences in cargo association, lipidation pathways, and membrane interactions, providing a framework to understand functional diversification within the ATG8 family.",
+      "summaryZh": "ATG8 家族蛋白是自噬的重要调节因子，但单个旁系同源蛋白如何获得特殊功能仍知之甚少。在这里，我们结合细胞、生物化学和生物物理方法来比较密切相关的旁系同源物 LC3B 和 LC3C。我们发现这些蛋白质对自噬刺激的反应不同：LC3B 对饥饿的反应更强烈，而 LC3C 与选择性自噬货物（包括 p62 阳性蛋白质聚集体和细胞内沙门氏菌）的相关性更强。此外，ATG16L1 缺陷细胞中残留的 LC3C 脂化部分取决于 TECPR1，TECPR1 是参与膜损伤的非经典 E3 样连接酶复合物的一个组成部分。体外重构进一步揭示了 LC3B 和 LC3C 修饰膜的不同膜相关特性。最后，我们确定了 LC3C 特有的富含脯氨酸的区域，该区域促进其与 p62 选择性自噬货物的关联。总之，这些发现揭示了货物关联、脂化途径和膜相互作用的差异，为理解 ATG8 家族内的功能多样化提供了一个框架。",
+      "translationSource": "56d83703d583f675"
+    },
     {
       "pmid": "42209806",
       "title": "Pharmacological targeting of IRF4 as a therapeutic strategy for multiple myeloma.",
@@ -23,6 +44,28 @@
       "abstractEn": "Interferon regulatory factor 4 (IRF4) is an oncogenic transcription factor (TF) in several hematological malignancies. To date, no pharmacological agents have been developed specifically for IRF4 due to the challenging nature of targeting TFs. Here we first identified (S)-H1, a binder of IRF4, by targeting the SPI1-IRF4 interaction on IRF4's interferon association domain via high-throughput screening. Next, we successfully turned our binder into dIRF4-2, a first-in-class proteolysis-targeting chimera of IRF4, by linking (S)-H1 to E3 ligase ligands of cereblon. dIRF4-2 can induce highly selective proteasomal degradation of IRF4 and has strong cytotoxic effects in all multiple myeloma lines evaluated in vitro. Our study showcases methodology to effectively target the IRF family of TFs and illustrates how to convert an inert binder into a powerful chemical probe for studying the functions of important oncoproteins that are structurally difficult to target.",
       "summaryZh": "干扰素调节因子 4 (IRF4) 是多种血液恶性肿瘤中的致癌转录因子 (TF)。迄今为止，由于靶向 TF 的挑战性，尚未开发出专门针对 IRF4 的药物。在这里，我们首先通过高通量筛选靶向 IRF4 干扰素关联结构域上的 SPI1-IRF4 相互作用，鉴定了 (S)-H1，IRF4 的结合物。接下来，我们通过将 (S)-H1 连接到 cereblon 的 E3 连接酶配体，成功地将我们的结合物转化为 dIRF4-2，这是一种一流的 IRF4 蛋白水解靶向嵌合体。 dIRF4-2 可诱导 IRF4 的高度选择性蛋白酶体降解，并且在体外评估的所有多发性骨髓瘤系中具有强细胞毒性作用。我们的研究展示了有效靶向 IRF 转录因子家族的方法，并说明了如何将惰性结合剂转化为强大的化学探针，以研究结构上难以靶向的重要癌蛋白的功能。",
       "translationSource": "41b63e140acfb36a"
+    },
+    {
+      "pmid": "43263144",
+      "title": "SEC62 biomolecular condensation shapes the endoplasmic reticulum for quality control under stress and is linked to ALS.",
+      "titleZh": "SEC62 生物分子凝聚塑造内质网，用于压力下的质量控制，并与 ALS 相关。",
+      "journal": "Developmental Cell",
+      "year": 2026,
+      "published": "2026-12-31",
+      "doi": "10.1016/j.devcel.2026.12.005",
+      "doiUrl": "https://doi.org/10.1016/j.devcel.2026.12.005",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43263144/",
+      "categories": [
+        "溶酶体/蛋白酶体"
+      ],
+      "matchedTerms": [
+        "ER-associated degradation",
+        "autophagy"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：ER-associated degradation, autophagy。",
+      "abstractEn": "Endoplasmic reticulum (ER) quality-control systems, including ER shaping machinery, ER-associated degradation, and ER-phagy, play crucial roles in ER structure, function, dynamics, and homeostasis. Here, we show that SEC62 acts as an ER stress sensor that reshapes the ER into whorl-like structures in human cell lines under stress, thereby preventing rapid ER turnover and leading to the accumulation of ER mass. SEC62 drives ER whorl formation through low-complexity domain-mediated biomolecular condensation governed by mixed-charge interactions, whereas the microtubule network restrains excessive ER whorl formation. The accumulated ER is subsequently degraded by autophagy during stress recovery. Amyotrophic lateral sclerosis (ALS)-linked SOD1 G93A interacts with SEC62 and impairs ER whorl assembly. A cell-permeable peptide that blocks this interaction restores ER whorl formation in stressed human iPSC-derived motor neurons and shows beneficial effects in ALS-linked SOD1 G93A mouse model. These findings link SEC62-mediated condensation to ER membrane shaping and quality control during stress and in ALS.",
+      "summaryZh": "内质网 (ER) 质量控制系统，包括 ER 成形机制、ER 相关降解和 ER 吞噬，在内质网结构、功能、动力学和稳态中发挥着至关重要的作用。在这里，我们证明 SEC62 充当内质网应激传感器，在压力下将人类细胞系中的内质网重塑为螺纹状结构，从而防止内质网快速周转并导致内质网质量积累。 SEC62 通过由混合电荷相互作用控制的低复杂性域介导的生物分子缩合驱动 ER 螺纹形成，而微管网络则抑制过度的 ER 螺纹形成。累积的 ER 随后在应激恢复过程中被自噬降解。肌萎缩侧索硬化症 (ALS) 相关的 SOD1 G93A 与 SEC62 相互作用并损害 ER 螺纹组装。阻断这种相互作用的细胞渗透性肽可恢复受应激的人 iPSC 衍生运动神经元中的 ER 螺纹形成，并在 ALS 连接的 SOD1 G93A 小鼠模型中显示出有益的作用。这些发现将 SEC62 介导的凝结与应激期间和 ALS 期间的 ER 膜成形和质量控制联系起来。",
+      "translationSource": "52f94fd0cc201a0b"
     },
     {
       "pmid": "43262366",
@@ -4213,6 +4256,28 @@
       "translationSource": "bf8cb9584d4f2369"
     },
     {
+      "pmid": "42709544",
+      "title": "Berberine, a natural molecular glue degrader, overcomes CML resistance via TRIM28-mediated HIF1α ubiquitination and subsequent ferroptosis.",
+      "titleZh": "小檗碱是一种天然分子胶降解剂，通过 TRIM28 介导的 HIF1α 泛素化和随后的铁死亡来克服 CML 耐药性。",
+      "journal": "Cell Reports",
+      "year": 2026,
+      "published": "2026-09-22",
+      "doi": "10.1016/j.celrep.2026.117889",
+      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.117889",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42709544/",
+      "categories": [
+        "靶向蛋白降解"
+      ],
+      "matchedTerms": [
+        "molecular glue degrader",
+        "molecular glue"
+      ],
+      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：molecular glue degrader, molecular glue。",
+      "abstractEn": "BCR-ABL1-independent resistance remains a major challenge in chronic myeloid leukemia (CML). These resistant cells exhibit elevated basal reactive oxygen species (ROS), which creates a therapeutic vulnerability. We show that berberine (BBR) acts as a natural molecular glue degrader of Hypoxia-Inducible Factor 1 Alpha (HIF1α) to exploit this vulnerability. BBR directly binds HIF1α at E816, stabilizing its interaction with the E3 ubiquitin ligase TRIM28, which subsequently promotes K48-linked ubiquitination of HIF1α. HIF1α degradation transcriptionally suppresses PDE4D, leading to cyclic AMP (cAMP) accumulation and activation of the xCT axis, depleting glutathione. BBR also induces metallothionein-mediated metal ion dyshomeostasis by upregulating MT1X, MT2A, and SLC30A8 mRNA levels, sequestering Cu 2+ /Zn 2+ and inhibiting SOD1. These effects synergistically upregulate ROS to trigger ferroptosis, overcoming BCR-ABL1-independent resistance in vivo and in vitro. Thus, our findings identify an oxidative stress vulnerability in BCR-ABL1-independent resistant cells and show that BBR, a natural molecular glue degrader, exploits this vulnerability through HIF1α ubiquitination and degradation. This leads to elevated ROS that subsequently triggers ferroptosis, thereby offering a new therapeutic strategy against BCR-ABL1-independent resistance.",
+      "summaryZh": "BCR-ABL1 独立耐药性仍然是慢性粒细胞白血病 (CML) 的主要挑战。这些耐药细胞表现出基础活性氧（ROS）升高，从而造成治疗脆弱性。我们证明小檗碱 (BBR) 可以作为缺氧诱导因子 1 Alpha (HIF1α) 的天然分子胶降解剂来利用此漏洞。 BBR 在 E816 处直接结合 HIF1α，稳定其与 E3 泛素连接酶 TRIM28 的相互作用，随后促进 K48 连接的 HIF1α 泛素化。 HIF1α 降解会在转录上抑制 PDE4D，导致环 AMP (cAMP) 积累并激活 xCT 轴，从而耗尽谷胱甘肽。 BBR 还通过上调 MT1X、MT2A 和 SLC30A8 mRNA 水平、隔离 Cu 2+ /Zn 2+ 和抑制 SOD1 来诱导金属硫蛋白介导的金属离子稳态失调。这些效应协同上调 ROS，引发铁死亡，克服体内和体外不依赖于 BCR-ABL1 的耐药性。因此，我们的研究结果确定了 BCR-ABL1 独立耐药细胞中的氧化应激脆弱性，并表明 BBR（一种天然分子胶降解剂）通过 HIF1α 泛素化和降解利用了这种脆弱性。这导致 ROS 升高，随后引发铁死亡，从而提供了一种针对 BCR-ABL1 独立耐药性的新治疗策略。",
+      "translationSource": "abb27e9c64c94943"
+    },
+    {
       "pmid": "42715104",
       "title": "Mitochondrial Fis1 tunes Rab7A activity via TBC1D15 modulating STING degradation.",
       "titleZh": "线粒体 Fis1 通过 TBC1D15 调节 STING 降解来调节 Rab7A 活性。",
@@ -4234,28 +4299,6 @@
       "abstractEn": "The mechanisms governing the final trafficking steps of the cyclic dinucleotide innate immune receptor stimulator of interferon genes (STING) are not fully understood. Here, we identify the mitochondrial protein Fis1 as a regulator of STING endolysosomal degradation. The absence of Fis1 in HeLa cells stabilizes STING, boosting downstream signaling without affecting its initial endoplasmic reticulum (ER)-to-Golgi traffic. Instead, Fis1 loss impairs STING delivery to endolysosomes. Fis1 recruits the Rab7A-GAP TBC1D15 to mitochondria and upon STING activation, TBC1D15 localization shifts to the Golgi. In the absence of Fis1, the interaction between TBC1D15 and Rab7A is disrupted, leading to decreased Rab7A GTPase activity and impaired STING degradation. Our findings reveal a mitochondria-controlled axis where Fis1 tunes Rab7A activity via TBC1D15, which is required to ensure proper STING degradation, directly linking mitochondria to lysosomal trafficking and the termination of innate immune signaling. Published by Elsevier Inc.",
       "summaryZh": "干扰素基因环状二核苷酸先天免疫受体刺激剂 (STING) 的最终运输步骤的机制尚不完全清楚。在这里，我们将线粒体蛋白 Fis1 确定为 STING 内溶酶体降解的调节因子。 HeLa 细胞中 Fis1 的缺失可以稳定 STING，增强下游信号传导，而不影响其最初的内质网 (ER) 到高尔基体的运输。相反，Fis1 丢失会损害 STING 向内溶酶体的传递。 Fis1 将 Rab7A-GAP TBC1D15 招募到线粒体，并且在 STING 激活后，TBC1D15 定位转移到高尔基体。在 Fis1 缺失的情况下，TBC1D15 和 Rab7A 之间的相互作用被破坏，导致 Rab7A GTPase 活性降低和 STING 降解受损。我们的研究结果揭示了一个线粒体控制轴，Fis1 通过 TBC1D15 调节 Rab7A 活性，这是确保 STING 正确降解、直接将线粒体与溶酶体运输和先天免疫信号终止联系起来所必需的。由爱思唯尔公司出版",
       "translationSource": "0950bf0f87584452"
-    },
-    {
-      "pmid": "42709544",
-      "title": "Berberine, a natural molecular glue degrader, overcomes CML resistance via TRIM28-mediated HIF1α ubiquitination and subsequent ferroptosis.",
-      "titleZh": "小檗碱是一种天然分子胶降解剂，通过 TRIM28 介导的 HIF1α 泛素化和随后的铁死亡来克服 CML 耐药性。",
-      "journal": "Cell Reports",
-      "year": 2026,
-      "published": "2026-09-22",
-      "doi": "10.1016/j.celrep.2026.117889",
-      "doiUrl": "https://doi.org/10.1016/j.celrep.2026.117889",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42709544/",
-      "categories": [
-        "靶向蛋白降解"
-      ],
-      "matchedTerms": [
-        "molecular glue degrader",
-        "molecular glue"
-      ],
-      "standard": "2020 年以来；期刊属于 CNS 正刊或 Cell/Nature/Science 系列子刊；题名/摘要命中：molecular glue degrader, molecular glue。",
-      "abstractEn": "BCR-ABL1-independent resistance remains a major challenge in chronic myeloid leukemia (CML). These resistant cells exhibit elevated basal reactive oxygen species (ROS), which creates a therapeutic vulnerability. We show that berberine (BBR) acts as a natural molecular glue degrader of Hypoxia-Inducible Factor 1 Alpha (HIF1α) to exploit this vulnerability. BBR directly binds HIF1α at E816, stabilizing its interaction with the E3 ubiquitin ligase TRIM28, which subsequently promotes K48-linked ubiquitination of HIF1α. HIF1α degradation transcriptionally suppresses PDE4D, leading to cyclic AMP (cAMP) accumulation and activation of the xCT axis, depleting glutathione. BBR also induces metallothionein-mediated metal ion dyshomeostasis by upregulating MT1X, MT2A, and SLC30A8 mRNA levels, sequestering Cu 2+ /Zn 2+ and inhibiting SOD1. These effects synergistically upregulate ROS to trigger ferroptosis, overcoming BCR-ABL1-independent resistance in vivo and in vitro. Thus, our findings identify an oxidative stress vulnerability in BCR-ABL1-independent resistant cells and show that BBR, a natural molecular glue degrader, exploits this vulnerability through HIF1α ubiquitination and degradation. This leads to elevated ROS that subsequently triggers ferroptosis, thereby offering a new therapeutic strategy against BCR-ABL1-independent resistance.",
-      "summaryZh": "BCR-ABL1 独立耐药性仍然是慢性粒细胞白血病 (CML) 的主要挑战。这些耐药细胞表现出基础活性氧（ROS）升高，从而造成治疗脆弱性。我们证明小檗碱 (BBR) 可以作为缺氧诱导因子 1 Alpha (HIF1α) 的天然分子胶降解剂来利用此漏洞。 BBR 在 E816 处直接结合 HIF1α，稳定其与 E3 泛素连接酶 TRIM28 的相互作用，随后促进 K48 连接的 HIF1α 泛素化。 HIF1α 降解会在转录上抑制 PDE4D，导致环 AMP (cAMP) 积累并激活 xCT 轴，从而耗尽谷胱甘肽。 BBR 还通过上调 MT1X、MT2A 和 SLC30A8 mRNA 水平、隔离 Cu 2+ /Zn 2+ 和抑制 SOD1 来诱导金属硫蛋白介导的金属离子稳态失调。这些效应协同上调 ROS，引发铁死亡，克服体内和体外不依赖于 BCR-ABL1 的耐药性。因此，我们的研究结果确定了 BCR-ABL1 独立耐药细胞中的氧化应激脆弱性，并表明 BBR（一种天然分子胶降解剂）通过 HIF1α 泛素化和降解利用了这种脆弱性。这导致 ROS 升高，随后引发铁死亡，从而提供了一种针对 BCR-ABL1 独立耐药性的新治疗策略。",
-      "translationSource": "abb27e9c64c94943"
     },
     {
       "pmid": "42684890",
